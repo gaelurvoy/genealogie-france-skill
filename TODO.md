@@ -40,7 +40,8 @@ Le SKILL.md cite 19 fichiers de référence qui ne sont pas encore écrits. Ordr
 
 - `references/socle/` : les 8 fichiers sont écrits.
 - `references/pays/fr/demarches-administratives.md` : écrit et sourcé. Restent marqués « à vérifier » : délai des registres matricules, lieu de conservation des registres selon leur âge, procédure de dérogation, références exactes des textes sur les tests ADN, cadre de protection des données pour les personnes vivantes.
-- Restent à écrire : les 5 autres fichiers de `pays/fr/` et les 5 de `thematiques/`.
+- `references/pays/fr/juridictions-historiques.md` : écrit et sourcé (registres, Savoie, Nice, Paris/Seine, communes, calendriers, lieux déformés). Restent marqués « à vérifier » : textes officiels du partage de Seine-et-Oise, date d'application de l'édit de Roussillon, calendrier grégorien selon les régions, dates de rattachement des autres territoires (Alsace, Lorraine, Franche-Comté, Corse, Avignon et Comtat, Mulhouse, Montbéliard), date de création des arrondissements, lieu des registres des communes annexées par Paris en 1860, contenu exact de l'état civil parisien reconstitué, INSEE COG / Cassini-EHESS / dictionnaire topographique (non lus).
+- Restent à écrire : 4 fichiers de `pays/fr/` (noms-et-variantes, strategie-de-sources, sources-de-depart, familysearch) et les 5 de `thematiques/`.
 
 ## À vérifier sur sources officielles avant d'écrire
 
