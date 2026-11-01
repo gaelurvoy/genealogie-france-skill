@@ -41,7 +41,8 @@ Le SKILL.md cite 19 fichiers de référence qui ne sont pas encore écrits. Ordr
 - `references/socle/` : les 8 fichiers sont écrits.
 - `references/pays/fr/demarches-administratives.md` : écrit et sourcé. Restent marqués « à vérifier » : délai des registres matricules, lieu de conservation des registres selon leur âge, procédure de dérogation, références exactes des textes sur les tests ADN, cadre de protection des données pour les personnes vivantes.
 - `references/pays/fr/juridictions-historiques.md` : écrit et sourcé (registres, Savoie, Nice, Paris/Seine, communes, calendriers, lieux déformés). Restent marqués « à vérifier » : textes officiels du partage de Seine-et-Oise, date d'application de l'édit de Roussillon, calendrier grégorien selon les régions, dates de rattachement des autres territoires (Alsace, Lorraine, Franche-Comté, Corse, Avignon et Comtat, Mulhouse, Montbéliard), date de création des arrondissements, lieu des registres des communes annexées par Paris en 1860, contenu exact de l'état civil parisien reconstitué, INSEE COG / Cassini-EHESS / dictionnaire topographique (non lus).
-- Restent à écrire : 4 fichiers de `pays/fr/` (noms-et-variantes, strategie-de-sources, sources-de-depart, familysearch) et les 5 de `thematiques/`.
+- `references/pays/fr/noms-et-variantes.md` : écrit (repères sourcés, latin, francisation, matrice de requêtes). Restent marqués « à vérifier » : date et effet du livret de famille, règle du nom de la femme mariée (service-public), « dit » et noms de maison (messages de forum seulement), particule et noms de terre, procédure actuelle de changement de nom (art. 61), où trouver dossiers et décrets de naturalisation, page Geneawiki sur les prénoms latins.
+- Restent à écrire : 3 fichiers de `pays/fr/` (strategie-de-sources, sources-de-depart, familysearch) et les 5 de `thematiques/`.
 
 ## À vérifier sur sources officielles avant d'écrire
 
