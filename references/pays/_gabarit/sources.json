@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "verified_on": "AAAA-MM-JJ",
+  "levels": {
+    "officiel-lu": "page ou document de l'organisme producteur ou de sa tutelle, lu directement",
+    "article-presse-specialisee": "article de presse spécialisée (Revue française de Généalogie), daté, non officiel",
+    "non-verifie": "non lu ou illisible lors de la vérification ; à contrôler avant usage"
+  },
+  "sources": []
+}

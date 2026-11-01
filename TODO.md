@@ -72,3 +72,8 @@ Voir `docs/etude-depots-2026-11.md`. À faire en priorité :
 - Tests de `init_case.py` et `hash_artifact.py` : faits (`tests/test_init_and_hash.py`).
 - Décider si une section « mises à jour du skill » est utile le jour où le dépôt sera publié.
 - Choisir le nom définitif du dépôt et le statut (privé jusqu'à décision explicite).
+
+## Généralisation européenne (1er novembre 2026)
+
+- Fait : `docs/ajouter-un-pays.md` (procédure et règles d'honnêteté), `references/pays/_gabarit/` (squelettes), `references/pays/README.md`, `references/moteurs/README.md` (règles, aucune fiche de moteur écrite), `tests/test_pays.py` (structure imposée à chaque pays).
+- À faire : écrire une première fiche de moteur seulement après lecture d'une documentation réelle ; choisir un deuxième pays pour tester le gabarit (la décision n'est pas prise) ; généraliser `tests/test_sources_fr.py` à tous les pays quand un deuxième pays existera.
