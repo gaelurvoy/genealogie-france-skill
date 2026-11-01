@@ -44,6 +44,7 @@ REQUIRED_FILES = {
 }
 
 CORROBORATED = {"corroborated", "strongly-corroborated"}
+INFORMATION_QUALITIES = {"", "primary", "secondary", "indeterminate"}
 VALID_CLAIM_STATUSES = {
     "",
     "hypothesis",
@@ -244,6 +245,11 @@ def main() -> int:
     for artifact_id, row in artifact_by_id.items():
         if not row.get("independence_group", "").strip():
             warnings.append(f"{artifact_id} : independence_group non renseigné")
+        quality = (row.get("information_quality") or "").strip().casefold()
+        if quality not in INFORMATION_QUALITIES:
+            warnings.append(f"{artifact_id} : information_quality inconnu {quality!r} (primary, secondary ou indeterminate)")
+        elif quality == "primary" and (row.get("directness") or "").strip().casefold() == "lead-only":
+            warnings.append(f"{artifact_id} : information_quality primary sur une piste non vérifiée (lead-only) ; lire l'original avant de qualifier l'information")
         for person_id in split_ids(row.get("person_ids", "")):
             if person_id not in person_ids:
                 errors.append(f"{artifact_id} : person_id inconnu {person_id}")

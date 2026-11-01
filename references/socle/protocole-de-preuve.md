@@ -59,7 +59,7 @@ Notez quand l'enregistrement a été établi et qui a fourni l'information. Clas
 - **secondaire** : rapportée par quelqu'un qui la tient d'un autre (l'âge d'un défunt déclaré par un voisin) ;
 - **indéterminée** : on ne sait pas qui l'a fournie.
 
-Un même acte mêle souvent les trois. Un acte de décès peut être primaire pour la date du décès et secondaire pour le lieu de naissance. Une autobiographie peut être directe pour l'identité que la personne se donne, mais intéressée et inexacte. Tant que le registre des artefacts n'a pas de colonne dédiée, consignez cette qualification dans `reliability_notes`.
+Un même acte mêle souvent les trois. Un acte de décès peut être primaire pour la date du décès et secondaire pour le lieu de naissance. Une autobiographie peut être directe pour l'identité que la personne se donne, mais intéressée et inexacte. Consignez cette qualification dans la colonne `information_quality` du registre des artefacts (`primary`, `secondary`, `indeterminate`, ou vide si elle n'est pas encore évaluée), et le détail par affirmation dans `reliability_notes`. L'audit signale une valeur inconnue et une qualification `primary` portée par une piste non vérifiée (`lead-only`). Un acte mêlant plusieurs qualités se note par la qualité de l'information qui sert à l'affirmation en cause, pas par une moyenne.
 
 Quelques règles de lecture qui découlent de l'informateur :
 

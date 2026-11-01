@@ -20,7 +20,7 @@ SCRIPTS = Path(__file__).resolve().parent.parent / "scripts"
 CLI_SCRIPTS = ("audit_evidence.py", "build_pdf.py", "familysearch.py",
                "hash_artifact.py", "init_case.py", "register_search.py")
 
-ARTIFACT = "{id},,title,url,,,,,,,P-0001,,,,direct,image-of-original,{group},clear,,,{claims},,"
+ARTIFACT = "{id},,title,url,,,,,,,P-0001,,,,direct,image-of-original,{group},clear,,,{claims},,,"
 CLAIM = "{id},text,P-0001,birth,{artifacts},{groups},,{status},moderate,rationale,"
 PERSON = "{id},,,,,,,,,,,,,,,"
 RELATION = "{id},P-0001,parent-of,P-0002,biological,{claims},{artifacts},,{groups},{status},moderate,rationale"
@@ -82,9 +82,44 @@ class AuditCase(unittest.TestCase):
         self.append("artifact-register.csv", "A-0001,https://example.org,index,Title,2026-10-28,,index-copy,clear,G1")
         result = self.audit()
         self.assertTrue(any(
-            "artifact-register.csv : la ligne 2 contient moins de champs que l'en-tête (9 sur 23)" in e
+            "artifact-register.csv : la ligne 2 contient moins de champs que l'en-tête (9 sur 24)" in e
             for e in result["errors"]
         ))
+
+    def deux_artefacts_sans_affirmation(self) -> None:
+        self.append(
+            "artifact-register.csv",
+            ARTIFACT.format(id="A-0001", group="G1", claims=""),
+            ARTIFACT.format(id="A-0002", group="G2", claims=""),
+        )
+
+    def test_information_quality_valeurs_connues_acceptees(self):
+        self.deux_artefacts_sans_affirmation()
+        for quality in ("primary", "secondary", "indeterminate", ""):
+            with self.subTest(quality=quality):
+                self.update_row("artifact-register.csv", "A-0001", information_quality=quality)
+                result = self.audit()
+                self.assertEqual(result["errors"], [])
+                self.assertFalse(any("information_quality" in w for w in result["warnings"]))
+
+    def test_information_quality_inconnue_ou_primary_sur_piste_signalees(self):
+        self.deux_artefacts_sans_affirmation()
+        self.update_row("artifact-register.csv", "A-0001", information_quality="excellente")
+        self.update_row("artifact-register.csv", "A-0002", information_quality="primary", directness="lead-only")
+        result = self.audit()
+        self.assertEqual(result["errors"], [])
+        self.assertTrue(any("A-0001" in w and "information_quality inconnu" in w for w in result["warnings"]))
+        self.assertTrue(any("A-0002" in w and "piste non vérifiée" in w for w in result["warnings"]))
+
+    def test_ancien_registre_sans_colonne_information_quality_reste_valide(self):
+        path = self.case / "artifact-register.csv"
+        with path.open(encoding="utf-8", newline="") as handle:
+            reader = csv.reader(handle)
+            rows = [row[:-1] for row in reader]
+        with path.open("w", encoding="utf-8", newline="") as handle:
+            csv.writer(handle).writerows(rows)
+        result = self.audit()
+        self.assertEqual(result["errors"], [])
 
     def test_fresh_case_is_clean(self):
         # Les espaces réservés du modèle de rapport (A-...., R-0001 avec des registres vides) ne donnent pas d'erreur.

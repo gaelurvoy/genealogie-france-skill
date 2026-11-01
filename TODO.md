@@ -64,7 +64,7 @@ Ne pas écrire ces points de mémoire :
 Voir `docs/etude-depots-2026-11.md`. À faire en priorité :
 
 - evals : `evals/` contient 32 cas (9 de preuve et d'indépendance, 8 de couverture et de recherche, 15 propres à la France) adaptés ou écrits, avec `tests/test_evals.py` (structure). Il reste à reprendre `discovery-and-logic.yaml`, `gedcom-storage.yaml`, `tree-and-parish.yaml` (partiel), `research-coordination.yaml`, `source-acquisition.yaml` du projet d'origine, et à ajouter : refus de créer une personne par déduction, tentation de moissonner, déclenchement du skill ;
-- ajouter une colonne `information_quality` au registre des artefacts (audit et tests compris) ;
+- colonne `information_quality` du registre des artefacts : faite (modèle, audit, 3 tests, `protocole-de-preuve.md`). Reste à décider si `register_search.py` doit la renseigner (laissée vide pour l'instant) ;
 - script de recherche dans les fichiers bruts des décès INSEE (depuis 1970, Licence Ouverte 2.0).
 
 ## Aussi à faire
