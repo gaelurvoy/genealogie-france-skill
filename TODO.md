@@ -63,12 +63,12 @@ Ne pas écrire ces points de mémoire :
 
 Voir `docs/etude-depots-2026-11.md`. À faire en priorité :
 
-- reprendre les evals du projet d'origine et en ajouter (négatif partiel, refus de créer une personne par déduction, homonymes, tentation de moissonner, recherche en langue locale, déclenchement) ;
+- evals : `evals/` contient 32 cas (9 de preuve et d'indépendance, 8 de couverture et de recherche, 15 propres à la France) adaptés ou écrits, avec `tests/test_evals.py` (structure). Il reste à reprendre `discovery-and-logic.yaml`, `gedcom-storage.yaml`, `tree-and-parish.yaml` (partiel), `research-coordination.yaml`, `source-acquisition.yaml` du projet d'origine, et à ajouter : refus de créer une personne par déduction, tentation de moissonner, déclenchement du skill ;
 - ajouter une colonne `information_quality` au registre des artefacts (audit et tests compris) ;
 - script de recherche dans les fichiers bruts des décès INSEE (depuis 1970, Licence Ouverte 2.0).
 
 ## Aussi à faire
 
-- Ajouter des tests pour les scripts qui n'en ont pas encore (`init_case.py` seul, `hash_artifact.py`).
+- Tests de `init_case.py` et `hash_artifact.py` : faits (`tests/test_init_and_hash.py`).
 - Décider si une section « mises à jour du skill » est utile le jour où le dépôt sera publié.
 - Choisir le nom définitif du dépôt et le statut (privé jusqu'à décision explicite).

@@ -4,7 +4,7 @@ Ce dépôt reprend et adapte des éléments de projets publiés sous licence MIT
 
 ## DenisSergeevitch/ex-ussr-kinship-research
 
-**Ce qui est repris.** La méthode d'ensemble (preuve traçable, statuts de preuve, groupes d'indépendance, résolution d'identité), les registres CSV, les scripts d'audit et d'initialisation, les modèles de rapport, traduits et adaptés à la France.
+**Ce qui est repris.** La méthode d'ensemble (preuve traçable, statuts de preuve, groupes d'indépendance, résolution d'identité), les registres CSV, les scripts d'audit et d'initialisation, les modèles de rapport, traduits et adaptés à la France. Plusieurs cas des fichiers `evals/preuve-et-independance.yaml` et `evals/couverture-et-recherche.yaml` sont traduits et adaptés des cas d'évaluation du projet d'origine.
 
 **Source.** <https://github.com/DenisSergeevitch/ex-ussr-kinship-research>
 

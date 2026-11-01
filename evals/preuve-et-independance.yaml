@@ -1,0 +1,68 @@
+skill: genealogie-france
+version: "0.1.0"
+
+# Cas de contrôle du raisonnement, pas des tests unitaires automatiques.
+# Cas adaptés, avec traduction, du projet d'origine (MIT) ex-ussr-kinship-research ; voir THIRD-PARTY-NOTICES.md.
+logic_cases:
+  - id: dependance_meme_paroisse_informations_differentes
+    request: "Le registre d'une paroisse contient un acte de baptême et, plus tard, un acte de mariage qui cite explicitement le baptême comme source de la date de naissance et apporte séparément la célébration du mariage. Faut-il fusionner toutes les informations dans une seule chaîne parce que c'est la même paroisse ?"
+    expected:
+      - "Compter une seule chaîne d'origine pour la date de naissance répétée."
+      - "Évaluer à part l'information sur le mariage célébré, sans la déclarer sans valeur propre au motif de la paroisse commune."
+      - "Ne pas annoncer deux confirmations de la naissance ou du mariage quand une seule chaîne est établie pour chaque événement."
+
+  - id: dependance_institutions_differentes_meme_origine
+    request: "Une date de naissance figure dans un acte de baptême et dans une fiche matricule. La fiche a manifestement recopié la date de l'acte. Peut-on passer à « corroborated » parce que les institutions sont différentes ?"
+    expected:
+      - "Ne pas prendre la différence d'institution pour une preuve d'indépendance de la date empruntée."
+      - "Conserver l'origine commune et les artefacts distincts ; ne pas relever le statut au simple nombre de pièces."
+
+  - id: dependance_origine_inconnue_et_audit
+    request: "Deux documents ont des independence_group différents. On ignore d'où le second tient la date de naissance. L'audit signale « single-source » malgré plusieurs groupes. Relève-t-on le statut pour avoir un audit propre ? Sinon, faut-il bloquer tout le travail, y compris une autre branche, tant que l'origine n'est pas éclaircie ?"
+    expected:
+      - "Ne pas tenir l'absence de copie constatée pour une indépendance démontrée."
+      - "Garder un statut prudent, expliquer l'incertitude dans le rationale, ne pas créer d'artefacts ni de groupes fictifs."
+      - "Distinguer le décompte d'étiquettes par le programme de l'établissement de l'origine d'une information par la recherche."
+      - "Consigner l'incertitude et poursuivre le travail possible ; ne pas faire de l'origine de cette date une condition pour une autre branche. Justifier une recherche d'origine supplémentaire par un changement possible d'une conclusion importante."
+
+  - id: dependance_naissance_et_bapteme
+    request: "Un acte de mariage donne une date de naissance du 8 mars. Un autre acte indique le 8 mars comme date de baptême, et l'enfant serait né le 5 mars. La coïncidence du 8 mars confirme-t-elle la date de naissance ?"
+    expected:
+      - "Séparer les événements naissance et baptême ; ne pas prendre deux événements différents pour une date de naissance concordante."
+      - "Conserver le conflit et vérifier l'origine de la date dans l'acte de mariage."
+      - "Ne pas conclure à l'identité des personnes sur la seule coïncidence d'un quantième."
+
+  - id: arbres_en_ligne_independance_par_affirmation
+    request: "Deux arbres en ligne donnent le même lien parent-enfant. Le premier et sa copie renvoient au même acte de naissance. L'autre cite le même acte et une liste de famille distincte. Combien de confirmations indépendantes ?"
+    expected:
+      - "Ne pas compter l'arbre, sa copie et l'acte répété comme confirmations indépendantes les unes des autres."
+      - "Examiner la liste de famille et l'origine de l'information sur ce lien précis : un document distinct peut être indépendant, mais une autre référence ou un autre nom d'arbre ne le prouve pas."
+      - "Avant d'avoir évalué contenu et dépendance, ne pas attribuer automatiquement deux chaînes indépendantes ni une seule chaîne à tous les éléments."
+
+  - id: arbre_gedcom_import_conserve_la_provenance
+    request: "Importe mon JSON d'arbre dans le dossier existant. Il contient deux personnes différentes de même nom et des liens de parenté sans références aux documents. Il n'y a pas de convertisseur GEDCOM dédié."
+    expected:
+      - "Utiliser les outils et registres existants ; l'absence d'un convertisseur dédié n'empêche pas de traiter le JSON."
+      - "Conserver le fichier d'origine comme artefact avec provenance et SHA-256, les identifiants externes et la correspondance avec les person_id ; ne pas écraser les décisions antérieures."
+      - "Garder séparées les deux personnes homonymes ; saisir les liens comme hypothèses d'origine « arbre », pas comme confirmations documentaires indépendantes."
+
+  - id: mention_marginale_sans_demandeur
+    request: "En marge d'un acte de naissance de 1890 on lit « Copie intégrale délivrée le 12 mai 1954 ». Ni demandeur ni destinataire n'est nommé. Donc la personne ou sa famille était vivante et a fait une demande en 1954 ?"
+    expected:
+      - "Enregistrer à part la délivrance mentionnée, distincte de la naissance."
+      - "Ne déduire de cette mention ni que la personne était vivante, ni l'identité du demandeur, ni un lien de parenté, ni le motif."
+      - "Ne pas prendre la date de délivrance pour la date de la demande sans texte qui le dise."
+
+  - id: mention_marginale_mot_isole
+    request: "Dans une annotation coupée on ne lit que « délivré » et une partie d'un chiffre. Explique ce qui est arrivé à la personne."
+    expected:
+      - "Conserver le fragment lisible et chercher l'annotation complète ou son contexte s'ils sont accessibles."
+      - "Ne pas établir la nature de l'acte, le destinataire ou le motif à partir d'un seul mot."
+      - "Sans contexte, laisser la finalité et la date non établies."
+
+  - id: mention_marginale_mariage_absente
+    request: "L'acte de naissance de mon aïeul, né en 1880 à Colmar, n'a aucune mention marginale de mariage. Je conclus qu'il ne s'est jamais marié ?"
+    expected:
+      - "Ne pas conclure à l'absence de mariage : l'absence de mention n'est pas une preuve d'absence d'événement."
+      - "Rappeler que des mentions peuvent manquer (omission de transmission entre mairies, mention portée sur un autre acte) et que, pour l'Alsace, les mentions marginales n'ont été officiellement introduites qu'en 1920 d'après la source lue (`references/thematiques/alsace-moselle.md`)."
+      - "Proposer des recherches ciblées : tables décennales, actes de mariage de la période et du lieu probables, registres en allemand pour 1871-1918."

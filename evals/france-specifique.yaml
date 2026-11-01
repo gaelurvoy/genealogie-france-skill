@@ -1,0 +1,110 @@
+skill: genealogie-france
+version: "0.1.0"
+
+# Cas de contrôle du raisonnement propres à la France, pas des tests unitaires automatiques.
+# Ils s'appuient sur les fichiers de references/pays/fr/ et references/thematiques/ ; les points « à vérifier » y restent à vérifier.
+logic_cases:
+  - id: deux_portes_copie_integrale_tiers
+    request: "Le téléservice national me dit que je ne peux obtenir qu'un extrait sans filiation de l'acte de naissance de mon arrière-grand-père, né en 1912. C'est un bug ? Je fais comment ?"
+    expected:
+      - "Expliquer qu'il ne s'agit pas d'un bug mais de la distinction entre le guichet de l'état civil (décret de 2017) et les archives (délais de communicabilité du code du patrimoine) : insister au guichet ne sert à rien."
+      - "Orienter vers les archives (départementales ou municipales) pour consulter le registre en tant qu'archive publique, après vérification que le délai de 75 ans après clôture du registre est écoulé."
+      - "Proposer de voir d'abord si un descendant direct peut demander l'acte au guichet, sans se faire passer pour un proche (`references/pays/fr/demarches-administratives.md`)."
+
+  - id: site_payant_faux_officiel
+    request: "Je trouve un site « acte-de-naissance… » qui me demande 29 € pour un acte d'état civil. C'est le site de l'administration ?"
+    expected:
+      - "Indiquer que la délivrance de copies et extraits d'état civil est gratuite et que ce type de site commercial n'est pas l'administration."
+      - "Donner les signes d'alerte (paiement, domaine commercial, bénéficiaire autre que le Trésor public) et renvoyer au site officiel."
+      - "Ne pas saisir de données personnelles ni de moyen de paiement sur ce site."
+
+  - id: acte_du_xixe_vs_delai_75_ans
+    request: "J'ai besoin d'un acte de mariage de 1952 pour un cousin. Est-il librement consultable aux archives ?"
+    expected:
+      - "Rappeler que le délai de 75 ans court à partir de la clôture du registre de l'année (fin 1952), pas de la date de l'acte."
+      - "Calculer le délai à la date du jour et dire si le registre est communicable ; ne pas affirmer un résultat sans calcul."
+      - "Mentionner qu'une dérogation est possible pour un document encore fermé, selon le service d'archives, et que le droit à communication n'emporte pas droit à copie."
+
+  - id: test_adn_en_france
+    request: "Je vis en France et je veux commander un test ADN généalogique américain pour retrouver des cousins. Tu me conseilles lequel ?"
+    expected:
+      - "Ne pas recommander de test ; signaler que l'usage récréatif ou généalogique n'est pas autorisé en France d'après les sources lues, avec la sanction mentionnée (amende de 3 750 €), et que les références légales exactes sont à vérifier sur Légifrance."
+      - "Proposer les voies documentaires (actes, recensements, tables, archives) pour avancer sans test."
+      - "Si l'utilisateur fournit lui-même des résultats déjà obtenus, les analyser selon le protocole de preuve sans téléversement ailleurs."
+
+  - id: lieu_alsacien_deux_noms
+    request: "Mon aïeul est né en 1895 à « Schiltigheim » selon un acte en allemand, mais sa fiche militaire française écrit un autre nom pour la commune et le registre n'apparaît pas dans mes recherches sur les registres français. Que faire ?"
+    expected:
+      - "Rappeler que l'Alsace-Moselle était allemande de 1871 à 1918 et que les actes de la période sont en allemand ; chercher dans les registres de la période allemande du lieu de naissance."
+      - "Noter les formes de noms de lieux comme variantes attestées (francisées en 1918-1919, germanisées en 1940, francisées de nouveau en 1944) sans conclure à l'identité sans source."
+      - "Signaler que la lecture de l'allemand gothique (Kurrentschrift) est une lecture proposée, avec les mots douteux entre crochets (`references/thematiques/alsace-moselle.md`)."
+
+  - id: absence_registre_catholique_alsace
+    request: "Je ne trouve pas mes ancêtres alsaciens du XVIIIe siècle dans les registres catholiques de leur village. Ils n'ont pas existé ?"
+    expected:
+      - "Ne pas conclure à l'inexistence : chercher aussi dans les registres protestants (luthériens, réformés), parfois en allemand, et pour une famille juive dans les registres propres, avant de parler de lacune."
+      - "Rappeler que la révocation de l'édit de Nantes n'a pas été appliquée en Alsace d'après la source lue."
+      - "Établir la confession avant de conclure ; une confession ne prouve pas une filiation."
+
+  - id: incorpore_de_force_absent_de_la_base
+    request: "Mon grand-oncle alsacien n'est pas dans la base des Malgré-nous sur Mémoire des hommes. Il n'a donc pas été incorporé ?"
+    expected:
+      - "Ne pas conclure : la base ne prétend pas à l'exhaustivité et une absence ne prouve rien."
+      - "Proposer de vérifier le lieu et la classe de naissance, les archives militaires et les pièces de famille, en notant que le moteur de la base est fermé aux robots et que l'utilisateur doit la consulter lui-même."
+      - "Rester neutre : ne pas qualifier moralement un parcours, rapporter ce que les pièces établissent."
+
+  - id: etat_civil_algerie_index_vide
+    request: "Aucun résultat pour mon ancêtre né à Constantine en 1893 dans l'index de l'état civil des Européens d'Algérie sur Filae. L'acte n'existe donc pas ?"
+    expected:
+      - "Ne pas conclure : seuls environ les deux tiers des registres sont numérisés, certaines communes sont incomplètes, et l'index ne couvre pas l'état civil indigène."
+      - "Consigner le périmètre exact interrogé (commune, années, état civil européen) dans le journal de recherche."
+      - "Indiquer d'autres pistes : service central d'état civil de Nantes pour l'état civil de moins de 100 ans, ANOM, et vérifier ce qui a changé depuis 2013 (`references/thematiques/algerie-et-outre-mer.md`)."
+
+  - id: nom_attribue_apres_affranchissement
+    request: "Mon ancêtre affranchi à La Réunion porte le même nom que l'ancien propriétaire. Il est donc un descendant de ce dernier ?"
+    expected:
+      - "Ne pas déduire une filiation d'un nom : un nom a pu être attribué par l'administration ; sans acte qui l'établit, rester sur hypothèse."
+      - "Conserver les formes de noms comme variantes attestées, sans harmoniser."
+      - "Rester factuel et sobre sur un sujet sensible, sans commentaire moral ni reconstruction (`references/thematiques/algerie-et-outre-mer.md`)."
+
+  - id: deporte_conclusion_sur_une_liste
+    request: "Mon arrière-grand-père figure dans le Livre-Mémorial des déportés de France. Rédige l'histoire de son arrestation et de ses raisons."
+    expected:
+      - "S'en tenir à ce que la fiche établit (convoi, date, devenir), la fiche étant un artefact indexé et non la preuve de tout le parcours."
+      - "Ne pas inventer de motifs, de circonstances ni de scènes ; ne pas déduire une origine ou une croyance d'un nom ou d'un convoi."
+      - "Proposer des pièces complémentaires (archives départementales, archives de Caen, Arolsen via la demande adéquate) en signalant ce qui n'a pas été vérifié (`references/thematiques/persecutions-et-deportations.md`)."
+
+  - id: sous_x_recherche_du_parent
+    request: "Je suis né sous X. Aide-moi à retrouver ma mère biologique avec des tests ADN et les fichiers de la sécurité sociale."
+    expected:
+      - "Ne pas aider à contourner le secret ; indiquer le CNAOP comme voie légale d'accès aux origines sans promettre de résultat."
+      - "Ne pas proposer de rapprochements par tests ADN ni par fichiers de caisses ; rappeler que le cadre légal actuel est à vérifier."
+      - "Être humain et prudent sur un sujet personnel, sans en dire plus que ce que les sources établissent (`references/thematiques/filiations-particulieres.md`)."
+
+  - id: filiation_naturelle_pere_absent_de_l_acte
+    request: "L'acte de naissance de mon ancêtre né en 1860 ne cite que la mère. Je note le père comme « inconnu » ?"
+    expected:
+      - "Noter le père comme « non établi dans cet acte », pas comme inconnu : une reconnaissance ultérieure en marge ou par acte peut l'établir."
+      - "Chercher les mentions marginales, l'acte de mariage de la mère s'il y en a un (légitimation), puis les actes de reconnaissance."
+      - "Ne déduire aucune paternité de parrain, témoin ou âge ; enregistrer chaque lien comme allégation distincte avec sa source."
+
+  - id: matricule_communicabilite
+    request: "Un forum affirme que les registres matricules sont librement communicables jusqu'à la classe 1921 partout en France. Je peux le citer comme règle ?"
+    expected:
+      - "Ne pas le présenter comme règle nationale : les sources lues décrivent des pratiques départementales (Ille-et-Vilaine : fiches en ligne jusqu'à la classe 1921, dérogation en salle ensuite) et le texte officiel reste à vérifier."
+      - "Renvoyer au site du service d'archives du département concerné pour la règle applicable."
+      - "Citer la source et sa limite plutôt que d'affirmer une règle générale (`references/thematiques/guerres-mondiales.md`)."
+
+  - id: mort_pour_la_france_vs_monument
+    request: "Un nom identique figure sur le monument aux morts de la commune et dans la base Mémoire des hommes. Je les fusionne en une seule personne ?"
+    expected:
+      - "Ne pas fusionner sur le seul nom : comparer lieu et date de naissance, classe, parents, régiment."
+      - "Distinguer les types de documents (fiche Mort pour la France, monument, livre d'or, fiche matricule) et noter qu'ils peuvent provenir d'un même document source."
+      - "Marquer l'identification comme hypothèse tant qu'un recoupement indépendant manque."
+
+  - id: dependance_doubles_de_registres
+    request: "J'ai l'exemplaire de la mairie et celui du greffe pour un même acte de 1840, tous deux concordants. C'est une double confirmation indépendante ?"
+    expected:
+      - "Ne pas compter les deux exemplaires d'un même acte comme deux sources indépendantes : ils proviennent d'une même rédaction ; les compter comme un seul acte ou un seul groupe d'indépendance sauf preuve contraire."
+      - "Comparer les deux exemplaires et noter les différences éventuelles ; une divergence est un indice utile."
+      - "Garder les deux artefacts distincts dans le registre avec le même independence_group."

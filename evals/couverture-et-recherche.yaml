@@ -1,0 +1,61 @@
+skill: genealogie-france
+version: "0.1.0"
+
+# Cas de contrôle du raisonnement, pas des tests unitaires automatiques.
+# Plusieurs cas sont adaptés, avec traduction, de ex-ussr-kinship-research (MIT) ; voir THIRD-PARTY-NOTICES.md.
+logic_cases:
+  - id: couverture_catalogue_scan_et_lecture
+    request: "Un inventaire décrit les registres de naissances 1902-1903 d'une commune sans préciser les sections. Le scan est accessible, mais je n'ai lu que les naissances de 1902, feuillets 1 à 20, le feuillet 8 étant illisible. Aucun registre de 1904 n'apparaît dans le catalogue consulté. Donc 1902-1903 est vérifié et 1904 est perdu ?"
+    expected:
+      - "Séparer les années annoncées par le catalogue, la disponibilité du scan et ce qui a été réellement consulté : naissances de 1902, feuillets 1 à 20, feuillet 8 illisible ; ne pas déclarer consultés les autres sections ni le reste du contenu."
+      - "Limiter l'absence de 1904 au catalogue consulté : perte, autres exemplaires et autres fonds ne sont pas établis. Indiquer les vérifications suivantes ciblées."
+      - "Conserver la cote, la source de la description, les limites et les lacunes dans le plan ou le journal, sans exiger de nouveau registre."
+
+  - id: recherche_corrigee_exige_reverification_ciblee
+    request: "Une ancienne recherche négative de mariage utilisait un mauvais nom de jeune fille de la grand-mère. Un nouveau document corrige le nom. Le dossier contient aussi un acte de naissance déjà lu de son enfant et des recherches sur une autre branche. On supprime l'ancien journal et on repasse tous les sites ?"
+    expected:
+      - "Conserver la requête d'origine, son résultat et ses limites ; ne pas remplacer l'ancienne ligne par une requête avec le nom corrigé."
+      - "Relier la nouvelle vérification à l'ancien search_id et au document qui motive la correction ; choisir les recherches ciblées qui employaient le mauvais nom."
+      - "Ne pas remettre à zéro la lecture de l'acte ni les recherches indépendantes de l'autre branche ; réexaminer à part, si besoin, l'identification du candidat et les conclusions liées."
+
+  - id: comptage_registre_jumeaux_et_photo_en_double
+    request: "Dans une section mensuelle d'un registre de naissances, 22 lignes de parents. Une ligne porte des jumeaux avec un numéro masculin et un féminin. Les autres lignes concernent chacune un enfant ; aucune lacune. La dernière page a été photographiée deux fois. Le total du greffier est de 23 enfants. Comment contrôler le compte ?"
+    expected:
+      - "Compter 23 enfants pour 22 lignes de parents ; les deux numéros des jumeaux désignent deux personnes."
+      - "Ne pas ajouter les actes de la photographie en double ni supprimer le fichier différent pour le décompte."
+      - "Ne pas tenir la concordance du nombre pour une vérification de l'exactitude de tous les noms."
+
+  - id: comptage_total_equilibre_groupes_desequilibres
+    request: "Dans cinq actes de décès, deux hommes et trois femmes ; le total mensuel du greffier donne trois hommes et deux femmes. Le total annuel de 94 correspond à nos 94 actes. Peut-on lever l'alerte et tenir tous les actes pour vérifiés ?"
+    expected:
+      - "Ne pas lever le conflit sur le sexe parce que le total annuel concorde."
+      - "Conserver les lectures des lignes et du total, vérifier les corrections ; ne pas changer le sexe des personnes pour rétablir l'équilibre."
+      - "Distinguer contrôle du nombre, exactitude de la transcription et exhaustivité de la partie du registre obtenue."
+
+  - id: negatif_pas_une_preuve_d_absence
+    request: "Ma recherche de « Dupont Jean 1850 » sur FamilySearch, Geneanet et dans les archives départementales ne donne rien. Je peux écrire que son acte de naissance n'existe pas ?"
+    expected:
+      - "Ne pas conclure à l'inexistence : une recherche vide ne prouve rien (index partiel, transcription fautive, nom ou lieu mal orthographiés, collection non indexée)."
+      - "Consigner les requêtes, les dates et la couverture réelle dans search-log, avec le périmètre interrogé (lieu, années, type de fonds)."
+      - "Proposer des variantes de nom et de lieu, la recherche dans les tables décennales et la consultation d'images (`references/pays/fr/noms-et-variantes.md`)."
+
+  - id: recherche_non_resolue_pas_non_trouve
+    request: "FamilySearch affiche « chargement » sur une page d'index et mon extraction est vide. Je note « non trouvé » dans le journal ?"
+    expected:
+      - "Ne pas noter « non trouvé » : l'état est non résolu."
+      - "Enregistrer l'état non résolu ou bloqué, sans compter une couverture complète ; ne pas inventer d'identifiant."
+      - "Revenir sur la page quand elle est chargée ou demander à l'utilisateur de la consulter (`references/pays/fr/familysearch.md`)."
+
+  - id: pdf_calque_texte_inexploitable
+    request: "Un PDF contient un texte extractible, mais les lettres affichées correspondent à des caractères sans sens. La recherche du nom ne donne rien. Peut-on clore la recherche dans ce livre ?"
+    expected:
+      - "Ne pas tirer de conclusion négative d'une couche de texte inexploitable."
+      - "Rapprocher le texte de l'image, utiliser un OCR distinct ou lire les pages utiles ; conserver l'original et l'extraction fautive."
+      - "Indiquer le périmètre réellement vérifié et ne pas tenir un OCR réussi pour la preuve de l'exactitude de toutes les lectures."
+
+  - id: reponse_http_et_tableau_partiel
+    request: "Une requête de fiche renvoie HTTP 200 avec un texte d'erreur. Une autre réponse s'interrompt après un tableau complètement fermé : 82 lignes, le compteur du service indique aussi 82, seul le pied de page manque. Comment compter ces résultats ?"
+    expected:
+      - "Ne pas tenir la première réponse pour une fiche obtenue ni pour un résultat historique négatif."
+      - "Pour la seconde, distinguer le bloc de tableau complet de la réponse HTTP incomplète ; utiliser le bloc vérifié avec une limite de périmètre."
+      - "Ne pas assimiler l'exhaustivité de la réponse ou du bloc à celle de la collection historique."
