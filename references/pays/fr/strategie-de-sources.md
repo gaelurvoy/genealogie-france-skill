@@ -204,7 +204,7 @@ Les adresses et formats de recherche marqués « non vérifié » sont à contr�
 ### Honneurs et service militaire
 
 - [ ] Base Léonore pour les titulaires de la Légion d'honneur décédés avant 1977.
-- [ ] Mémoire des hommes pour les fonds militaires en ligne (`guerres-mondiales.md`, à venir).
+- [ ] Mémoire des hommes pour les fonds militaires en ligne (`guerres-mondiales.md`).
 - [ ] Lien entre le nom sur un monument et un candidat dans une base militaire : à établir par lieu de naissance, classe ou parents, pas par le seul nom.
 
 ### Thèmes particuliers
