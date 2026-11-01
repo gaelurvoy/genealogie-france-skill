@@ -82,3 +82,6 @@ Voir `docs/etude-depots-2026-11.md`. À faire en priorité :
 
 - Tables décennales : début 1793, lacunaires jusqu'en 1802, complètes dès 1803 (Geneawiki) ; texte instituant non lu.
 - Données de personnes vivantes : recommandation de la CNIL du 9 décembre 2010 et arrêté de 2012 sur les matricules relevés (Revue française de Généalogie) ; cadre actuel (règlement européen de 2018, loi Informatique et Libertés) toujours à vérifier. Légifrance reste illisible par l'outil : textes officiels (art. L213-2, art. 30 du décret de 2017, art. L. 488) toujours à vérifier.
+- Tests ADN : références (art. 16-10 code civil, art. 226-28-1 code pénal, loi de bioéthique du 7 juillet 2011) citées par un cabinet d'avocats ; disposition sur les bases privées votée le 2 juillet 2026, adoption du texte le 9 juillet, censure par le Conseil constitutionnel le 23 juillet 2026 d'après un site d'avocat (source unique, à recouper avec la décision n° 2026-909 DC et Légifrance).
+- Mort pour la France : art. L. 511-1 cité par une réponse ministérielle de 2019 ; équivalence exacte avec L. 488 non établie.
+- SHD : Pau décrit (brochure 2021) ; Vincennes et Caen non lus.
