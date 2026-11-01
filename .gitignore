@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+/AGENTS.md
+
+# Données de recherche privées : créer les dossiers de cas hors de ce dépôt.
+/mon-dossier/
+/cases/
+/dossiers/
+/scans/
