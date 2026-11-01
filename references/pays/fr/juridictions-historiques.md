@@ -33,7 +33,7 @@ D'après les fiches des services d'archives :
 - **1667, Saint-Germain-en-Laye** : tenue en double exemplaire ; le premier reste dans la paroisse, le second va au greffe du juge royal.
 - **1736, déclaration royale du 9 avril** : le double devient une copie identique au premier. Avant 1736, chercher d'abord dans la collection de la paroisse (ou collection communale).
 - **1792, loi des 20-25 septembre** : l'enregistrement passe du curé au maire. Deux exemplaires : un en commune, un au greffe du tribunal civil.
-- **Tables décennales** : établies tous les dix ans à partir de 1803 d'après la fiche des Archives de Maine-et-Loire ; elles classent par initiale du nom les personnes citées dans les actes de la décennie. Les tables annuelles sont des index à la fin des registres. Le début exact de ces tables varie selon les sources : **à vérifier** pour le département et la commune concernés.
+- **Tables décennales** : établies tous les dix ans ; elles classent par initiale du nom les personnes citées dans les actes de la décennie. Les tables annuelles sont des index à la fin des registres. Deux fiches des Archives de Maine-et-Loire donnent des points de départ différents (1803 dans l'une, 1793 dans l'autre) : **à vérifier** pour le département et la commune concernés.
 
 Conséquence pratique : un registre manquant ou illisible dans la collection d'une commune peut exister dans le double du greffe, aujourd'hui aux archives départementales. Chercher les deux collections avant de déclarer l'acte introuvable.
 
