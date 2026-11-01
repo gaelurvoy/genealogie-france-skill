@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Register source-search leads (FamilySearch, GWAR, or any site via a manual JSON) in an existing case without asserting identities."""
+"""Register source-search leads (FamilySearch, or any site via a manual JSON) in an existing case without asserting identities."""
 
 from __future__ import annotations
 
@@ -24,13 +24,13 @@ def read_register(path, id_field):
         reader = csv.DictReader(handle)
         fields = reader.fieldnames
         if not fields or id_field not in fields:
-            raise SourceError(f"Некорректный реестр {path.name}.")
+            raise SourceError(f"Registre invalide {path.name}.")
         rows = list(reader)
     if any(None in row or any(value is None for value in row.values()) for row in rows):
-        raise SourceError(f"Повреждена строка CSV: {path.name}.")
+        raise SourceError(f"Ligne CSV corrompue : {path.name}.")
     ids = [row[id_field] for row in rows]
     if any(not value for value in ids) or len(set(ids)) != len(ids):
-        raise SourceError(f"Пустые или повторные ID в {path.name}.")
+        raise SourceError(f"ID vides ou en double dans {path.name}.")
     return fields, rows
 
 
@@ -54,11 +54,11 @@ def encode(value):
 def fs_items(data):
     candidates = data.get("candidates")
     if not isinstance(candidates, list):
-        raise SourceError("Передайте результат локального анализа фрагментов FamilySearch.")
+        raise SourceError("Fournissez le résultat de l'analyse locale des extraits FamilySearch.")
     for candidate in candidates:
         record, rid = candidate.get("record"), candidate.get("rid")
         if not rid or not isinstance(record, dict) or not isinstance(record.get("persons"), dict) or not record["persons"]:
-            raise SourceError("Некорректный кандидат FamilySearch.")
+            raise SourceError("Candidat FamilySearch invalide.")
         people = record["persons"]
         principal = next((pid for pid, person in people.items() if person.get("principal")), next(iter(people)))
         ark = people[principal].get("ark", "")
@@ -76,41 +76,11 @@ def fs_items(data):
                      "locations": locations}
         names = list(dict.fromkeys(name for person in people.values() for name in (person.get("names") or [person.get("name", "")]) if name))
         yield {"id": str(rid), "snapshot": record, "locations": locations,
-               "captured_at": record.get("captured_at", ""), "source_title": "FamilySearch — индекс записи " + str(rid),
-               "source_url_or_path": url, "repository_or_archive": "FamilySearch; архив оригинала уточнить",
+               "captured_at": record.get("captured_at", ""), "source_title": "FamilySearch — index de l'acte " + str(rid),
+               "source_url_or_path": url, "repository_or_archive": "FamilySearch ; archive de l'original à préciser",
                "archival_reference": encode(reference),
                "names_as_written": "; ".join(names),
-               "summary": "Кандидат из текстового фрагмента индекса; личность и родство требуют проверки."}
-
-
-# Report/hospital card routes reported by the contributor in PR #50 (2026-10-27);
-# POW card route reported by the contributor in PR #64 (2026-10-28).
-GWAR_CARD_PAGES = ("chelovek_donesenie", "chelovek_gospital", "chelovek_plen")
-
-
-def gwar_items(data):
-    if not isinstance(data.get("hits"), list):
-        raise SourceError("Для GWAR передайте результат search или volost.")
-    for hit in data["hits"]:
-        if not isinstance(hit, dict) or not hit.get("_id") or not isinstance(hit.get("_source"), dict):
-            raise SourceError("Некорректная карточка GWAR.")
-        source = hit["_source"]
-        identity = "|".join(str(hit.get(field, "")) for field in ("_index", "_type", "_id"))
-        name = " ".join(str(source.get(field) or "") for field in ("last_name", "first_name", "middle_name")).strip()
-        url = "https://gwar.mil.ru/heroes/"
-        if hit.get("_type") in GWAR_CARD_PAGES and re.fullmatch(r"[0-9]+", str(hit["_id"])):
-            url += f"{hit['_type']}{hit['_id']}/"
-        yield {"id": identity, "snapshot": hit, "captured_at": data.get("captured_at", ""),
-               "source_title": "GWAR — " + (name or str(hit["_id"])),
-               "source_url_or_path": url, "repository_or_archive": "GWAR; архив оригинала уточнить",
-               "archival_reference": encode({"card": identity, "documents_pages": source.get("documents_pages", {}),
-                                              "military_unit_name": source.get("military_unit_name", "")}),
-               "record_date": str(source.get("event_date_from") or ""),
-               # Report cards usually leave birth_place empty and fill volost/uezd/gubernia.
-               "place_as_written": ", ".join(str(source[field]) for field in (
-                   "birth_place", "birth_place_volost", "birth_place_uezd", "birth_place_gubernia") if source.get(field)),
-               "names_as_written": name,
-               "summary": "Карточка Первой мировой; место и одноимённые лица требуют проверки по документу."}
+               "summary": "Candidat issu d'un extrait de texte de l'index ; l'identité et la parenté restent à vérifier."}
 
 
 MANUAL_TEXT_FIELDS = ("source_url_or_path", "repository_or_archive", "archival_reference", "record_date",
@@ -119,35 +89,35 @@ MANUAL_ITEM_KEYS = {"id", "source_title", "snapshot", *MANUAL_TEXT_FIELDS}
 
 
 def manual_items(data):
-    """Validate a hand-described search in any source and yield items shaped like fs_items/gwar_items."""
+    """Validate a hand-described search in any source and yield items shaped like fs_items."""
     domain, query = data.get("source_or_domain"), data.get("query")
     if not isinstance(domain, str) or not domain.strip():
-        raise SourceError("Для manual укажите непустой source_or_domain.")
+        raise SourceError("Pour manual, indiquez un source_or_domain non vide.")
     if not (isinstance(query, dict) and query) and not (isinstance(query, str) and query.strip()):
-        raise SourceError("Для manual укажите query: непустой объект или строку.")
+        raise SourceError("Pour manual, indiquez query : un objet non vide ou une chaîne.")
     if "captured_at" in data and not isinstance(data["captured_at"], str):
-        raise SourceError("captured_at должен быть строкой.")
+        raise SourceError("captured_at doit être une chaîne.")
     if not isinstance(data.get("items"), list):
-        raise SourceError("Для manual items должен быть списком (пустым, если находок нет).")
+        raise SourceError("Pour manual, items doit être une liste (vide s'il n'y a rien de trouvé).")
     for number, item in enumerate(data["items"], 1):
         if not isinstance(item, dict):
-            raise SourceError(f"manual: элемент {number} должен быть объектом.")
+            raise SourceError(f"manual : l'élément {number} doit être un objet.")
         unknown = sorted(set(item) - MANUAL_ITEM_KEYS)
         if unknown:
-            raise SourceError(f"manual: элемент {number} содержит неизвестные поля: {', '.join(unknown)}.")
+            raise SourceError(f"manual : l'élément {number} contient des champs inconnus : {', '.join(unknown)}.")
         for field in ("id", "source_title"):
             if not isinstance(item.get(field), str) or not item[field].strip():
-                raise SourceError(f"manual: у элемента {number} нужно непустое поле {field}.")
+                raise SourceError(f"manual : l'élément {number} exige un champ {field} non vide.")
         for field in MANUAL_TEXT_FIELDS:
             if field in item and not isinstance(item[field], str):
-                raise SourceError(f"manual: поле {field} элемента {number} должно быть строкой.")
+                raise SourceError(f"manual : le champ {field} de l'élément {number} doit être une chaîne.")
         if "snapshot" in item and not isinstance(item["snapshot"], dict):
-            raise SourceError(f"manual: поле snapshot элемента {number} должно быть объектом.")
+            raise SourceError(f"manual : le champ snapshot de l'élément {number} doit être un objet.")
         yield {"id": item["id"], "snapshot": {"source_or_domain": domain.strip(), **item}, "captured_at": data.get("captured_at", ""),
                "source_title": item["source_title"],
                **{field: item.get(field, "") for field in MANUAL_TEXT_FIELDS if field not in ("repository_or_archive", "summary")},
-               "repository_or_archive": item.get("repository_or_archive") or "уточнить по источнику",
-               "summary": item.get("summary") or "Наводка из ручного поиска; личность и родство требуют проверки."}
+               "repository_or_archive": item.get("repository_or_archive") or "à préciser d'après la source",
+               "summary": item.get("summary") or "Piste issue d'une recherche manuelle ; l'identité et la parenté restent à vérifier."}
 
 
 def without_capture(value):
@@ -160,9 +130,6 @@ def without_capture(value):
 
 def snapshot_key(source, identity, snapshot):
     snapshot = without_capture(snapshot)
-    if source == "gwar" and isinstance(snapshot, dict):
-        # Search ranking varies between name and locality queries of the same card.
-        snapshot = {key: value for key, value in snapshot.items() if key not in ("_score", "sort", "_explanation")}
     return fingerprint({"source": source, "id": identity, "snapshot": snapshot})
 
 
@@ -170,23 +137,23 @@ def register(case, input_path, goal):
     case = outside_skill(case)
     input_bytes = Path(input_path).expanduser().read_bytes()
     data = json.loads(input_bytes.decode("utf-8-sig"))
-    if not isinstance(data, dict) or data.get("source") not in ("familysearch", "gwar", "manual"):
-        raise SourceError("Нужен JSON локального анализа FamilySearch, поиска GWAR или ручного поиска (source: manual).")
+    if not isinstance(data, dict) or data.get("source") not in ("familysearch", "manual"):
+        raise SourceError("Un JSON d'analyse locale FamilySearch ou de recherche manuelle (source: manual) est requis.")
     source = data["source"]
     # Validate the complete input before changing any register.
-    items = list({"familysearch": fs_items, "gwar": gwar_items, "manual": manual_items}[source](data))
+    items = list({"familysearch": fs_items, "manual": manual_items}[source](data))
     coverage = data.get("coverage")
     if source == "manual" and coverage is None:
         # Unknown coverage stays partial; do not force the researcher to invent completeness.
         coverage = {"complete": False}
     if not isinstance(coverage, dict) or type(coverage.get("complete")) is not bool:
-        raise SourceError("В результате отсутствует отчёт о покрытии.")
+        raise SourceError("Le résultat ne contient pas de rapport de couverture.")
     if source == "familysearch":
         if any(coverage.get(key) for key in ("unresolved_pages", "blocked_pages")):
             coverage = {**coverage, "complete": False}
     for name in ("person-register.csv", "claims-register.csv", "relationship-register.csv", "case-intake.yaml"):
         if not (case / name).is_file():
-            raise SourceError("Сначала создайте дело через init_case.py.")
+            raise SourceError("Créez d'abord le dossier avec init_case.py.")
     with state_lock(case / ".register-search.lock"):
         artifact_path, log_path = case / "artifact-register.csv", case / "search-log.csv"
         artifact_fields, artifacts = read_register(artifact_path, "artifact_id")
@@ -194,7 +161,7 @@ def register(case, input_path, goal):
         required_artifact = {"artifact_id", "access_notes", "originality", "directness", "status", "sha256", "independence_group"}
         required_log = {"search_id", "filters", "artifact_ids", "result_status"}
         if not required_artifact.issubset(artifact_fields) or not required_log.issubset(log_fields):
-            raise SourceError("Формат реестров не соответствует шаблонам навыка.")
+            raise SourceError("Le format des registres ne correspond pas aux modèles du skill.")
         existing_keys = {}
         artifact_ids, added = [], 0
         for item in items:
@@ -216,7 +183,7 @@ def register(case, input_path, goal):
                 existing = json.loads(content)
                 if (existing.get("source_record_id") != item["id"]
                         or without_capture(existing.get("record")) != without_capture(item["snapshot"])):
-                    raise SourceError("Сохранённый артефакт не соответствует исходной записи.")
+                    raise SourceError("L'artefact enregistré ne correspond pas à l'enregistrement source.")
             else:
                 atomic_bytes(snapshot, content)
             artifact_id = next_id(artifacts, "artifact_id", "A-")
@@ -227,12 +194,12 @@ def register(case, input_path, goal):
                         "source_type": "unknown" if source == "manual" else "index",
                         "originality": "unknown" if source == "manual" else "index",
                         "directness": "lead-only", "status": "lead-only",
-                        "provenance_level": ("Ручная заметка; происхождение первоисточника не проверено"
-                                             if source == "manual" else "источник индекса установлен; оригинал не проверен"),
+                        "provenance_level": ("Note manuelle ; provenance de la source primaire non vérifiée"
+                                             if source == "manual" else "source de l'index établie ; original non vérifié"),
                         "access_notes": f"{marker}; snapshot={snapshot.relative_to(case)}",
                         "sha256": hashlib.sha256(content).hexdigest(),
-                        "reliability_notes": "Совпадение — кандидат. Независимость не установлена; назначьте группу исходного документа после проверки."
-                        + (" Дата исходного получения неизвестна; captured_at — дата регистрации." if not item["captured_at"] else "")})
+                        "reliability_notes": "Une concordance n'est qu'un candidat. Indépendance non établie ; attribuez le groupe du document d'origine après vérification."
+                        + (" Date d'obtention d'origine inconnue ; captured_at est la date d'enregistrement." if not item["captured_at"] else "")})
             artifacts.append(row)
             existing_keys[key] = row
             artifact_ids.append(artifact_id)
@@ -250,12 +217,12 @@ def register(case, input_path, goal):
             row = {field: "" for field in log_fields}
             row.update({"search_id": next_id(logs, "search_id", "S-"), "timestamp": timestamp(), "research_goal": goal,
                         "query": encode(data.get("query", {"apid": data.get("apid")})),
-                        "source_or_domain": {"familysearch": "familysearch.org", "gwar": "gwar.mil.ru"}.get(source) or data["source_or_domain"],
+                        "source_or_domain": {"familysearch": "familysearch.org"}.get(source) or data["source_or_domain"],
                         "filters": encode({"key": log_marker, "coverage": coverage, "entities": data.get("entities"),
                                            "input": str(Path(input_path).expanduser().resolve()), "sha256": hashlib.sha256(input_bytes).hexdigest()}),
                         "result_status": status, "artifact_ids": ";".join(artifact_ids),
                         "blocker": encode(data["blocked"]) if data.get("blocked") else "",
-                        "next_step": "Проверить оригиналы, различить кандидатов и установить независимость; покрытие ограничено указанным набором."})
+                        "next_step": "Vérifier les originaux, départager les candidats et établir l'indépendance ; la couverture se limite à l'ensemble indiqué."})
             logs.append(row)
         # A rerun after an interruption between these writes reuses source_key and search_key.
         save_register(artifact_path, artifact_fields, artifacts)
@@ -265,16 +232,16 @@ def register(case, input_path, goal):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="Записать поисковые находки в существующие реестры как непроверенные артефакты.")
+    parser = argparse.ArgumentParser(description="Enregistre les trouvailles de recherche dans les registres existants comme artefacts non vérifiés.")
     parser.add_argument("--case-dir", required=True)
-    parser.add_argument("--input", required=True, help="Результат FamilySearch browser-import, GWAR search/volost или JSON ручного поиска (source: manual)")
+    parser.add_argument("--input", required=True, help="Résultat d'un import navigateur FamilySearch ou JSON de recherche manuelle (source: manual)")
     parser.add_argument("--research-goal", required=True)
     args = parser.parse_args(argv)
     try:
         output_json(register(args.case_dir, args.input, args.research_goal))
         return 0
     except (SourceError, OSError, ValueError, TypeError, KeyError) as exc:
-        print("Ошибка: " + (str(exc) if isinstance(exc, SourceError) else "Некорректный файл или ошибка локального ввода/вывода."), file=sys.stderr)
+        print("Erreur : " + (str(exc) if isinstance(exc, SourceError) else "Fichier invalide ou erreur locale d'entrée/sortie."), file=sys.stderr)
         return 1
 
 

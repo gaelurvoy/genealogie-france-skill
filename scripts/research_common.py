@@ -79,7 +79,7 @@ def outside_skill(path):
     path = Path(path).expanduser().resolve()
     root = Path(__file__).resolve().parent.parent
     if path == root or root in path.parents:
-        raise SourceError("Храните результаты исследования вне папки навыка.")
+        raise SourceError("Gardez les résultats de la recherche en dehors du dossier du skill.")
     return path
 
 
@@ -91,7 +91,7 @@ def state_lock(path):
     try:
         fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
     except FileExistsError as exc:
-        raise SourceError(f"Состояние занято: {path}. Проверьте процесс перед удалением lock-файла.") from exc
+        raise SourceError(f"État verrouillé : {path}. Vérifiez le processus avant de supprimer le fichier de verrou.") from exc
     try:
         with os.fdopen(fd, "w", encoding="utf-8") as handle:
             handle.write(str(os.getpid()))
@@ -105,9 +105,9 @@ class SameOriginRedirect(urllib.request.HTTPRedirectHandler):
         old = urllib.parse.urlsplit(request.full_url)
         new = urllib.parse.urlsplit(new_url)
         if (old.scheme, old.netloc) != (new.scheme, new.netloc):
-            raise SourceError("Источник перенаправляет на другой адрес; проверьте вход в браузере.", code)
+            raise SourceError("La source redirige vers une autre adresse ; vérifiez la connexion dans le navigateur.", code)
         if code in (301, 302, 303) and request.get_method() == "POST":
-            raise SourceError("Источник перенаправляет запрос; проверьте формат API и доступ.", code)
+            raise SourceError("La source redirige la requête ; vérifiez le format de l'API et l'accès.", code)
         return super().redirect_request(request, response, code, message, headers, new_url)
 
 
@@ -143,25 +143,25 @@ class SourceClient:
                 with self.opener.open(request, timeout=45) as response:
                     content = response.read().decode("utf-8")
                 if re.search(r'<(?:iframe|div|form)[^>]*(?:smartcaptcha|g-recaptcha|captcha-container)', content, re.IGNORECASE):
-                    raise SourceError("Источник показывает CAPTCHA; проверку проходит пользователь.", 403)
+                    raise SourceError("La source affiche un CAPTCHA ; c'est à l'utilisateur de le passer.", 403)
                 if not as_json:
                     return content
                 if content.lstrip().startswith("<"):
-                    raise SourceError("Вместо данных получена веб-страница; проверьте вход или CAPTCHA в браузере.", 403)
+                    raise SourceError("Une page web a été reçue à la place des données ; vérifiez la connexion ou le CAPTCHA dans le navigateur.", 403)
                 try:
                     return json.loads(content)
                 except json.JSONDecodeError as exc:
-                    raise SourceError("Источник вернул не JSON: возможен вход, CAPTCHA или изменение API.") from exc
+                    raise SourceError("La source n'a pas renvoyé de JSON : connexion, CAPTCHA ou changement d'API possible.") from exc
             except urllib.error.HTTPError as exc:
                 if exc.code in (401, 403, 429):
-                    raise SourceError(f"HTTP {exc.code}: запросы остановлены; проверьте доступ или лимит.", exc.code) from exc
+                    raise SourceError(f"HTTP {exc.code} : requêtes arrêtées ; vérifiez l'accès ou la limite.", exc.code) from exc
                 if exc.code not in (500, 502, 503, 504) or attempt == 2:
-                    raise SourceError(f"HTTP {exc.code}: источник недоступен.", exc.code) from exc
+                    raise SourceError(f"HTTP {exc.code} : source indisponible.", exc.code) from exc
                 retry_after = exc.headers.get("Retry-After")
                 if retry_after:
-                    raise SourceError("Источник просит повторить запрос позже; состояние сохранено.", exc.code) from exc
+                    raise SourceError("La source demande de réessayer plus tard ; l'état est conservé.", exc.code) from exc
             except (urllib.error.URLError, TimeoutError, socket.timeout, OSError) as exc:
                 if attempt == 2:
-                    raise SourceError("Сетевая ошибка или ошибка TLS; проверьте доступ к источнику.") from exc
+                    raise SourceError("Erreur réseau ou TLS ; vérifiez l'accès à la source.") from exc
             time.sleep(2 ** attempt)
-        raise SourceError("Источник недоступен.")
+        raise SourceError("Source indisponible.")

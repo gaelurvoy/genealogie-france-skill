@@ -1,96 +1,96 @@
-# Итоговое исследование родственных связей
+# Rapport final de recherche sur les liens de parenté
 
-Это основа отчёта, а не анкета. Сокращайте неприменимые разделы; неизвестное и ещё не проверенное отмечайте прямо, продолжая исследование.
+Ceci est une base de rapport, pas un questionnaire. Réduisez les sections inutiles ; signalez clairement ce qui est inconnu ou pas encore vérifié, en poursuivant la recherche.
 
-## 1. Исследовательский вопрос
+## 1. Question de recherche
 
-**Вопрос:**
+**Question :**
 
-**Период и география:**
+**Période et géographie :**
 
-**Ограничения:**
+**Limites :**
 
-## 2. Краткий вывод
+## 2. Conclusion en bref
 
-Коротко ответьте на исследовательский вопрос. Для каждой связи используйте статусы `hypothesis`, `single-source`, `corroborated`, `strongly-corroborated`, `contradicted` или `unresolved` и ссылки на артефакты `[A-....]`.
+Répondez brièvement à la question de recherche. Pour chaque lien, utilisez les statuts `hypothesis`, `single-source`, `corroborated`, `strongly-corroborated`, `contradicted` ou `unresolved` et des renvois aux artefacts `[A-....]`.
 
-## 3. Исходные данные
+## 3. Données de départ
 
-| Входной материал | Происхождение | Ограничения |
+| Matériau fourni | Provenance | Limites |
 |---|---|---|
 |  |  |  |
 
-## 4. Методика
+## 4. Méthode
 
-Опишите:
+Décrivez :
 
-- исторические юрисдикции;
-- языки и письменности;
-- варианты имён и топонимов;
-- типы просмотренных записей;
-- правила кроссподтверждения;
-- ограничения браузера, доступа и сохранности.
+- les juridictions historiques ;
+- les langues et les écritures ;
+- les variantes de noms et de toponymes ;
+- les types d'actes consultés ;
+- les règles de corroboration ;
+- les limites de navigation, d'accès et de conservation.
 
-## 5. Идентифицированные лица
+## 5. Personnes identifiées
 
-| Person ID | Имя/варианты | Даты | Места | Статус идентификации | Основание |
+| Person ID | Nom / variantes | Dates | Lieux | Statut d'identification | Fondement |
 |---|---|---|---|---|---|
 |  |  |  |  |  |  |
 
-## 6. Хронология
+## 6. Chronologie
 
-| Дата как в источнике | Нормализованная дата | Событие | Место и юрисдикция | Person ID | Артефакты |
+| Date selon la source | Date normalisée | Événement | Lieu et juridiction | Person ID | Artefacts |
 |---|---|---|---|---|---|
 |  |  |  |  |  |  |
 
-## 7. Проверка родственных связей
+## 7. Vérification des liens de parenté
 
-### R-....: P-.... — [тип связи] — P-....
+### R-.... : P-.... — [type de lien] — P-....
 
-**Статус:**
+**Statut :**
 
-**Поддерживающие цепочки:**
+**Chaînes de preuve :**
 
-Перечислите найденные цепочки со ссылками на артефакты и их independence group. Отсутствие второй цепочки ограничивает статус вывода, а не продолжение исследования.
+Listez les chaînes trouvées avec renvois aux artefacts et à leur independence group. L'absence d'une seconde chaîne limite le statut de la conclusion, pas la poursuite de la recherche.
 
-**Противоречия:**
+**Contradictions :**
 
-**Почему это те же лица:**
+**Pourquoi il s'agit des mêmes personnes :**
 
-**Альтернативные гипотезы:**
+**Hypothèses alternatives :**
 
-**Вывод:**
+**Conclusion :**
 
-## 8. Матрица утверждений
+## 8. Matrice des affirmations
 
-| Claim ID | Утверждение | Статус | Поддержка | Противоречия | Обоснование |
+| Claim ID | Affirmation | Statut | Appui | Contradictions | Justification |
 |---|---|---|---|---|---|
 |  |  |  |  |  |  |
 
-## 9. Существенные противоречия
+## 9. Contradictions importantes
 
-Для каждого конфликта укажите источники, возможные объяснения и запись, которая могла бы различить версии.
+Pour chaque conflit, indiquez les sources, les explications possibles et l'acte qui permettrait de départager les versions.
 
-## 10. Неудачные и неполные поиски
+## 10. Recherches infructueuses et incomplètes
 
-| Объём поиска | Результат | Ограничение | Почему это не доказательство отсутствия | Следующий путь |
+| Périmètre de recherche | Résultat | Limite | Pourquoi ce n'est pas une preuve d'absence | Piste suivante |
 |---|---|---|---|---|
 |  |  |  |  |  |
 
-Отдельно перечислите CAPTCHA, авторизацию, недоступные каталоги и несохранённые фонды.
+Listez à part les CAPTCHA, connexions, catalogues inaccessibles et fonds non conservés.
 
-## 11. Нерешённые вопросы и следующие шаги
+## 11. Questions non résolues et suites
 
-Запишите ближайшие полезные проверки и оставшиеся блокировки. Доступные действия выполняет агент; пользователю оставляют только шаги, действительно требующие его участия.
+Notez les prochaines vérifications utiles et les blocages restants. L'agent exécute les actions possibles ; on ne laisse à l'utilisateur que les étapes qui exigent réellement sa participation.
 
-Если полезен выбор маршрута или передача дела, расположите проверки по ожидаемой пользе с учётом усилий и зависимостей. В компактном списке или таблице поясните вопрос, источник и доступ, исполнителя и существенные зависимости. Стоимость и сроки укажите, если известны; непроверенный доступ и неизвестные затраты отметьте прямо. Число пунктов и поля адаптируйте к задаче.
+Si un choix de piste ou une transmission du dossier est utile, classez les vérifications par bénéfice attendu en tenant compte de l'effort et des dépendances. Dans une liste ou un tableau compact, précisez la question, la source et l'accès, l'exécutant et les dépendances importantes. Indiquez coût et délais s'ils sont connus ; signalez clairement un accès non vérifié ou un coût inconnu. Adaptez le nombre de points et les champs à la tâche.
 
-## 12. Реестр ключевых артефактов
+## 12. Registre des artefacts clés
 
-| Artifact ID | Источник | Тип | Архивная ссылка/URL | Independence group | Оценка |
+| Artifact ID | Source | Type | Cote d'archives / URL | Independence group | Évaluation |
 |---|---|---|---|---|---|
 |  |  |  |  |  |  |
 
-## 13. Ограничения и приватность
+## 13. Limites et vie privée
 
-Укажите, какие данные живых лиц скрыты, какие источники не были доступны и какие выводы могут измениться при появлении новых записей.
+Indiquez quelles données de personnes vivantes sont masquées, quelles sources n'étaient pas accessibles et quelles conclusions peuvent changer si de nouveaux actes apparaissent.

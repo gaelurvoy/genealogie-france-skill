@@ -1,21 +1,21 @@
-# Рабочее состояние дела
+# État de la recherche
 
-Необязательная основа рабочего плана: сокращайте разделы по задаче и продолжайте уже существующий план, если он есть. Очередь и блокировки — здесь, находки — в реестрах; не дублируйте их содержимое. Перед передачей или перерывом сохраните полезную точку продолжения.
+Base facultative du plan de travail : réduisez les sections selon la tâche et poursuivez le plan existant s'il y en a un. La file et les blocages vont ici, les trouvailles dans les registres ; ne dupliquez pas leur contenu. Avant une transmission ou une pause, notez un point de reprise utile.
 
-## Очередь проверок
-<!-- по одной строке: вопрос или родственное звено → источник → что именно проверить → зависимость -->
+## File de vérifications
+<!-- une ligne par entrée : question ou maillon de parenté → source → ce qu'il faut vérifier → dépendance -->
 - [ ]
 
-## Заблокированные маршруты
-<!-- источник, причина (CAPTCHA, вход, недоступен), дата, что нужно от пользователя -->
+## Pistes bloquées
+<!-- source, cause (CAPTCHA, connexion, indisponible), date, ce qu'il faut de la part de l'utilisateur -->
 -
 
-## Исключённые кандидаты
-<!-- person_id или описание, основание исключения, артефакты -->
+## Candidats écartés
+<!-- person_id ou description, motif de l'exclusion, artefacts -->
 -
 
-## Открытые вопросы пользователю
+## Questions ouvertes à l'utilisateur
 -
 
-## Последняя точка
-<!-- дата, что сделано последним, с чего продолжать -->
+## Dernier point
+<!-- date, dernière action faite, par où reprendre -->

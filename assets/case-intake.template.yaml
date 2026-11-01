@@ -1,16 +1,16 @@
-# Заполняйте из запроса и находок; неизвестные поля не требуют отдельного вопроса пользователю.
-# Оставляйте неизвестное пустым и дополняйте по ходу поиска.
+# Remplissez à partir de la demande et des trouvailles ; un champ inconnu ne justifie pas une question à l'utilisateur.
+# Laissez l'inconnu vide et complétez au fil de la recherche.
 case_id: ""
 created_at: ""
 research_question: ""
 subject_label: ""
-requested_output_language: "auto"  # auto = язык сообщений пользователя (en, uk, ru, pl, de...)
+requested_output_language: "auto"  # auto = langue des messages de l'utilisateur (fr, en, de, es...)
 
 scope:
   target_relationship: ""
   time_range: ""
   geographic_scope: []
-  allowed_sources: []  # пусто = обычные доступные источники по задаче; ограничивать только по явному указанию
+  allowed_sources: []  # vide = sources courantes disponibles pour la tâche ; ne restreindre que sur indication explicite
   prohibited_sources: []
   paid_sources_allowed: false
   third_party_upload_allowed: false
@@ -35,11 +35,11 @@ subjects:
     notes: ""
 
 prior_family_research:
-  asked: false  # общий вопрос об имеющихся материалах, если они ещё не описаны (SKILL.md, шаг 1, п. 6)
-  researchers: []  # кто из родственников уже искал и что нашёл
-  family_pages: []  # семейные страницы и деревья, уже сообщённые пользователем или найденные при поиске
-  holders_of_materials: []  # у кого хранятся документы, письма, альбомы, семейные записи, награды
-  notes: ""  # если ответа пока нет, отметить это и продолжить исследование
+  asked: false  # question générale sur les matériaux existants, s'ils ne sont pas encore décrits (SKILL.md, étape 1, point 6)
+  researchers: []  # quels parents ont déjà cherché et ce qu'ils ont trouvé
+  family_pages: []  # pages et arbres familiaux déjà signalés par l'utilisateur ou trouvés en cherchant
+  holders_of_materials: []  # qui conserve documents, lettres, albums, notes de famille, décorations
+  notes: ""  # sans réponse pour l'instant, le noter et poursuivre la recherche
 
 input_materials: []
 

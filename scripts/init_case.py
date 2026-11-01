@@ -28,15 +28,15 @@ def quote_yaml(value: str) -> str:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Создаёт структуру дела для исследования родственных связей."
+        description="Crée la structure d'un dossier de recherche sur les liens de parenté."
     )
-    parser.add_argument("--case-dir", required=True, help="Директория нового дела")
-    parser.add_argument("--research-question", required=True, help="Главный исследовательский вопрос")
-    parser.add_argument("--subject-label", default="", help="Краткая метка основного человека")
+    parser.add_argument("--case-dir", required=True, help="Dossier du nouveau cas")
+    parser.add_argument("--research-question", required=True, help="Question de recherche principale")
+    parser.add_argument("--subject-label", default="", help="Étiquette courte de la personne principale")
     parser.add_argument(
         "--force",
         action="store_true",
-        help="Перезаписать только файлы шаблонов; не удаляет иные файлы",
+        help="Écraser uniquement les fichiers modèles ; ne supprime aucun autre fichier",
     )
     return parser.parse_args()
 
@@ -49,7 +49,7 @@ def main() -> int:
 
     if case_dir == script_dir.parent or script_dir.parent in case_dir.parents:
         print(
-            "Ошибка: храните дело вне папки навыка, например ~/kinship-cases/my-case.",
+            "Erreur : gardez le dossier du cas en dehors du dossier du skill, par exemple ~/dossiers-genealogie/mon-cas.",
             file=sys.stderr,
         )
         return 2
@@ -57,22 +57,22 @@ def main() -> int:
     missing = [name for name in ASSET_FILES if not (assets_dir / name).is_file()]
     if missing:
         print(
-            "Ошибка: в skill отсутствуют шаблоны: " + ", ".join(missing),
+            "Erreur : modèles manquants dans le skill : " + ", ".join(missing),
             file=sys.stderr,
         )
         return 2
 
     if case_dir.exists() and not case_dir.is_dir():
-        print(f"Ошибка: {case_dir} существует и не является директорией.", file=sys.stderr)
+        print(f"Erreur : {case_dir} existe et n'est pas un dossier.", file=sys.stderr)
         return 2
 
     case_dir.mkdir(parents=True, exist_ok=True)
     conflicts = [dest for dest in ASSET_FILES.values() if (case_dir / dest).exists()]
     if conflicts and not args.force:
         print(
-            "Ошибка: целевые файлы уже существуют: "
+            "Erreur : les fichiers cibles existent déjà : "
             + ", ".join(conflicts)
-            + ". Продолжайте работу с существующим делом. Для намеренного сброса шаблонов есть --force.",
+            + ". Poursuivez le travail sur le dossier existant. Pour réinitialiser volontairement les modèles, utilisez --force.",
             file=sys.stderr,
         )
         return 2
@@ -99,12 +99,12 @@ def main() -> int:
     }
     for old, new in replacements.items():
         if old not in text:
-            print(f"Ошибка: маркер шаблона не найден: {old}", file=sys.stderr)
+            print(f"Erreur : repère du modèle introuvable : {old}", file=sys.stderr)
             return 3
         text = text.replace(old, new, 1)
     intake_path.write_text(text, encoding="utf-8")
 
-    print(f"Дело создано: {case_dir}")
+    print(f"Dossier créé : {case_dir}")
     for dest_name in ASSET_FILES.values():
         print(f"- {dest_name}")
     print("- photos/README.md")

@@ -106,7 +106,7 @@ class AuditCase(unittest.TestCase):
         proc = subprocess.run([sys.executable, str(SCRIPTS / "hash_artifact.py"), str(self.case / "missing")],
                               capture_output=True, encoding="utf-8", env=env)
         self.assertEqual(proc.returncode, 2, proc.stderr)
-        self.assertIn("Ошибка: файл не найден", proc.stderr)
+        self.assertIn("Erreur : fichier introuvable", proc.stderr)
         for script in ("audit_evidence.py", "build_pdf.py", "hash_artifact.py", "init_case.py"):
             with self.subTest(script=script, isolated=True):
                 proc = subprocess.run([sys.executable, "-I", str(SCRIPTS / script), "--help"],
@@ -115,7 +115,7 @@ class AuditCase(unittest.TestCase):
 
     def test_init_creates_research_state(self):
         text = (self.case / "research-state.md").read_text(encoding="utf-8")
-        self.assertIn("## Очередь проверок", text)
+        self.assertIn("## File de vérifications", text)
 
     def test_partial_report_without_claims_has_no_length_gate(self):
         self.append("final-report.md", *[f"Limite de recherche {n} : source indisponible." for n in range(15)])

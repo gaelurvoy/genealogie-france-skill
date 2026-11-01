@@ -20,9 +20,9 @@ def sha256_file(path: Path) -> str:
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Вычисляет SHA-256 локального артефакта.")
-    parser.add_argument("path", help="Путь к файлу")
-    parser.add_argument("--json", action="store_true", help="Вывести JSON")
+    parser = argparse.ArgumentParser(description="Calcule le SHA-256 d'un artefact local.")
+    parser.add_argument("path", help="Chemin du fichier")
+    parser.add_argument("--json", action="store_true", help="Afficher le résultat en JSON")
     return parser.parse_args()
 
 
@@ -30,10 +30,10 @@ def main() -> int:
     args = parse_args()
     path = Path(args.path).expanduser().resolve()
     if not path.exists():
-        print(f"Ошибка: файл не найден: {path}", file=sys.stderr)
+        print(f"Erreur : fichier introuvable : {path}", file=sys.stderr)
         return 2
     if not path.is_file():
-        print(f"Ошибка: путь не является файлом: {path}", file=sys.stderr)
+        print(f"Erreur : le chemin n'est pas un fichier : {path}", file=sys.stderr)
         return 2
 
     stat = path.stat()

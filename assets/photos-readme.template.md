@@ -1,16 +1,16 @@
-# Фотографии: <ФИО> (<годы жизни>)
+# Photographies : <NOM Prénom> (<années de vie>)
 
-Заполняйте известное; для неизвестной даты или подписи так и укажите, не задерживая остальной поиск.
+Renseignez ce qui est connu ; pour une date ou une légende inconnue, l'indiquer tel quel sans retarder le reste de la recherche.
 
-Собрано <ГГГГ-ММ-ДД>. Источники: <документы пользователя; страницы семьи с URL>.
+Rassemblées le <AAAA-MM-JJ>. Sources : <documents de l'utilisateur ; pages de famille avec URL>.
 
-| Файл | Что на снимке | Когда | Откуда | Размер |
+| Fichier | Ce que montre la photo | Quand | Provenance | Taille |
 |---|---|---|---|---|
-| 01_<что-на-снимке>_<год>.jpg | <описание; для группового снимка — кто указан в подписи и откуда подпись> | <дата или диапазон; основание датировки> | <URL или документ> | <ширина×высота> |
+| 01_<contenu-de-la-photo>_<année>.jpg | <description ; pour une photo de groupe, qui est nommé dans la légende et d'où vient la légende> | <date ou fourchette ; base de la datation> | <URL ou document> | <largeur×hauteur> |
 
-## Примечания
+## Remarques
 
-- **Подписи и опознание.** <Что известно только по подписи семьи; что не проверено.>
-- **Расхождения с документами.** <Место или год на подписи не совпадает с документами — обе версии.>
-- **Где ещё могут быть снимки.** <Альбомы у родственников, музеи, архивные фотофонды.>
-- **Где искали без результата.** <Источники с пустым результатом.>
+- **Légendes et identification.** <Ce qui ne repose que sur la légende familiale ; ce qui n'est pas vérifié.>
+- **Écarts avec les documents.** <Lieu ou année de la légende en désaccord avec les documents : donner les deux versions.>
+- **Où d'autres photos peuvent se trouver.** <Albums chez des parents, musées, fonds photographiques d'archives.>
+- **Où l'on a cherché sans résultat.** <Sources restées vides.>
