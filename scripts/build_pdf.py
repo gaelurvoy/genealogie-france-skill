@@ -68,30 +68,30 @@ class VisibleText(html.parser.HTMLParser):
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         if tag in ACTIVE_TAGS:
-            self.problems.append(f"активный или внешний HTML запрещён: <{tag}>")
+            self.problems.append(f"HTML actif ou externe interdit : <{tag}>")
         elif tag not in STATIC_TAGS:
             self.problems.append(
-                "незаполненный плейсхолдер или неподдерживаемый тег: "
+                "espace réservé non rempli ou balise non prise en charge : "
                 + (self.get_starttag_text() or f"<{tag}>")
             )
         attributes = dict(attrs)
         if tag == "meta" and (attributes.get("http-equiv") or "").strip().lower() == "refresh":
-            self.problems.append("автоматический переход meta refresh запрещён")
+            self.problems.append("la redirection automatique meta refresh est interdite")
         for key, value in attrs:
             if key.startswith("on") or key in {"srcdoc", "ping", "action", "formaction", "srcset"}:
-                self.problems.append(f"активный или неподдерживаемый атрибут запрещён: {key}")
+                self.problems.append(f"attribut actif ou non pris en charge interdit : {key}")
             if value and PLACEHOLDER_RE.search(value):
-                self.problems.append(f"незаполненный плейсхолдер в атрибуте {key}: {value}")
+                self.problems.append(f"espace réservé non rempli dans l'attribut {key} : {value}")
             if key == "href" and tag in {"a", "area"} and value:
                 try:
                     target = urlsplit(re.sub(r"[\x00-\x20\x7f]", "", value))
                 except ValueError:
-                    self.problems.append(f"некорректная ссылка: {value}")
+                    self.problems.append(f"lien invalide : {value}")
                     continue
                 if target.scheme.lower() not in {"", "http", "https", "mailto", "file"}:
-                    self.problems.append(f"небезопасная схема ссылки: {value}")
+                    self.problems.append(f"schéma de lien non sûr : {value}")
                 elif (not target.scheme or target.scheme == "file") and target.netloc not in {"", "localhost"}:
-                    self.problems.append(f"сетевая файловая ссылка запрещена: {value}")
+                    self.problems.append(f"lien de fichier réseau interdit : {value}")
         if tag in ("style", "script", "title"):
             self.skip += 1
         if tag == "img":
@@ -112,21 +112,21 @@ class VisibleText(html.parser.HTMLParser):
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Собирает читаемую PDF-версию отчёта из HTML (SKILL.md, шаг 12)."
+        description="Produit une version PDF lisible du rapport à partir du HTML (SKILL.md, étape 12)."
     )
-    parser.add_argument("--html", required=True, help="HTML-файл отчёта (обычно <дело>/report.html)")
-    parser.add_argument("--out", help="Путь к PDF; по умолчанию рядом с HTML")
+    parser.add_argument("--html", required=True, help="Fichier HTML du rapport (en général <dossier>/report.html)")
+    parser.add_argument("--out", help="Chemin du PDF ; par défaut à côté du HTML")
     parser.add_argument(
         "--check-only",
         action="store_true",
-        help="Только проверить текст и изображения, PDF не собирать",
+        help="Vérifier seulement le texte et les images, sans produire le PDF",
     )
     # Accepted for older invocations; presentation choices no longer block printing.
     parser.add_argument("--allow-service-ids", action="store_true", help=argparse.SUPPRESS)
-    parser.add_argument("--chrome", help="Путь к Chrome/Chromium/Edge; иначе переменная CHROME_PATH или автопоиск")
+    parser.add_argument("--chrome", help="Chemin de Chrome/Chromium/Edge ; sinon variable CHROME_PATH ou détection automatique")
     parser.add_argument(
         "--png-dir",
-        help="Отрисовать страницы PDF в PNG для визуальной проверки (нужен установленный pypdfium2)",
+        help="Rendre les pages du PDF en PNG pour contrôle visuel (pypdfium2 requis)",
     )
     return parser.parse_args()
 
@@ -140,22 +140,22 @@ def inspect_html(source: str, html_path: Path) -> tuple[list[str], list[str]]:
     problems = parser.problems[:]
     placeholders = sorted(set(PLACEHOLDER_RE.findall(text)))
     if placeholders:
-        problems.append("незаполненный плейсхолдер <…>: " + ", ".join(placeholders[:10]))
+        problems.append("espace réservé <…> non rempli : " + ", ".join(placeholders[:10]))
 
     missing: list[str] = []
     for src in parser.images:
         if not src or "<" in src:
-            missing.append(src or "<пустой src>")
+            missing.append(src or "<src vide>")
             continue
         try:
             target = urlsplit(src)
         except ValueError:
-            problems.append(f"некорректный путь изображения: {src}")
+            problems.append(f"chemin d'image invalide : {src}")
             continue
         if target.scheme.lower() == "data" and src.lower().startswith("data:image/"):
             continue
         if target.scheme.lower() not in {"", "file"} or target.netloc not in {"", "localhost"}:
-            problems.append(f"изображение должно быть локальным или data:image: {src}")
+            problems.append(f"l'image doit être locale ou data:image : {src}")
             continue
         image_path = Path(url2pathname(target.path)) if target.scheme else Path(unquote(target.path))
         if not (html_path.parent / image_path).is_file():
@@ -184,12 +184,12 @@ def find_chrome(explicit: str | None) -> str | None:
 def print_pdf(chrome: str, html_path: Path, out_path: Path) -> int:
     html_path, out_path = html_path.resolve(), out_path.resolve()
     if html_path == out_path or (out_path.exists() and html_path.samefile(out_path)):
-        print("Ошибка: исходный HTML и выходной PDF должны быть разными файлами.", file=sys.stderr)
+        print("Erreur : le HTML source et le PDF de sortie doivent être des fichiers différents.", file=sys.stderr)
         return 2
     source = html_path.read_text(encoding="utf-8")
     problems, missing = inspect_html(source, html_path)
     if problems or missing:
-        print("Ошибка: HTML не прошёл проверку перед печатью: " + "; ".join(problems + missing), file=sys.stderr)
+        print("Erreur : le HTML n'a pas passé la vérification avant impression : " + "; ".join(problems + missing), file=sys.stderr)
         return 1
     # The first policy is enforced before any report content is parsed. A trusted
     # local base preserves relative image paths while the temporary copy is printed.
@@ -251,41 +251,41 @@ def render_png(pdf_path: Path, png_dir: Path) -> None:
         import pypdfium2 as pdfium  # type: ignore
     except ImportError:
         print(
-            "pypdfium2 не установлен: страницы не отрисованы. Просмотрите PDF другим способом "
-            "(встроенный просмотр PDF агента, pdftoppm, системный просмотрщик)."
+            "pypdfium2 n'est pas installé : pages non rendues. Consultez le PDF autrement "
+            "(visionneuse PDF intégrée de l'agent, pdftoppm, visionneuse du système)."
         )
         return
     png_dir.mkdir(parents=True, exist_ok=True)
     pdf = pdfium.PdfDocument(str(pdf_path))
     for index in range(len(pdf)):
         pdf[index].render(scale=1.3).to_pil().save(png_dir / f"page{index + 1}.png")
-    print(f"Страницы отрисованы: {png_dir} ({len(pdf)} шт.)")
+    print(f"Pages rendues : {png_dir} ({len(pdf)})")
 
 
 def main() -> int:
     args = parse_args()
     html_path = Path(args.html).expanduser().resolve()
     if not html_path.is_file():
-        print(f"Ошибка: нет файла {html_path}", file=sys.stderr)
+        print(f"Erreur : fichier absent {html_path}", file=sys.stderr)
         return 2
 
     problems, missing = check_html(html_path)
     if missing:
-        print("Ошибка: не найдены изображения: " + ", ".join(missing), file=sys.stderr)
+        print("Erreur : images introuvables : " + ", ".join(missing), file=sys.stderr)
     if problems:
-        print("HTML не прошёл проверку:", file=sys.stderr)
+        print("Le HTML n'a pas passé la vérification :", file=sys.stderr)
         for problem in problems:
             print(f"- {problem}", file=sys.stderr)
     if missing or problems:
         return 1
     if args.check_only:
-        print("Проверка пройдена.")
+        print("Vérification réussie.")
         return 0
 
     chrome = find_chrome(args.chrome)
     if not chrome:
         print(
-            "Ошибка: не найден Chrome, Chromium или Edge. Укажите путь через --chrome или CHROME_PATH.",
+            "Erreur : Chrome, Chromium ou Edge introuvable. Indiquez le chemin avec --chrome ou CHROME_PATH.",
             file=sys.stderr,
         )
         return 2
@@ -294,13 +294,13 @@ def main() -> int:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     code = print_pdf(chrome, html_path, out_path)
     if code:
-        print("Ошибка: браузер не смог напечатать PDF.", file=sys.stderr)
+        print("Erreur : le navigateur n'a pas pu imprimer le PDF.", file=sys.stderr)
         return code
 
-    print(f"PDF собран: {out_path} (страниц: {count_pages(out_path)}, {out_path.stat().st_size // 1024} КБ)")
+    print(f"PDF produit : {out_path} (pages : {count_pages(out_path)}, {out_path.stat().st_size // 1024} Ko)")
     if args.png_dir:
         render_png(out_path, Path(args.png_dir).expanduser().resolve())
-    print("Просмотрите каждую страницу перед отправкой пользователю (SKILL.md, шаг 12, п. 8).")
+    print("Parcourez chaque page avant de la remettre à l'utilisateur (SKILL.md, étape 12, point 8).")
     return 0
 
 

@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Собирает из одинаково устроенных сканов ленты-обзоры одной графы.
+"""Assemble, à partir de scans de même mise en page, des bandes de survol d'une même colonne.
 
-Из каждого кадра вырезается одна и та же область (например, графа родителей
-в метрической книге или строка «Фамилия, имя и отчество домохозяина»
-в подворной карточке), при необходимости поворачивается, усиливается по
-контрасту и подписывается номером кадра. Полосы складываются в ленты по
-N кадров, чтобы просматривать сотни кадров быстро, а кандидатов затем
-открывать в полном разрешении. Требует Pillow (`pip install pillow`).
+Dans chaque vue, on découpe la même zone (par exemple la colonne des parents
+dans un registre paroissial, ou la ligne « Nom, prénoms et profession du chef
+de ménage » dans une feuille de recensement), on la fait pivoter si besoin, on
+renforce le contraste et on la légende avec le numéro de la vue. Les bandes
+sont réunies en planches de N vues pour parcourir des centaines de vues
+rapidement, puis ouvrir les candidats en pleine résolution. Requiert Pillow
+(`pip install pillow`).
 """
 
 from __future__ import annotations
@@ -43,10 +44,10 @@ def select_frames(directory: Path, first: int | None, last: int | None) -> list[
 def parse_box(value: str) -> tuple[float, float, float, float]:
     parts = [float(x) for x in value.split(",")]
     if len(parts) != 4:
-        raise argparse.ArgumentTypeError("нужно четыре доли через запятую: x0,y0,x1,y1")
+        raise argparse.ArgumentTypeError("il faut quatre fractions séparées par des virgules : x0,y0,x1,y1")
     x0, y0, x1, y1 = parts
     if not (0 <= x0 < x1 <= 1 and 0 <= y0 < y1 <= 1):
-        raise argparse.ArgumentTypeError("доли должны быть в [0, 1], x0 < x1, y0 < y1")
+        raise argparse.ArgumentTypeError("les fractions doivent être dans [0, 1], avec x0 < x1 et y0 < y1")
     return x0, y0, x1, y1
 
 
@@ -66,7 +67,7 @@ def make_strip(path: Path, box, half: str, rotate: int, width: int, contrast: fl
     x0, y0, x1, y1 = box
     pixels = (int(w * x0), int(h * y0), int(w * x1), int(h * y1))
     if pixels[2] <= pixels[0] or pixels[3] <= pixels[1]:
-        raise ValueError(f"область после округления пуста: {path.name}")
+        raise ValueError(f"zone vide après arrondi : {path.name}")
     strip = image.crop(pixels)
     if contrast != 1.0:
         strip = ImageEnhance.Contrast(strip).enhance(contrast)
@@ -78,16 +79,16 @@ def build_sheets(frames, box, half, rotate, width, contrast, per_sheet, out_dir:
     from PIL import Image, ImageDraw
 
     if "/" in prefix or "\\" in prefix:
-        raise ValueError("--prefix должен быть префиксом имени, а не путём")
+        raise ValueError("--prefix doit être un préfixe de nom, pas un chemin")
     numbers = [frame_number(path) for path in frames]
     if len(numbers) != len(set(numbers)):
-        raise ValueError("номера кадров повторяются; выберите серию с однозначными номерами")
+        raise ValueError("des numéros de vue se répètent ; choisissez une série à numéros uniques")
     chunks = [frames[start : start + per_sheet] for start in range(0, len(frames), per_sheet)]
     targets = [out_dir / f"{prefix}{frame_number(chunk[0]):04d}-{frame_number(chunk[-1]):04d}.jpg"
                for chunk in chunks]
     for target in targets:
         if target.exists() or target.is_symlink():
-            raise FileExistsError(f"файл уже существует, перезапись запрещена: {target}")
+            raise FileExistsError(f"le fichier existe déjà, écrasement interdit : {target}")
 
     label_width = 70
     written = []
@@ -111,19 +112,19 @@ def build_sheets(frames, box, half, rotate, width, contrast, per_sheet, out_dir:
 
 
 def parse_args(argv=None) -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Собирает ленты-обзоры одной графы из серии сканов.")
-    parser.add_argument("directory", help="Папка с кадрами; номер кадра — последнее число в имени файла")
-    parser.add_argument("--out", required=True, help="Папка для лент (создаётся при необходимости)")
-    parser.add_argument("--box", type=parse_box, required=True, help="Область графы долями кадра после поворота: x0,y0,x1,y1")
-    parser.add_argument("--first", type=int, help="Первый номер кадра")
-    parser.add_argument("--last", type=int, help="Последний номер кадра")
+    parser = argparse.ArgumentParser(description="Assemble des bandes de survol d'une même colonne à partir d'une série de scans.")
+    parser.add_argument("directory", help="Dossier des vues ; le numéro de vue est le dernier nombre du nom de fichier")
+    parser.add_argument("--out", required=True, help="Dossier des planches (créé si nécessaire)")
+    parser.add_argument("--box", type=parse_box, required=True, help="Zone de la colonne en fractions de la vue après rotation : x0,y0,x1,y1")
+    parser.add_argument("--first", type=int, help="Premier numéro de vue")
+    parser.add_argument("--last", type=int, help="Dernier numéro de vue")
     parser.add_argument("--half", choices=["none", "left", "right", "auto"], default="none",
-                        help="Половина разворота; auto берёт правую половину у альбомных кадров")
-    parser.add_argument("--rotate", type=int, choices=[0, 90, -90, 180], default=0, help="Поворот перед вырезкой, градусы")
-    parser.add_argument("--per-sheet", type=int, default=12, help="Кадров на ленту (по умолчанию 12)")
-    parser.add_argument("--width", type=int, default=1000, help="Ширина полосы в пикселях")
-    parser.add_argument("--contrast", type=float, default=1.0, help="Усиление контраста (1.0 — без изменений)")
-    parser.add_argument("--prefix", default="strip-", help="Префикс имён лент")
+                        help="Moitié de la double page ; auto prend la moitié droite pour les vues en paysage")
+    parser.add_argument("--rotate", type=int, choices=[0, 90, -90, 180], default=0, help="Rotation avant découpe, en degrés")
+    parser.add_argument("--per-sheet", type=int, default=12, help="Vues par planche (12 par défaut)")
+    parser.add_argument("--width", type=int, default=1000, help="Largeur de la bande en pixels")
+    parser.add_argument("--contrast", type=float, default=1.0, help="Renforcement du contraste (1.0 = inchangé)")
+    parser.add_argument("--prefix", default="strip-", help="Préfixe des noms de planches")
     return parser.parse_args(argv)
 
 
@@ -132,18 +133,18 @@ def main(argv=None) -> int:
     try:
         import PIL  # noqa: F401
     except ImportError:
-        print("Ошибка: нужен Pillow (pip install pillow)", file=sys.stderr)
+        print("Erreur : Pillow est requis (pip install pillow)", file=sys.stderr)
         return 2
     directory = Path(args.directory).expanduser()
     if not directory.is_dir():
-        print(f"Ошибка: папка не найдена: {directory}", file=sys.stderr)
+        print(f"Erreur : dossier introuvable : {directory}", file=sys.stderr)
         return 2
     if args.per_sheet < 1 or args.width < 50:
-        print("Ошибка: --per-sheet должно быть ≥ 1, --width ≥ 50", file=sys.stderr)
+        print("Erreur : --per-sheet doit être ≥ 1 et --width ≥ 50", file=sys.stderr)
         return 2
     frames = select_frames(directory, args.first, args.last)
     if not frames:
-        print("Ошибка: в заданном диапазоне нет кадров", file=sys.stderr)
+        print("Erreur : aucune vue dans la plage donnée", file=sys.stderr)
         return 1
     out_dir = Path(args.out).expanduser()
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -151,11 +152,11 @@ def main(argv=None) -> int:
         written = build_sheets(frames, args.box, args.half, args.rotate, args.width, args.contrast,
                                args.per_sheet, out_dir, args.prefix)
     except (OSError, ValueError) as exc:
-        print(f"Ошибка: {exc}", file=sys.stderr)
+        print(f"Erreur : {exc}", file=sys.stderr)
         return 2
     for path in written:
         print(path)
-    print(f"Кадров: {len(frames)}; лент: {len(written)}", file=sys.stderr)
+    print(f"Vues : {len(frames)} ; planches : {len(written)}", file=sys.stderr)
     return 0
 
 

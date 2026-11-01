@@ -1,4 +1,4 @@
-"""Ленты-обзоры: выбор кадров по номерам, вырезка графы и разбиение на ленты."""
+"""Bandes de survol : choix des vues par numéro, découpe de la colonne et répartition en planches."""
 
 from __future__ import annotations
 
@@ -12,7 +12,7 @@ from scripts.scan_montage import frame_number, main, parse_box, select_frames
 
 try:
     from PIL import Image, ImageDraw
-except ImportError:  # Pillow — необязательная зависимость
+except ImportError:  # Pillow est une dépendance facultative
     Image = None
 
 
@@ -36,7 +36,7 @@ class FrameSelection(unittest.TestCase):
                 parse_box(bad)
 
 
-@unittest.skipIf(Image is None, "Pillow не установлен")
+@unittest.skipIf(Image is None, "Pillow n'est pas installé")
 class Montage(unittest.TestCase):
     def make_frames(self, folder: Path, count: int, landscape: bool):
         size = (400, 200) if landscape else (200, 400)
@@ -112,7 +112,7 @@ class Montage(unittest.TestCase):
             with contextlib.redirect_stderr(error):
                 code = main([str(src), "--out", str(out), "--box", "0,0,0.001,0.5"])
             self.assertEqual(code, 2)
-            self.assertIn("после округления пуста", error.getvalue())
+            self.assertIn("vide après arrondi", error.getvalue())
             self.assertEqual(list(out.iterdir()), [])
 
     def test_prefix_cannot_escape_output_directory(self):
