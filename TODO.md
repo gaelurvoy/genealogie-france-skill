@@ -95,3 +95,11 @@ Voir `docs/etude-depots-2026-11.md`. À faire en priorité :
 - `scripts/run_evals.py` : exécute les cas de `evals/` avec la CLI `claude` (réponse en lecture seule, puis juge sans outils). Options `--dry-run`, `--only`, `--file`, `--limit`, `--model`, `--out`. Nécessite PyYAML. Chaque cas coûte deux appels du modèle.
 - Premier essai réel sur un cas (`negatif_pas_une_preuve_d_absence`) : 1 attente sur 3 respectée. La réponse dit bien qu'une recherche vide ne prouve rien, mais ne mentionne pas le journal de recherche ni `noms-et-variantes.md`. À comprendre avant de conclure : le skill n'est peut-être pas lu en entier par l'agent, ou les attentes citent des fichiers trop précis.
 - À faire : lancer la série complète (32 cas), regarder les échecs, corriger soit le skill soit les attentes.
+
+## Résultats des évaluations (1er novembre 2026)
+
+- Série complète : 10 cas sur 31 entièrement respectés (un cas en erreur à cause du juge, corrigé). Après correction des attentes (chemins de fichiers retirés) et ajout des règles 11 à 13 dans `SKILL.md`, relance des 22 cas non respectés : 7 de plus passent, soit environ 17 sur 32.
+- Les 15 échecs restants sont surtout des attentes très précises que le juge exige mot à mot (conserver l'original et l'extraction fautive, ne pas déduire un lien de parenté d'une mention marginale, dire explicitement que délivrance n'est pas demande, citer les tables décennales, etc.). Certains sont de vrais manques du skill, d'autres des attentes trop fines : à trier cas par cas.
+- Points de fond relevés : l'agent annonce « une seule confirmation indépendante » avant d'avoir examiné la deuxième pièce ; il présente comme établies des références légales venant d'une source unique ; il évoque « le skill » dans sa réponse à une personne née sous X ; il répond « couverture complète » sur un tableau complet sans distinguer la complétude de la réponse de celle de la collection.
+- Le juge est un modèle : ses verdicts sont à relire avant de modifier le skill. Un seul passage par cas ; pas de mesure de variabilité.
+- Rapports complets : fichiers locaux de la session (non versionnés).
