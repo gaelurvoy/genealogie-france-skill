@@ -81,7 +81,7 @@ Résumé d'après les fiches des services d'archives et des pages institutionnel
 | **Cadastre** | Mis en ligne dans certains départements (article consulté pour la Haute-Vienne). Dates et contenu : **à vérifier**. |
 | **Légion d'honneur** | La base Léonore indexe les titulaires de l'ordre décédés avant 1977, environ 390 000 dossiers d'après la fiche du ministère de la Culture ; originaux aux Archives nationales ou à la Grande Chancellerie. |
 | **Décès depuis 1970** | Fichier de l'Insee (voir section 8). |
-| **Fonds militaires en ligne** | Mémoire des hommes (SHD) : Morts pour la France, journaux des marches et opérations, livres d'or, fusillés, déportés, militaires décédés de 1939-1945, Alsaciens-Mosellans incorporés de force, registres matricules et d'enrôlement (Ancien Régime au XIXe siècle), inscription maritime de certains quartiers, bagne de Brest, etc. Voir `references/thematiques/guerres-mondiales.md` (à venir). |
+| **Fonds militaires en ligne** | Mémoire des hommes (SHD) : Morts pour la France, journaux des marches et opérations, livres d'or, fusillés, déportés, militaires décédés de 1939-1945, Alsaciens-Mosellans incorporés de force, registres matricules et d'enrôlement (Ancien Régime au XIXe siècle), inscription maritime de certains quartiers, bagne de Brest, etc. Voir `references/thematiques/guerres-mondiales.md`. |
 
 ## 7. Arbres en ligne et bases d'utilisateurs
 
@@ -212,7 +212,7 @@ Les adresses et formats de recherche marqués « non vérifié » sont à contr�
 - Alsace-Moselle : `references/thematiques/alsace-moselle.md`.
 - Algérie et outre-mer : `references/thematiques/algerie-et-outre-mer.md`.
 - Persécutions, internements, déportations : `references/thematiques/persecutions-et-deportations.md`.
-- Filiations particulières : `references/thematiques/filiations-particulieres.md` (à venir).
+- Filiations particulières : `references/thematiques/filiations-particulieres.md`.
 
 ## Formats de liens de recherche
 
