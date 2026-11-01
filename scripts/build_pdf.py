@@ -300,7 +300,7 @@ def main() -> int:
     print(f"PDF produit : {out_path} (pages : {count_pages(out_path)}, {out_path.stat().st_size // 1024} Ko)")
     if args.png_dir:
         render_png(out_path, Path(args.png_dir).expanduser().resolve())
-    print("Parcourez chaque page avant de la remettre à l'utilisateur (SKILL.md, étape 12, point 8).")
+    print("Parcourez chaque page avant de la remettre à l'utilisateur (SKILL.md, étape 12).")
     return 0
 
 

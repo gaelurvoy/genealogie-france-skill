@@ -15,7 +15,12 @@ Ce dépôt est une adaptation du projet [ex-ussr-kinship-research](https://githu
 
 ## État
 
-Version de travail. Étape 1 en cours : socle (licence, registres, scripts, tests). Le SKILL.md français et le contenu France viendront ensuite.
+Version de travail, dépôt privé.
+
+- Fait : socle (licence, registres, scripts traduits, 40 tests) et SKILL.md français.
+- À faire : les 19 fichiers de `references/` cités par le SKILL.md (voir [TODO.md](TODO.md)).
+
+Tant que ces références ne sont pas écrites, le skill n'est pas utilisable de bout en bout.
 
 ## Données personnelles
 
