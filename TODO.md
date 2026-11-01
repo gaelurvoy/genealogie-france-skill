@@ -1,6 +1,6 @@
 # Suite du chantier
 
-Le SKILL.md cite 19 fichiers de référence qui ne sont pas encore écrits. Ordre de travail proposé : d'abord `socle/` (traductions fidèles, peu de risque), puis `france/` (contenu à réécrire et à vérifier sur sources officielles), puis `thematiques/`.
+Le SKILL.md cite 19 fichiers de référence qui ne sont pas encore écrits. Ordre de travail proposé : d'abord `socle/` (traductions fidèles, peu de risque), puis `pays/fr/` (contenu à réécrire et à vérifier sur sources officielles), puis `thematiques/`.
 
 ## references/socle/ (traduction de fichiers universels du projet d'origine)
 
@@ -15,7 +15,7 @@ Le SKILL.md cite 19 fichiers de référence qui ne sont pas encore écrits. Ordr
 | `correspondance.md` | `correspondence.md` (28 Ko) | Traduire ; destinataires français (archives départementales, mairies, services militaires) |
 | `photos.md` | `photo-search.md` (13 Ko) | Traduire ; sources françaises |
 
-## references/france/ (à réécrire pour la France)
+## references/pays/fr/ (à réécrire pour la France)
 
 | Fichier à créer | Origine | Travail |
 |---|---|---|

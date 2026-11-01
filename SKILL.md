@@ -38,13 +38,13 @@ Si plusieurs intervenants travaillent sur un même dossier, ou si le traitement 
 
 # Arbre généalogique en GEDCOM
 
-Si l'utilisateur demande de construire ou d'exporter l'arbre, préparer un fichier local `.ged` selon `references/socle/gedcom.md` : GEDCOM 5.5.1 en UTF-8 par défaut pour la compatibilité, ou la version demandée ou prise en charge par le logiciel choisi, par exemple GEDCOM 7. Conserver les renvois aux sources et le niveau de preuve ; registres, journal et hypothèses non résolues restent dans le dossier. Traiter un arbre existant comme matériau de départ selon `references/france/strategie-de-sources.md` (section sur les arbres en ligne), en conservant l'original.
+Si l'utilisateur demande de construire ou d'exporter l'arbre, préparer un fichier local `.ged` selon `references/socle/gedcom.md` : GEDCOM 5.5.1 en UTF-8 par défaut pour la compatibilité, ou la version demandée ou prise en charge par le logiciel choisi, par exemple GEDCOM 7. Conserver les renvois aux sources et le niveau de preuve ; registres, journal et hypothèses non résolues restent dans le dossier. Traiter un arbre existant comme matériau de départ selon `references/pays/fr/strategie-de-sources.md` (section sur les arbres en ligne), en conservant l'original.
 
 Le logiciel d'arbre et le lieu du résultat sont au choix de l'utilisateur. L'installation d'applications, la connexion de MCP et la synchronisation automatique d'un arbre externe sortent du périmètre du skill ; une connexion existante ne choisit pas l'application et ne charge pas d'y écrire.
 
 # FamilySearch via MCP
 
-Si des outils FamilySearch MCP sont disponibles, les utiliser pour les opérations correspondantes dans le cadre de la tâche, selon `references/france/familysearch.md` : vérifier d'abord le compte, l'environnement et les capacités réelles de la connexion. Lecture structurée, modifications autorisées de l'arbre et consultation de scans non indexés sont des voies distinctes ; une connexion MCP ne remplace pas l'évaluation des sources et n'élargit pas l'accès. Sans MCP, poursuivre la recherche ordinaire par navigateur et matériaux locaux.
+Si des outils FamilySearch MCP sont disponibles, les utiliser pour les opérations correspondantes dans le cadre de la tâche, selon `references/pays/fr/familysearch.md` : vérifier d'abord le compte, l'environnement et les capacités réelles de la connexion. Lecture structurée, modifications autorisées de l'arbre et consultation de scans non indexés sont des voies distinctes ; une connexion MCP ne remplace pas l'évaluation des sources et n'élargit pas l'accès. Sans MCP, poursuivre la recherche ordinaire par navigateur et matériaux locaux.
 
 # Règles impératives
 
@@ -111,7 +111,7 @@ python scripts/hash_artifact.py <chemin-du-fichier>
 4. Pour chaque matériau, créer un `artifact_id` et noter provenance, date d'obtention, chemin local ou URL, type d'original ou de copie, lisibilité et `independence_group`.
 5. Établir les affirmations importantes pour la réponse sous des `claim_id` distincts, pour que leurs sources et leurs contradictions soient vérifiables.
 
-Pour le schéma d'évaluation détaillé, lire `references/socle/protocole-de-preuve.md`. Si l'arbre et les notes de recherche donnent des versions différentes d'un lien important, les rapprocher selon `references/france/strategie-de-sources.md` (section sur les arbres en ligne), en conservant les originaux et l'historique des conclusions.
+Pour le schéma d'évaluation détaillé, lire `references/socle/protocole-de-preuve.md`. Si l'arbre et les notes de recherche donnent des versions différentes d'un lien important, les rapprocher selon `references/pays/fr/strategie-de-sources.md` (section sur les arbres en ligne), en conservant les originaux et l'historique des conclusions.
 
 ## Étape 4. Construire le modèle historique et géographique
 
@@ -127,9 +127,9 @@ Pour le schéma d'évaluation détaillé, lire `references/socle/protocole-de-pr
    - pour les femmes, **le nom de naissance et tous les noms d'épouse** : l'état civil garde le nom de naissance, le nom d'épouse n'apparaît qu'en mention ou dans les documents d'usage ;
    - orthographe d'un même nom qui varie d'un acte à l'autre, d'un scribe ou d'un curé à l'autre ;
    - formes étrangères ou régionales francisées (noms italiens, polonais, espagnols, portugais, alsaciens, flamands, corses, bretons, basques, arabes en Algérie).
-8. Si le moteur de recherche exige la correspondance exacte de champs remplis, tester des combinaisons raisonnables de formes de prénom et de nom ; mener séparément comme hypothèses de recherche les variantes et les prénoms que l'on a pu confondre (`references/france/noms-et-variantes.md`).
+8. Si le moteur de recherche exige la correspondance exacte de champs remplis, tester des combinaisons raisonnables de formes de prénom et de nom ; mener séparément comme hypothèses de recherche les variantes et les prénoms que l'on a pu confondre (`references/pays/fr/noms-et-variantes.md`).
 
-Lire `references/france/juridictions-historiques.md` quand apparaissent des limites historiques, un changement de langue ou d'écriture, ou des toponymes ambigus ou déformés. Déchiffrer un lieu non identifié à l'aide de plusieurs actes de la même unité, pas d'une seule consonance. Dossiers thématiques : Alsace-Moselle (`references/thematiques/alsace-moselle.md`), guerres mondiales (`references/thematiques/guerres-mondiales.md`), Algérie et outre-mer (`references/thematiques/algerie-et-outre-mer.md`), persécutions, internements et déportations (`references/thematiques/persecutions-et-deportations.md`), filiations particulières : adoption, légitimation, reconnaissance, naissance sous X (`references/thematiques/filiations-particulieres.md`).
+Lire `references/pays/fr/juridictions-historiques.md` quand apparaissent des limites historiques, un changement de langue ou d'écriture, ou des toponymes ambigus ou déformés. Déchiffrer un lieu non identifié à l'aide de plusieurs actes de la même unité, pas d'une seule consonance. Dossiers thématiques : Alsace-Moselle (`references/thematiques/alsace-moselle.md`), guerres mondiales (`references/thematiques/guerres-mondiales.md`), Algérie et outre-mer (`references/thematiques/algerie-et-outre-mer.md`), persécutions, internements et déportations (`references/thematiques/persecutions-et-deportations.md`), filiations particulières : adoption, légitimation, reconnaissance, naissance sous X (`references/thematiques/filiations-particulieres.md`).
 
 ## Étape 5. Établir le plan de recherche
 
@@ -138,11 +138,11 @@ Lire `references/france/juridictions-historiques.md` quand apparaissent des limi
 3. Choisir la source selon la question, la couverture et l'accessibilité. Depuis un index ou une page familiale, remonter à l'original indiqué ; les pistes aident à poursuivre mais ne remplacent pas l'examen des preuves.
 4. Consigner, quand elles apparaissent, les hypothèses importantes et les vérifications qui les départagent.
 5. Formuler des requêtes par variantes de nom, lieu, période, parents, profession, unité militaire et cote d'archives.
-6. Planifier les vérifications par question, lieu et période, avec `references/france/strategie-de-sources.md` et les sources de départ de `references/france/sources-de-depart.md`. Le journal reflète les recherches réellement faites et leurs limites ; les étapes utiles restantes vivent dans le plan.
+6. Planifier les vérifications par question, lieu et période, avec `references/pays/fr/strategie-de-sources.md` et les sources de départ de `references/pays/fr/sources-de-depart.md`. Le journal reflète les recherches réellement faites et leurs limites ; les étapes utiles restantes vivent dans le plan.
 7. Dans une recherche biographique et familiale, vérifier publications familiales et photographies si elles peuvent servir ; pour une question ponctuelle, choisir les vérifications qui s'y rapportent.
 8. Quand la lignée féminine bute sur un changement de nom, remonter par les mentions marginales de l'acte de naissance, les contrats de mariage, les actes de décès des parents et des témoins. Pour un parcours du XXe siècle, utiliser les documents de travail, de décorations et d'évacuation du lieu de l'événement. Si le nom ou le prénom d'un enfant ne coïncide pas avec celui du père selon le récit familial, mener les versions séparément (`references/thematiques/filiations-particulieres.md`).
 
-Pour la tactique détaillée et la priorité des sources, lire `references/france/strategie-de-sources.md`. Le catalogue de ressources de départ, `references/france/sources-de-depart.md`, ne remplace pas la vérification de l'actualité et de la provenance. En parcourir toute la structure et étudier les sections adaptées, y compris en fin de fichier ; les premières lignes ne définissent pas toute sa couverture.
+Pour la tactique détaillée et la priorité des sources, lire `references/pays/fr/strategie-de-sources.md`. Le catalogue de ressources de départ, `references/pays/fr/sources-de-depart.md`, ne remplace pas la vérification de l'actualité et de la provenance. En parcourir toute la structure et étudier les sections adaptées, y compris en fin de fichier ; les premières lignes ne définissent pas toute sa couverture.
 
 ## Étape 6. Chercher avec les outils disponibles
 
@@ -155,8 +155,8 @@ Utiliser recherche web, catalogues, API et navigateur selon les possibilités de
 5. Ne pas utiliser un extrait de résultat de recherche comme source finale quand la page d'origine est accessible.
 6. Si le navigateur est indisponible, utiliser les autres moyens de recherche et de lecture ainsi que les matériaux fournis. Indiquer les limites réelles, sans prétendre à des vérifications non faites.
 7. Après une trouvaille, revenir aux questions importantes restantes et choisir la source utile suivante. Il est possible de communiquer tout de suite ce qui est trouvé, en indiquant la couverture et les vérifications inachevées.
-8. **Interroger les sites mémoriaux et familiaux avec leur propre moteur de recherche quand il existe.** Un résultat web vide ne prouve pas l'absence d'un enregistrement dans la base interne. Les formats de liens de recherche sont dans `references/france/strategie-de-sources.md`.
-9. Pour la recherche ciblée dans les index FamilySearch par lieu ou DGS et l'analyse locale d'extraits autorisés, lire `references/france/familysearch.md`. À défaut d'index, utiliser la voie de lecture des scans décrite dans la même référence.
+8. **Interroger les sites mémoriaux et familiaux avec leur propre moteur de recherche quand il existe.** Un résultat web vide ne prouve pas l'absence d'un enregistrement dans la base interne. Les formats de liens de recherche sont dans `references/pays/fr/strategie-de-sources.md`.
+9. Pour la recherche ciblée dans les index FamilySearch par lieu ou DGS et l'analyse locale d'extraits autorisés, lire `references/pays/fr/familysearch.md`. À défaut d'index, utiliser la voie de lecture des scans décrite dans la même référence.
 10. Pour les documents des guerres mondiales (registres matricules, fiches « Morts pour la France », dossiers militaires), lire `references/thematiques/guerres-mondiales.md`. Une fiche aide à départager des candidats mais n'est pas un recensement de population et ne prouve pas la parenté.
 11. Ajouter les résultats de ces recherches aux `artifact-register.csv` et `search-log.csv` existants via `scripts/register_search.py` ou à la main. Le transfert automatique conserve pistes et données d'origine ; établir identités, affirmations, liens et indépendance aux étapes 7 à 10. Ne pas créer un dossier distinct par source.
 
@@ -176,7 +176,7 @@ En cas de connexion, de CAPTCHA ou d'erreur d'accès, appliquer `references/socl
 
 Si la réponse suppose un document non publié ou l'aide d'un conservateur, il est possible de préparer et, sur mandat de l'utilisateur, d'envoyer une demande à des archives, une bibliothèque, une université, un musée ou une autre institution adaptée.
 
-1. Choisir le dépositaire et vérifier le canal officiel de demande ; exemples de destinataires, contenu du courrier et procédure d'envoi : `references/socle/correspondance.md`. Pour un acte d'état civil ou une démarche administrative, utiliser les points d'entrée et la vérification du mode d'obtention de `references/france/demarches-administratives.md`.
+1. Choisir le dépositaire et vérifier le canal officiel de demande ; exemples de destinataires, contenu du courrier et procédure d'envoi : `references/socle/correspondance.md`. Pour un acte d'état civil ou une démarche administrative, utiliser les points d'entrée et la vérification du mode d'obtention de `references/pays/fr/demarches-administratives.md`.
 2. Utiliser l'intégration de messagerie disponible. À défaut, proposer à l'utilisateur de connecter sa messagerie par l'interface de l'environnement ou lui remettre le courrier prêt à envoyer. Connecter une boîte ne suffit pas à autoriser l'envoi.
 3. Exécuter sans nouvelle autorisation un envoi déjà permis, dans les limites du mandat ; respecter les contraintes sur destinataires, pièces jointes et actions payantes. Faute d'autorisation, préparer le courrier précis et demander l'accord pour l'envoyer, en poursuivant les autres vérifications.
 4. Vérifier le résultat, conserver le courrier et le numéro de demande, et traiter la réponse comme une source. En cas d'erreur ambiguë, vérifier d'abord si le courrier est parti pour ne pas l'envoyer deux fois.
