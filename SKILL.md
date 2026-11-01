@@ -103,6 +103,8 @@ Pour un fichier local, calculer l'empreinte :
 python scripts/hash_artifact.py <chemin-du-fichier>
 ```
 
+Pour chercher un décès depuis 1970 dans un fichier CSV de l'Insee déjà téléchargé : `python scripts/insee_deces.py <fichier.csv> --surname NOM --birth-year AAAA --out <fichier-hors-skill.json>` (détails et limites : `references/pays/fr/strategie-de-sources.md`, section 8).
+
 ## Étape 3. Dépouiller les matériaux de l'utilisateur
 
 1. Extraire texte, tableaux, légendes, tampons, numéros d'actes, cotes d'archives et mentions marginales ou au verso.

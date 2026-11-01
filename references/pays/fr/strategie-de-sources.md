@@ -114,6 +114,10 @@ D'après la page du jeu de données sur data.gouv.fr :
 
 Utilité pratique : le numéro d'acte de décès et le code du lieu de décès permettent ensuite de demander l'acte à la mairie concernée (`demarches-administratives.md`).
 
+**Format des fichiers : deux descriptions divergentes.** La page du jeu de données sur data.gouv.fr décrit un fichier à champs de largeur fixe ; la page de l'Insee sur les fichiers de décès depuis 1970 (lue le 1er novembre 2026) indique des fichiers CSV à séparateur point-virgule, encodage UTF-8, mensuels pour l'année en cours, annuels pour les années précédentes et décennaux depuis 1970, sans donner l'ordre ni les noms exacts des colonnes (renvoyés à un fichier de métadonnées et à un dessin d'enregistrement PDF, non lus). **À vérifier** sur le fichier téléchargé avant de s'y fier.
+
+**Recherche locale** : `scripts/insee_deces.py` lit en flux un ou plusieurs fichiers CSV déjà téléchargés (aucun accès réseau), cherche par nom, prénom, année ou date de naissance, code du lieu et année de décès, et écrit un JSON. Il reconnaît quelques noms de colonnes courants et accepte un mappage explicite (`--columns surname=NOM birth_date=DATE`) ; si l'en-tête n'est pas reconnu, il s'arrête en affichant l'en-tête lu. Il ne lit pas les fichiers à largeur fixe. Une recherche vide ne prouve ni l'absence de décès ni l'identité d'un homonyme, et une correspondance reste un candidat à rapprocher d'un acte (`references/socle/validation-des-resultats.md`).
+
 ## 9. Ressources instables ou douteuses
 
 - Pas de bases d'adresses ou de téléphones actuels, de fuites de données, de fichiers piratés ni de courtiers de données personnelles.
