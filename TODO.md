@@ -89,3 +89,9 @@ Voir `docs/etude-depots-2026-11.md`. À faire en priorité :
 ## Idées pour plus tard
 
 - Application avec dossiers (« cases ») pour mettre en œuvre le skill : interface sur les registres CSV, tableau des allégations, panneau d'audit. Simple idée, rien n'est décidé. À reprendre seulement après validation du skill sur de vrais cas.
+
+## Exécuteur d'évaluations (1er novembre 2026)
+
+- `scripts/run_evals.py` : exécute les cas de `evals/` avec la CLI `claude` (réponse en lecture seule, puis juge sans outils). Options `--dry-run`, `--only`, `--file`, `--limit`, `--model`, `--out`. Nécessite PyYAML. Chaque cas coûte deux appels du modèle.
+- Premier essai réel sur un cas (`negatif_pas_une_preuve_d_absence`) : 1 attente sur 3 respectée. La réponse dit bien qu'une recherche vide ne prouve rien, mais ne mentionne pas le journal de recherche ni `noms-et-variantes.md`. À comprendre avant de conclure : le skill n'est peut-être pas lu en entier par l'agent, ou les attentes citent des fichiers trop précis.
+- À faire : lancer la série complète (32 cas), regarder les échecs, corriger soit le skill soit les attentes.
