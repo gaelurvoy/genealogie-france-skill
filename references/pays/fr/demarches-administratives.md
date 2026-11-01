@@ -95,3 +95,7 @@ Une personne née il y a moins d'un siècle peut être vivante. Le délai de 75 
 - [La Revue française de Généalogie, « Pour les poilus, la CNIL pourrait assouplir sa position » (12 septembre 2013)](https://www.rfgenealogie.com/infos/pour-les-poilus-la-cnil-pourrait-assouplir-sa-position) : arrêté de décembre 2012, consultation en salle seulement, positions de la CNIL.
 - [La Revue française de Généalogie, « Cette archive est-elle communicable ? Consultez le référentiel » (16 septembre 2019)](https://www.rfgenealogie.com/infos/cette-archive-est-elle-communicable-consultez-le-referentiel) : existence du référentiel de communicabilité du Service interministériel des Archives de France (2017, complété en 2019) ; contenu non lu directement, aucun délai pour l'état civil ni les matricules dans l'article.
 - Règle des « deux portes », descendant direct et sites payants : d'après les fiches de terrain de [genealog-ia](https://github.com/pascalpediroda-maker/genealog-ia) (MIT), recoupées avec les sources ci-dessus.
+
+## Rappel : consulter n'est pas copier
+
+Le droit de consulter une archive publique, y compris après dérogation accordée par le service, n'emporte pas droit à copie : la reproduction (photographie, copie) dépend des règles de la salle de lecture du service. À dire à l'utilisateur dès qu'on parle de communicabilité ou de dérogation. Texte exact : à vérifier.

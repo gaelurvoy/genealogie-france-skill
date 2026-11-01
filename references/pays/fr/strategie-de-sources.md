@@ -231,3 +231,7 @@ Aucun format d'adresse de recherche n'a encore été vérifié pour la France. I
 - [Plaquette des fonds en ligne sur Mémoire des hommes, 2023 (Service historique de la Défense)](https://www.memoiredeshommes.sga.defense.gouv.fr/fr/_depot_mdh/_depot_front/articles/4881/plaquette-des-fonds-en-ligne-sur-memoire-des-hommes-2023_doc.pdf) : liste des fonds.
 - Non lus : articles de la Revue française de Généalogie sur les tables de successions et absences (Haute-Vienne, Gers, Tarn-et-Garonne) et le cadastre, seulement signalés par leurs titres.
 - Hiérarchie des sources, gabarits, traitement des arbres et des cas douteux, listes de couverture : adaptés de `source-strategy.md` du projet d'origine (MIT).
+
+## Rappel : recherche négative
+
+Consigner dans `search-log` la date, les requêtes, le lieu, les années et le type de fonds ; puis consulter directement les images des registres, car l'index peut être partiel ou fautif.

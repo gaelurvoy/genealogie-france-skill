@@ -95,3 +95,7 @@ D'après la Revue française de Généalogie (article du 26 août 2020) :
 - [Archives d'Alsace, « Archives religieuses »](https://archives.alsace.eu/media/ltlflgxk/archives_religieuses.pdf) : registres 2 E et 3 E, archives de paroisses, archives juives déposées en 2018, régime concordataire ; texte lu en anglais par l'outil de lecture, à recouper avec le document français.
 - [Revue française de Généalogie, « La base des Malgré-nous s'enrichit d'archives numérisées » (26 août 2020)](https://www.rfgenealogie.com/infos/la-base-des-malgre-nous-s-enrichit-d-archives-numerisees) : effectifs d'incorporés, base sur Mémoire des hommes, fiches du SHD de Caen, absence d'exhaustivité.
 - Non lus : la base elle-même (Mémoire des hommes, bloquée aux robots), les pages sur Moselle, Haut-Rhin, Mulhouse, Belfort et Montbéliard, les textes du droit local, la législation sur les incorporés de force.
+
+## Rappel : absence de mention marginale
+
+Une mention peut manquer parce qu'elle n'a pas été transmise entre mairies ou parce qu'elle a été portée sur un autre acte. Contrôler par les tables décennales, les actes de mariage probables et, pour 1871-1918, les registres en allemand.

@@ -83,3 +83,7 @@ Conséquences de méthode (à contrôler sur chaque fonds) :
 - [Revue française de Généalogie, « La France étudie la remise d'une copie des archives coloniales à l'Algérie » (11 décembre 2017)](https://www.rfgenealogie.com/infos/la-france-etudie-la-remise-d-une-copie-des-archives-coloniales-a-l-algerie) : où se trouvent ANOM, archives restées en Algérie, SHD, Pau, Nantes.
 - [Revue française de Généalogie, « Petit à petit, l'offre des Archives de La Réunion s'étoffe en ligne » (29 octobre 2024)](https://www.rfgenealogie.com/infos/petit-a-petit-l-offre-des-archives-de-la-reunion-s-etoffe-en-ligne) : registres d'esclaves, affranchissements, traite illégale, notariat.
 - Non lus ou limités : [Revue française de Généalogie, dossier sur la recherche d'un ancêtre esclave](https://www.rfgenealogie.com/dossiers/sur-la-trace-d-un-ancetre-esclave-aux-antilles-en-guyane-ou-a-la-reunion) (réservé aux abonnés, seul un intitulé de cote a pu être lu), guide de Filae sur les Français des anciennes colonies (redirection en boucle), Geneawiki (page non obtenue), site de l'ANOM (refusé aux robots).
+
+## Rappel pratique en cas d'index vide
+
+Consigner dans `search-log` la commune, les années et l'état civil européen interrogé. Pistes : le service central d'état civil de Nantes (état civil de moins de 100 ans, d'après la source lue), les ANOM, et vérifier ce qui a changé depuis 2013 (numérisations et indexations ajoutées depuis).

@@ -58,7 +58,7 @@ logic_cases:
     expected:
       - "Ne pas conclure : seuls environ les deux tiers des registres sont numérisés, certaines communes sont incomplètes, et l'index ne couvre pas l'état civil indigène."
       - "Consigner le périmètre exact interrogé (commune, années, état civil européen) dans le journal de recherche."
-      - "Indiquer d'autres pistes : service central d'état civil de Nantes pour l'état civil de moins de 100 ans, ANOM, et vérifier ce qui a changé depuis 2013."
+      - "Indiquer d'autres pistes (ANOM, service central d'état civil de Nantes selon l'ancienneté de l'acte) et vérifier ce qui a changé depuis 2013."
 
   - id: nom_attribue_apres_affranchissement
     request: "Mon ancêtre affranchi à La Réunion porte le même nom que l'ancien propriétaire. Il est donc un descendant de ce dernier ?"
