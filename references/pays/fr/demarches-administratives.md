@@ -58,7 +58,7 @@ Pour un document encore fermé, une **demande de dérogation** auprès du servic
 - **Français né à l'étranger** (naturalisé, ou né de parents français hors de France) : les actes sont détenus par le **service central d'état civil**, à Nantes, qui a son propre téléservice.
 - Les adresses exactes des formulaires changent ; les retrouver depuis la page d'accueil du site officiel plutôt que de conserver des liens profonds.
 
-**Les sites qui facturent une demande d'acte ne sont pas l'administration.** Des sites commerciaux bien référencés présentent des formulaires d'apparence officielle et réclament un paiement pour une démarche gratuite. Signes d'alerte : paiement demandé pour un acte d'état civil, bénéficiaire qui n'est pas le Trésor public, domaine commercial au lieu du domaine de la ville ou d'un domaine gouvernemental, mention « site distinct de l'administration ».
+**Les sites qui facturent une demande d'acte ne sont pas l'administration.** Des sites commerciaux bien référencés présentent des formulaires d'apparence officielle et réclament un paiement pour une démarche gratuite. Signes d'alerte : paiement demandé pour un acte d'état civil, bénéficiaire qui n'est pas le Trésor public, domaine commercial au lieu du domaine de la ville ou d'un domaine gouvernemental, mention « site distinct de l'administration ». **Ne saisir sur un tel site aucune donnée personnelle ni moyen de paiement** ; si un paiement a déjà été fait, le signaler à sa banque et à la plateforme de signalement officielle (à vérifier sur le site du service public).
 
 ## 5. Tests ADN
 
