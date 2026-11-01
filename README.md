@@ -8,19 +8,31 @@ Ce dépôt est une adaptation du projet [ex-ussr-kinship-research](https://githu
 
 ## Ce qui est repris, ce qui change
 
-- Repris : registres CSV, script d'audit, modèles de rapport. Le protocole de preuve complet reste à traduire.
-- Traduit en français : scripts, messages et modèles.
-- Réécrit : juridictions historiques, sources, variantes de noms et cadre légal pour la France (en cours).
+- Repris et traduit : méthode de preuve (protocole, statuts, groupes d'indépendance), registres CSV, scripts d'audit, d'initialisation et de hachage, import FamilySearch par fragments locaux, modèles de rapport, une partie des cas d'évaluation.
+- Réécrit pour la France : juridictions historiques, noms et variantes, démarches et droits d'accès, stratégie de sources, catalogue de sources vérifiées, cinq dossiers thématiques (guerres mondiales, Alsace-Moselle, Algérie et outre-mer, persécutions et déportations, filiations particulières).
+- Ajouté : colonne `information_quality` du registre des artefacts, script de recherche locale dans les fichiers de décès de l'Insee, évaluations propres à la France, guide pour ajouter un pays.
 - Non repris : tout ce qui est propre à l'ex-URSS (sources russes, certificats, modèles de demande aux archives russes).
+
+## Principe d'honnêteté
+
+Chaque fichier de référence porte une date de vérification et une section « Sources consultées » qui liste ce qui a été lu et ce qui ne l'a pas été. Tout ce qui n'est pas confirmé est marqué « à vérifier ». Les sites fermés aux robots ne sont pas contournés.
+
+## Architecture
+
+```
+references/
+  socle/        méthode, preuve, vie privée, navigation, GEDCOM (tous pays)
+  pays/fr/      France ; pays/_gabarit/ pour en ajouter d'autres (docs/ajouter-un-pays.md)
+  thematiques/  guerres, Alsace-Moselle, outre-mer, persécutions, filiations
+  moteurs/      portails et normes transnationales (aucune fiche écrite pour l'instant)
+scripts/        audit, initialisation, hachage, FamilySearch local, Insee, rapports
+evals/          cas de contrôle du raisonnement
+tests/          tests automatiques (python3 -m pytest -q tests)
+```
 
 ## État
 
-Version de travail, dépôt privé.
-
-- Fait : socle (licence, registres, scripts traduits, 40 tests) et SKILL.md français.
-- À faire : les 19 fichiers de `references/` cités par le SKILL.md (voir [TODO.md](TODO.md)).
-
-Tant que ces références ne sont pas écrites, le skill n'est pas utilisable de bout en bout.
+Version de travail, dépôt privé. Les fichiers de référence sont écrits ; de nombreux points restent « à vérifier » (voir [TODO.md](TODO.md)) : textes officiels non lus (Légifrance), sites fermés aux robots, pages réservées aux abonnés. Aucun accès automatisé aux portails d'archives n'est fourni : le skill est une couche de méthode et de preuve.
 
 ## Données personnelles
 
