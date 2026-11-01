@@ -42,7 +42,7 @@ D'après le Code du patrimoine (art. L213-2) et les tableaux publiés par des se
 | Minutes notariales | 75 ans, ou 25 ans après le décès de l'intéressé |
 | Affaires portées devant les juridictions | 75 ans, ou 25 ans après le décès de l'intéressé |
 | Documents couverts par le secret médical | 120 ans après la naissance, ou 25 ans après le décès |
-| Registres matricules militaires | **À vérifier** (un délai de 120 ans après la naissance est souvent cité) |
+| Registres matricules militaires | Pas de délai unique relevé. D'après la fiche d'un département : consultation des classes de la Première Guerre mondiale permise par un arrêté du 20 décembre 2012 ; fiches en ligne jusqu'à la classe 1921 ; dérogation en salle à partir de la classe 1922 ; informations judiciaires ou médicales des classes postérieures après 25 ans à compter du décès. Les règles varient selon les départements : voir `references/thematiques/guerres-mondiales.md`. Texte officiel : **à vérifier** |
 
 Le registre d'une année se clôt en fin d'année : un acte de décembre et un acte de janvier de l'année suivante ne deviennent pas communicables la même année. Calculer à partir de la clôture.
 
