@@ -210,7 +210,7 @@ Les adresses et formats de recherche marqués « non vérifié » sont à contr�
 ### Thèmes particuliers
 
 - Alsace-Moselle : `references/thematiques/alsace-moselle.md`.
-- Algérie et outre-mer : `references/thematiques/algerie-et-outre-mer.md` (à venir).
+- Algérie et outre-mer : `references/thematiques/algerie-et-outre-mer.md`.
 - Persécutions, internements, déportations : `references/thematiques/persecutions-et-deportations.md` (à venir).
 - Filiations particulières : `references/thematiques/filiations-particulieres.md` (à venir).
 
