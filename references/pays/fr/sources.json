@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "verified_on": "2026-11-01",
+  "levels": {
+    "officiel-lu": "page ou document de l'organisme producteur ou de sa tutelle, lu directement",
+    "article-presse-specialisee": "article de presse spécialisée (Revue française de Généalogie), daté, non officiel",
+    "non-verifie": "non lu ou illisible lors de la vérification ; à contrôler avant usage"
+  },
+  "sources": [
+    {
+      "id": "departementales",
+      "name": "Archives départementales (une par département)",
+      "url": null,
+      "publisher": "Conseils départementaux",
+      "category": "archives",
+      "coverage": "Registres paroissiaux, état civil numérisé, tables décennales, recensements, registres matricules, notaires, enregistrement ; séries et dates variables selon le département",
+      "access": "Gratuit en ligne ou en salle de lecture selon le département",
+      "level": "officiel-lu",
+      "basis": [
+        "https://archives.maine-et-loire.fr/fileadmin/rechercher_consulter/conseils_recherche/FICHE_RECHERCHES_GENEALOGIQUES.pdf",
+        "https://archives.vaucluse.fr/fileadmin/Minisites/Archives/00_AD_PDF_DOCX_XLS_PPT/A_accueil/a_lire/20200615_plaquette_rech_gen.pdf"
+      ]
+    },
+    {
+      "id": "francearchives",
+      "name": "FranceArchives",
+      "url": "https://francearchives.gouv.fr/",
+      "publisher": "Ministère de la Culture",
+      "category": "portail",
+      "coverage": "Portail national des archives ; remplace progressivement le « Portail généalogie » par une base de noms",
+      "access": "Non vérifié (site illisible sans JavaScript)",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.culture.gouv.fr/espace-documentation/Bases-de-donnees"
+      ]
+    },
+    {
+      "id": "anom",
+      "name": "Archives nationales d'outre-mer (ANOM)",
+      "url": "https://anom.archivesnationales.culture.gouv.fr/",
+      "publisher": "Archives nationales",
+      "category": "archives",
+      "coverage": "Archives des ministères et secrétariats d'État chargés des colonies (XVIIe-XXe siècle) et archives transférées des anciennes colonies et de l'Algérie en 1954-1962 ; bases en ligne : état civil, dossiers individuels de condamnés au bagne, Ulysse (images), Personnes et Familles, registres matricules militaires",
+      "access": "Salle de lecture à Aix-en-Provence, ouverte à toute personne de 15 ans ou plus avec pièce d'identité ; bases en ligne : conditions non vérifiées",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.culture.gouv.fr/espace-documentation/Repertoire-des-ressources-documentaires/Archives/archives-nationales-d-outre-mer-anom"
+      ]
+    },
+    {
+      "id": "memoire-des-hommes",
+      "name": "Mémoire des hommes",
+      "url": "https://www.memoiredeshommes.sga.defense.gouv.fr/",
+      "publisher": "Service historique de la Défense",
+      "category": "militaire",
+      "coverage": "Morts pour la France, journaux des marches et opérations, livres d'or, fusillés, déportés, militaires décédés 1939-1945, Alsaciens-Mosellans incorporés de force, registres matricules et d'enrôlement, inscription maritime de certains quartiers, bagne de Brest, OPEX depuis 1963",
+      "access": "Non vérifié (site non lisible par l'outil) ; fonds listés d'après la plaquette 2023 du site",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.memoiredeshommes.sga.defense.gouv.fr/fr/_depot_mdh/_depot_front/articles/4881/plaquette-des-fonds-en-ligne-sur-memoire-des-hommes-2023_doc.pdf"
+      ]
+    },
+    {
+      "id": "leonore",
+      "name": "Base Léonore (Légion d'honneur)",
+      "url": null,
+      "publisher": "Ministère de la Culture / Archives nationales",
+      "category": "honneurs",
+      "coverage": "Environ 390 000 dossiers de titulaires de l'ordre décédés avant 1977 ; originaux aux Archives nationales ou à la Grande Chancellerie",
+      "access": "Non vérifié",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.culture.gouv.fr/espace-documentation/bases-de-donnees/Fiches-bases-de-donnees/leonore-l-index-des-titulaires-de-l-ordre-de-la-legion-d-honneur"
+      ]
+    },
+    {
+      "id": "grand-memorial",
+      "name": "Grand Mémorial",
+      "url": null,
+      "publisher": "Ministère de la Culture / Service historique de la Défense",
+      "category": "militaire",
+      "coverage": "Registres matricules des soldats français engagés dans la Première Guerre mondiale, classes 1887 à 1921, et base des Morts pour la France 14-18",
+      "access": "Non vérifié",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.culture.gouv.fr/espace-documentation/Bases-de-donnees"
+      ]
+    },
+    {
+      "id": "insee-deces",
+      "name": "Fichier des personnes décédées (Insee)",
+      "url": "https://www.data.gouv.fr/datasets/fichier-des-personnes-decedees/",
+      "publisher": "Insee",
+      "category": "deces",
+      "coverage": "Décès depuis 1970 ; nom, prénoms, sexe, naissance, décès, numéro d'acte ; publication mensuelle",
+      "access": "Libre, Licence Ouverte 2.0 ; ne certifie pas l'état vivant ou décédé ; fichier d'opposition des ayants droit",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.data.gouv.fr/datasets/fichier-des-personnes-decedees/"
+      ]
+    },
+    {
+      "id": "gallica",
+      "name": "Gallica",
+      "url": "https://gallica.bnf.fr/",
+      "publisher": "Bibliothèque nationale de France et partenaires",
+      "category": "presse-et-livres",
+      "coverage": "Presse et périodiques, livres, manuscrits, partitions, enregistrements sonores, images et cartes",
+      "access": "Gratuité de l'application mobile indiquée ; gratuité du site non précisée par la page lue",
+      "level": "officiel-lu",
+      "basis": [
+        "https://gallica.bnf.fr/"
+      ]
+    },
+    {
+      "id": "retronews",
+      "name": "RetroNews",
+      "url": "https://www.retronews.fr/",
+      "publisher": "Bibliothèque nationale de France",
+      "category": "presse-et-livres",
+      "coverage": "Archives de presse de 1631 à 1954, plus de 2 000 titres",
+      "access": "Connexion et abonnement proposés ; gratuité partielle non précisée",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.retronews.fr/"
+      ]
+    },
+    {
+      "id": "archives-paris",
+      "name": "Archives de Paris",
+      "url": "https://archives.paris.fr/",
+      "publisher": "Ville de Paris",
+      "category": "archives",
+      "coverage": "Naissances 1860-1924 numérisées, mariages 1860-1943, décès 1860-1986, tables décennales 1860-1932 puis compléments ; avant 1860, quelques actes reconstitués (registres brûlés en 1871) ; situation en 2019",
+      "access": "Gratuité non précisée par l'article ; à vérifier sur le site",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://www.rfgenealogie.com/infos/archives-de-paris-les-naissances-en-ligne-jusqu-en-1918-et-les-mariages-jusqu-en-1943"
+      ]
+    },
+    {
+      "id": "familysearch",
+      "name": "FamilySearch",
+      "url": "https://www.familysearch.org/",
+      "publisher": "FamilySearch International",
+      "category": "agregateur",
+      "coverage": "Collections françaises indexées ou en images : registres paroissiaux, état civil, recensements ; exemples cités en août 2025 : Aude, Ariège, Calvados, Marne, Hautes-Alpes, Martinique",
+      "access": "Compte et gratuité non précisés par l'article ; à vérifier sur le site",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://www.rfgenealogie.com/infos/familysearch-etoffe-ses-fonds-francais"
+      ]
+    },
+    {
+      "id": "geneanet",
+      "name": "Geneanet",
+      "url": "https://www.geneanet.org/",
+      "publisher": "Geneanet",
+      "category": "agregateur",
+      "coverage": "Arbres en ligne, fonds d'archives, relevés collaboratifs (contenu non vérifié)",
+      "access": "Non vérifié (site illisible lors de la vérification)",
+      "level": "non-verifie",
+      "basis": []
+    },
+    {
+      "id": "filae",
+      "name": "Filae",
+      "url": "https://www.filae.com/",
+      "publisher": "Filae",
+      "category": "agregateur",
+      "coverage": "Non vérifié",
+      "access": "Non vérifié (redirection sans issue lors de la vérification)",
+      "level": "non-verifie",
+      "basis": []
+    }
+  ]
+}

@@ -43,7 +43,8 @@ Le SKILL.md cite 19 fichiers de référence qui ne sont pas encore écrits. Ordr
 - `references/pays/fr/juridictions-historiques.md` : écrit et sourcé (registres, Savoie, Nice, Paris/Seine, communes, calendriers, lieux déformés). Restent marqués « à vérifier » : textes officiels du partage de Seine-et-Oise, date d'application de l'édit de Roussillon, calendrier grégorien selon les régions, dates de rattachement des autres territoires (Alsace, Lorraine, Franche-Comté, Corse, Avignon et Comtat, Mulhouse, Montbéliard), date de création des arrondissements, lieu des registres des communes annexées par Paris en 1860, contenu exact de l'état civil parisien reconstitué, INSEE COG / Cassini-EHESS / dictionnaire topographique (non lus).
 - `references/pays/fr/noms-et-variantes.md` : écrit (repères sourcés, latin, francisation, matrice de requêtes). Restent marqués « à vérifier » : date et effet du livret de famille, règle du nom de la femme mariée (service-public), « dit » et noms de maison (messages de forum seulement), particule et noms de terre, procédure actuelle de changement de nom (art. 61), où trouver dossiers et décrets de naturalisation, page Geneawiki sur les prénoms latins.
 - `references/pays/fr/strategie-de-sources.md` : écrit (hiérarchie, méthode, grandes familles de sources, arbres, fichier Insee des décès, listes de couverture). Restent marqués « à vérifier » : début des tables décennales (1793 ou 1803), période des recensements et lieu de conservation, tables de successions et absences, cadastre (non lus), conditions d'accès des grands sites. Section « Formats de liens de recherche » à remplir dans `sources-de-depart.md` après essai site par site. Point matricules : pratique des archives départementales relevée (classes jusqu'à 1939/1940 aux départements, Pau ensuite), mais délai légal de communicabilité toujours à vérifier.
-- Restent à écrire : 2 fichiers de `pays/fr/` (sources-de-depart, familysearch) et les 5 de `thematiques/`.
+- `references/pays/fr/sources-de-depart.md` + `sources.json` + `tests/test_sources_fr.py` : écrits. 13 entrées, dont 11 lues (FranceArchives, ANOM, Mémoire des hommes, Léonore, Grand Mémorial, Insee, Gallica, RetroNews, Archives de Paris, FamilySearch, archives départementales) et 2 non vérifiées (Geneanet, Filae). Sites refusés aux robots (Mémoire des hommes, ANOM) : non contournés. À vérifier ensuite : voir la section « À vérifier ensuite » du fichier. Formats de liens de recherche : aucun testé.
+- Restent à écrire : `pays/fr/familysearch.md` et les 5 fichiers de `thematiques/`.
 
 ## À vérifier sur sources officielles avant d'écrire
 
@@ -58,7 +59,6 @@ Voir `docs/etude-depots-2026-11.md`. À faire en priorité :
 
 - reprendre les evals du projet d'origine et en ajouter (négatif partiel, refus de créer une personne par déduction, homonymes, tentation de moissonner, recherche en langue locale, déclenchement) ;
 - ajouter une colonne `information_quality` au registre des artefacts (audit et tests compris) ;
-- `pays/fr/sources.json` (registre factuel) contrôlé contre `sources-de-depart.md` par un test ;
 - script de recherche dans les fichiers bruts des décès INSEE (depuis 1970, Licence Ouverte 2.0).
 
 ## Aussi à faire
