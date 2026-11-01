@@ -1,0 +1,85 @@
+# France : obtenir un acte, droits d'accès et démarches
+
+Lire ce fichier pour demander un acte d'état civil, savoir qui a le droit de l'obtenir, choisir entre la mairie et les archives, ou évaluer le cadre légal d'une démarche. Règles générales de correspondance : `references/socle/correspondance.md`. Règles de vie privée : `references/socle/vie-privee-et-securite.md`.
+
+**Vérifié le 1er novembre 2026** sur les sources listées en fin de fichier. Les points marqués « à vérifier » n'ont pas été confirmés sur une source officielle : ne pas les présenter comme des règles. Revérifier avant tout conseil engageant, le droit évolue.
+
+## 1. Deux portes, deux textes
+
+L'erreur la plus fréquente est de confondre deux régimes juridiques distincts :
+
+| Porte | Texte | Ce qu'il régit |
+|---|---|---|
+| **Le guichet de l'état civil** (mairie, service central d'état civil, téléservice national) | Décret n° 2017-890 du 6 mai 2017 relatif à l'état civil | La **délivrance** de copies intégrales et d'extraits par l'officier d'état civil |
+| **Le service d'archives** (archives départementales ou municipales) | Code du patrimoine, art. L213-1 et L213-2 | La **communication** des registres en tant qu'archives publiques, selon des délais |
+
+Ce qui s'ouvre au bout du délai, c'est l'archive, pas le guichet. Un tiers qui demande au guichet une copie intégrale d'un vieil acte de naissance peut se la voir refuser alors que le registre est librement consultable aux archives.
+
+## 2. Au guichet : qui obtient quoi
+
+D'après le décret de 2017 et les pages des services publics consultées :
+
+- **Naissance et mariage, copie intégrale ou extrait avec filiation** : réservés à la personne concernée et à sa proche famille (parents, grands-parents, enfants, conjoint), sur justification d'identité.
+- **Naissance et mariage, extrait sans filiation** : toute personne peut l'obtenir.
+- **Décès, copie intégrale** : communicable à toute personne qui en fait la demande. Depuis 2017, si la communication peut mettre en danger des personnes nommées dans l'acte en raison des circonstances du décès, le procureur de la République peut la restreindre (généalogistes autorisés, avocats mandatés, personnes justifiant d'un intérêt direct et légitime, ayants droit).
+- **Gratuité** : la délivrance des copies intégrales et des extraits d'actes de l'état civil est gratuite (décret de 2017, art. 29). La demande se fait sur place, par courrier ou par téléservice.
+
+Conséquences pratiques :
+
+- Le téléservice national ne permet pas à un tiers d'obtenir la copie intégrale d'un acte de naissance ou de mariage de plus de 75 ans ; la réponse « votre lien vous permet de demander uniquement un extrait sans filiation » est conforme au décret. Insister ne sert à rien : passer par les archives (section 3).
+- **Quand un descendant direct existe, c'est lui qui demande.** Il obtient au guichet, gratuitement et pour un acte de tout âge, ce qu'un tiers n'obtiendra pas. Avant de monter une demande d'archives, regarder qui dans la famille a ce droit.
+- **Ne jamais se faire passer pour un proche**, même avec son accord : c'est une fausse déclaration à un officier public. Ne pas le proposer.
+
+## 3. Aux archives : les délais de communicabilité
+
+D'après le Code du patrimoine (art. L213-2) et les tableaux publiés par des services d'archives départementales :
+
+| Document | Délai de libre communication |
+|---|---|
+| Registres d'état civil (naissances, mariages) | **75 ans à compter de la clôture du registre** (et non de la date de l'acte ; l'ancien délai était de 100 ans) |
+| Actes de décès | Communicables immédiatement |
+| Recensements de population | Communicables immédiatement jusqu'au recensement de 1975 inclus, selon les tableaux consultés |
+| Minutes notariales | 75 ans, ou 25 ans après le décès de l'intéressé |
+| Affaires portées devant les juridictions | 75 ans, ou 25 ans après le décès de l'intéressé |
+| Documents couverts par le secret médical | 120 ans après la naissance, ou 25 ans après le décès |
+| Registres matricules militaires | **À vérifier** (un délai de 120 ans après la naissance est souvent cité) |
+
+Le registre d'une année se clôt en fin d'année : un acte de décembre et un acte de janvier de l'année suivante ne deviennent pas communicables la même année. Calculer à partir de la clôture.
+
+Le droit à communication n'emporte pas droit à copie : un service peut limiter ou interdire la reproduction d'un registre fragile. La reproduction de documents par un service d'archives peut être payante ; elle est alors annoncée comme un devis.
+
+Où se trouve le registre : selon son âge, le registre de la collection communale est en mairie ou déposé aux archives municipales ou départementales, et l'exemplaire du greffe est en général aux archives départementales. **À vérifier** pour la commune et l'époque en cause, sur le site du service.
+
+Pour un document encore fermé, une **demande de dérogation** auprès du service d'archives est possible ; une procédure particulière existe pour les généalogistes professionnels à l'égard de l'état civil de moins de 75 ans (FranceArchives). Conditions et délais : à vérifier sur le site du service concerné au moment de la demande.
+
+## 4. Les formulaires officiels
+
+- **Acte établi en France** : téléservice national de demande d'acte d'état civil sur `service-public.gouv.fr`, auquel la plupart des communes sont raccordées. Si la commune ne l'est pas : site officiel de la commune (vérifier le domaine), courrier ou téléphone à la mairie.
+- **Français né à l'étranger** (naturalisé, ou né de parents français hors de France) : les actes sont détenus par le **service central d'état civil**, à Nantes, qui a son propre téléservice.
+- Les adresses exactes des formulaires changent ; les retrouver depuis la page d'accueil du site officiel plutôt que de conserver des liens profonds.
+
+**Les sites qui facturent une demande d'acte ne sont pas l'administration.** Des sites commerciaux bien référencés présentent des formulaires d'apparence officielle et réclament un paiement pour une démarche gratuite. Signes d'alerte : paiement demandé pour un acte d'état civil, bénéficiaire qui n'est pas le Trésor public, domaine commercial au lieu du domaine de la ville ou d'un domaine gouvernemental, mention « site distinct de l'administration ».
+
+## 5. Tests ADN
+
+En France, l'examen des caractéristiques génétiques n'est autorisé qu'à des fins médicales ou judiciaires, dans les cas prévus par la loi ; aucun cadre ne couvre l'usage généalogique, et un test récréatif est passible d'une amende de 3 750 €. En novembre 2025, le ministre de la Justice a annoncé un projet ouvrant la généalogie génétique aux enquêtes judiciaires sur les crimes les plus graves ; cela ne concerne pas les particuliers. Références exactes du code civil et du code pénal : **à vérifier sur Légifrance**.
+
+Conséquences pour le skill (voir aussi `references/socle/vie-privee-et-securite.md`, section 6) :
+
+- ne pas encourager un utilisateur résidant en France à faire un test ADN généalogique ;
+- si l'utilisateur fournit de lui-même des résultats déjà obtenus, les analyser selon `references/socle/protocole-de-preuve.md`, section « ADN », sans téléversement vers d'autres services sans son accord, et en lui signalant le cadre légal.
+
+## 6. Données des personnes vivantes
+
+Une personne née il y a moins d'un siècle peut être vivante. Le délai de 75 ans ouvre la consultation du registre, pas la publication des données qui s'y trouvent. Appliquer `references/socle/vie-privee-et-securite.md` à toute personne qui n'est pas établie comme décédée. Le cadre applicable au traitement des données de personnes vivantes dans une recherche généalogique (protection des données personnelles) est **à vérifier** avant d'être décrit ici.
+
+## Sources consultées le 1er novembre 2026
+
+- [Décret n° 2017-890 du 6 mai 2017 relatif à l'état civil, art. 29 (Légifrance)](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000034708096) : gratuité, modes de demande, informations requises.
+- [Banque des Territoires, « Quelles sont les règles de communication d'un acte de décès ? » (17 mai 2018)](https://www.banquedesterritoires.fr/quelles-sont-les-regles-de-communication-dun-acte-de-deces) : copie intégrale de l'acte de décès communicable à toute personne, restriction possible par le procureur, renvoi à l'art. 30 du décret de 2017.
+- [Archives départementales de la Drôme, « Communication des archives »](https://archives.ladrome.fr/document/communication-des-archives) : qui obtient copie intégrale et extraits, délais du Code du patrimoine (état civil, décès, recensements, notaires, justice, secret médical).
+- [Réponse ministérielle publiée au JO du 31 mai 2011 (Assemblée nationale, question n° 101715)](https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE101715.pdf) : registres d'état civil communicables 75 ans après leur clôture ; le droit à communication n'entraîne pas droit à copie.
+- [La Revue française de Généalogie, « Les demandes d'acte de plus de 75 ans, c'est par courrier ! » (16 janvier 2023)](https://www.rfgenealogie.com/dossiers/les-demandes-d-acte-de-plus-de-75-ans-c-est-par-courrier) : le téléservice ne délivre pas de copie intégrale d'actes de naissance ou de mariage de plus de 75 ans aux tiers.
+- [FranceArchives, « La procédure d'accès à l'état civil de moins de soixante-quinze ans par les généalogistes professionnels »](https://francearchives.gouv.fr/article/88401718) : existence de la procédure (contenu non lu, page en JavaScript).
+- [Brut, « Cold cases : qu'est-ce que la généalogie génétique… » (17 novembre 2025)](https://www.brut.media/fr/articles/france/justice-faits-divers/cold-cases-quest-ce-que-la-genealogie-genetique-cette-pratique-interdite-en-france-que-gerald-darmanin-veut-autoriser) : interdiction des tests récréatifs, amende de 3 750 €, projet de loi annoncé.
+- Règle des « deux portes », descendant direct et sites payants : d'après les fiches de terrain de [genealog-ia](https://github.com/pascalpediroda-maker/genealog-ia) (MIT), recoupées avec les sources ci-dessus.

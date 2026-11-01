@@ -36,14 +36,27 @@ Le SKILL.md cite 19 fichiers de référence qui ne sont pas encore écrits. Ordr
 | `persecutions-et-deportations.md` | Internement, déportation, STO, Shoah ; traitement neutre et sources dédiées |
 | `filiations-particulieres.md` | Adoption, légitimation, reconnaissance, naissance sous X, pupilles de l'État |
 
+## État d'avancement (1er novembre 2026)
+
+- `references/socle/` : les 8 fichiers sont écrits.
+- `references/pays/fr/demarches-administratives.md` : écrit et sourcé. Restent marqués « à vérifier » : délai des registres matricules, lieu de conservation des registres selon leur âge, procédure de dérogation, références exactes des textes sur les tests ADN, cadre de protection des données pour les personnes vivantes.
+- Restent à écrire : les 5 autres fichiers de `pays/fr/` et les 5 de `thematiques/`.
+
 ## À vérifier sur sources officielles avant d'écrire
 
 Ne pas écrire ces points de mémoire :
 
-- délais de communicabilité des actes d'état civil et des autres archives (naissance, mariage, décès, dossiers sensibles) et procédure de dérogation ;
-- cadre légal français des tests génétiques à visée généalogique ;
-- règles RGPD applicables à la recherche généalogique sur des personnes vivantes ;
-- conditions de réutilisation et de reproduction des images d'archives (licences des services d'archives).
+- conditions de réutilisation et de reproduction des images d'archives (licences des services d'archives) ;
+- les points « à vérifier » listés dans `demarches-administratives.md`.
+
+## Idées retenues de l'étude des dépôts voisins
+
+Voir `docs/etude-depots-2026-11.md`. À faire en priorité :
+
+- reprendre les evals du projet d'origine et en ajouter (négatif partiel, refus de créer une personne par déduction, homonymes, tentation de moissonner, recherche en langue locale, déclenchement) ;
+- ajouter une colonne `information_quality` au registre des artefacts (audit et tests compris) ;
+- `pays/fr/sources.json` (registre factuel) contrôlé contre `sources-de-depart.md` par un test ;
+- script de recherche dans les fichiers bruts des décès INSEE (depuis 1970, Licence Ouverte 2.0).
 
 ## Aussi à faire
 
