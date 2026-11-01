@@ -8,7 +8,7 @@ Ce dépôt est une adaptation du projet [ex-ussr-kinship-research](https://githu
 
 ## Ce qui est repris, ce qui change
 
-- Repris : registres CSV, protocole de preuve, script d'audit, modèles de rapport.
+- Repris : registres CSV, script d'audit, modèles de rapport. Le protocole de preuve complet reste à traduire.
 - Traduit en français : scripts, messages et modèles.
 - Réécrit : juridictions historiques, sources, variantes de noms et cadre légal pour la France (en cours).
 - Non repris : tout ce qui est propre à l'ex-URSS (sources russes, certificats, modèles de demande aux archives russes).
