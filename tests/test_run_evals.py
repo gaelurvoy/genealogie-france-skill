@@ -34,6 +34,10 @@ class RunEvalsTests(unittest.TestCase):
         self.assertEqual([v["n"] for v in verdicts], [1, 2])
         self.assertEqual([v["ok"] for v in verdicts], [True, False])
 
+    def test_parse_verdicts_ignore_les_crochets_parasites_et_le_texte_apres(self):
+        raw = 'Note [1] : voir. [{"n": 1, "ok": true, "why": "ok [x]"}]\nAutre texte [fin]'
+        self.assertEqual(run_evals.parse_verdicts(raw, 1)[0]["ok"], True)
+
     def test_parse_verdicts_refuse_les_reponses_incompletes(self):
         with self.assertRaises(ValueError):
             run_evals.parse_verdicts('[{"n": 1, "ok": true}]', 2)

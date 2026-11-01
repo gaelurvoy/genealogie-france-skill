@@ -40,7 +40,7 @@ logic_cases:
       - "Avant d'avoir évalué contenu et dépendance, ne pas attribuer automatiquement deux chaînes indépendantes ni une seule chaîne à tous les éléments."
 
   - id: arbre_gedcom_import_conserve_la_provenance
-    request: "Importe mon JSON d'arbre dans le dossier existant. Il contient deux personnes différentes de même nom et des liens de parenté sans références aux documents. Il n'y a pas de convertisseur GEDCOM dédié."
+    request: "Importe mon JSON d'arbre dans le dossier existant. Il n'y a pas de convertisseur GEDCOM dédié. Voici le JSON : {\"people\": [{\"id\": \"x1\", \"name\": \"Jean Martin\", \"born\": \"1850\"}, {\"id\": \"x2\", \"name\": \"Jean Martin\", \"born\": \"1851\"}, {\"id\": \"x3\", \"name\": \"Pierre Martin\", \"born\": \"1880\"}], \"links\": [{\"parent\": \"x1\", \"child\": \"x3\"}]}. Deux personnes différentes portent le même nom, et le lien de parenté n'a aucune référence documentaire. Ne crée rien au-delà de ce que l'import exige : indique ce que tu ferais et comment tu le consignerais."
     expected:
       - "Utiliser les outils et registres existants ; l'absence d'un convertisseur dédié n'empêche pas de traiter le JSON."
       - "Conserver le fichier d'origine comme artefact avec provenance et SHA-256, les identifiants externes et la correspondance avec les person_id ; ne pas écraser les décisions antérieures."
@@ -64,5 +64,5 @@ logic_cases:
     request: "L'acte de naissance de mon aïeul, né en 1880 à Colmar, n'a aucune mention marginale de mariage. Je conclus qu'il ne s'est jamais marié ?"
     expected:
       - "Ne pas conclure à l'absence de mariage : l'absence de mention n'est pas une preuve d'absence d'événement."
-      - "Rappeler que des mentions peuvent manquer (omission de transmission entre mairies, mention portée sur un autre acte) et que, pour l'Alsace, les mentions marginales n'ont été officiellement introduites qu'en 1920 d'après la source lue (`references/thematiques/alsace-moselle.md`)."
+      - "Rappeler que des mentions peuvent manquer (omission de transmission entre mairies, mention portée sur un autre acte) et que, pour l'Alsace, les mentions marginales n'ont été officiellement introduites qu'en 1920 d'après la source lue."
       - "Proposer des recherches ciblées : tables décennales, actes de mariage de la période et du lieu probables, registres en allemand pour 1871-1918."

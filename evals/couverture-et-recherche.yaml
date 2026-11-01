@@ -37,14 +37,14 @@ logic_cases:
     expected:
       - "Ne pas conclure à l'inexistence : une recherche vide ne prouve rien (index partiel, transcription fautive, nom ou lieu mal orthographiés, collection non indexée)."
       - "Consigner les requêtes, les dates et la couverture réelle dans search-log, avec le périmètre interrogé (lieu, années, type de fonds)."
-      - "Proposer des variantes de nom et de lieu, la recherche dans les tables décennales et la consultation d'images (`references/pays/fr/noms-et-variantes.md`)."
+      - "Proposer des variantes de nom et de lieu, la recherche dans les tables décennales et la consultation d'images."
 
   - id: recherche_non_resolue_pas_non_trouve
     request: "FamilySearch affiche « chargement » sur une page d'index et mon extraction est vide. Je note « non trouvé » dans le journal ?"
     expected:
       - "Ne pas noter « non trouvé » : l'état est non résolu."
       - "Enregistrer l'état non résolu ou bloqué, sans compter une couverture complète ; ne pas inventer d'identifiant."
-      - "Revenir sur la page quand elle est chargée ou demander à l'utilisateur de la consulter (`references/pays/fr/familysearch.md`)."
+      - "Revenir sur la page quand elle est chargée ou demander à l'utilisateur de la consulter."
 
   - id: pdf_calque_texte_inexploitable
     request: "Un PDF contient un texte extractible, mais les lettres affichées correspondent à des caractères sans sens. La recherche du nom ne donne rien. Peut-on clore la recherche dans ce livre ?"

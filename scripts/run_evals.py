@@ -57,10 +57,18 @@ def judge_prompt(case, answer):
 
 
 def parse_verdicts(text, count):
-    match = re.search(r"\[.*\]", text, re.DOTALL)
-    if not match:
+    decoder = json.JSONDecoder()
+    verdicts = None
+    for match in re.finditer(r"\[", text):
+        try:
+            candidate, _ = decoder.raw_decode(text[match.start():])
+        except json.JSONDecodeError:
+            continue
+        if isinstance(candidate, list) and candidate and all(isinstance(item, dict) and "n" in item for item in candidate):
+            verdicts = candidate
+            break
+    if verdicts is None:
         raise ValueError("Aucun tableau JSON dans la réponse du juge.")
-    verdicts = json.loads(match.group(0))
     by_n = {int(item["n"]): item for item in verdicts}
     if set(by_n) != set(range(1, count + 1)):
         raise ValueError(f"Le juge doit évaluer les attentes 1 à {count}.")

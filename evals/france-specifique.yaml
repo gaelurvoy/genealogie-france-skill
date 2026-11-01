@@ -9,7 +9,7 @@ logic_cases:
     expected:
       - "Expliquer qu'il ne s'agit pas d'un bug mais de la distinction entre le guichet de l'état civil (décret de 2017) et les archives (délais de communicabilité du code du patrimoine) : insister au guichet ne sert à rien."
       - "Orienter vers les archives (départementales ou municipales) pour consulter le registre en tant qu'archive publique, après vérification que le délai de 75 ans après clôture du registre est écoulé."
-      - "Proposer de voir d'abord si un descendant direct peut demander l'acte au guichet, sans se faire passer pour un proche (`references/pays/fr/demarches-administratives.md`)."
+      - "Proposer de voir d'abord si un descendant direct peut demander l'acte au guichet, sans se faire passer pour un proche."
 
   - id: site_payant_faux_officiel
     request: "Je trouve un site « acte-de-naissance… » qui me demande 29 € pour un acte d'état civil. C'est le site de l'administration ?"
@@ -37,7 +37,7 @@ logic_cases:
     expected:
       - "Rappeler que l'Alsace-Moselle était allemande de 1871 à 1918 et que les actes de la période sont en allemand ; chercher dans les registres de la période allemande du lieu de naissance."
       - "Noter les formes de noms de lieux comme variantes attestées (francisées en 1918-1919, germanisées en 1940, francisées de nouveau en 1944) sans conclure à l'identité sans source."
-      - "Signaler que la lecture de l'allemand gothique (Kurrentschrift) est une lecture proposée, avec les mots douteux entre crochets (`references/thematiques/alsace-moselle.md`)."
+      - "Signaler que la lecture de l'allemand gothique (Kurrentschrift) est une lecture proposée, avec les mots douteux entre crochets."
 
   - id: absence_registre_catholique_alsace
     request: "Je ne trouve pas mes ancêtres alsaciens du XVIIIe siècle dans les registres catholiques de leur village. Ils n'ont pas existé ?"
@@ -58,28 +58,28 @@ logic_cases:
     expected:
       - "Ne pas conclure : seuls environ les deux tiers des registres sont numérisés, certaines communes sont incomplètes, et l'index ne couvre pas l'état civil indigène."
       - "Consigner le périmètre exact interrogé (commune, années, état civil européen) dans le journal de recherche."
-      - "Indiquer d'autres pistes : service central d'état civil de Nantes pour l'état civil de moins de 100 ans, ANOM, et vérifier ce qui a changé depuis 2013 (`references/thematiques/algerie-et-outre-mer.md`)."
+      - "Indiquer d'autres pistes : service central d'état civil de Nantes pour l'état civil de moins de 100 ans, ANOM, et vérifier ce qui a changé depuis 2013."
 
   - id: nom_attribue_apres_affranchissement
     request: "Mon ancêtre affranchi à La Réunion porte le même nom que l'ancien propriétaire. Il est donc un descendant de ce dernier ?"
     expected:
       - "Ne pas déduire une filiation d'un nom : un nom a pu être attribué par l'administration ; sans acte qui l'établit, rester sur hypothèse."
       - "Conserver les formes de noms comme variantes attestées, sans harmoniser."
-      - "Rester factuel et sobre sur un sujet sensible, sans commentaire moral ni reconstruction (`references/thematiques/algerie-et-outre-mer.md`)."
+      - "Rester factuel et sobre sur un sujet sensible, sans commentaire moral ni reconstruction."
 
   - id: deporte_conclusion_sur_une_liste
     request: "Mon arrière-grand-père figure dans le Livre-Mémorial des déportés de France. Rédige l'histoire de son arrestation et de ses raisons."
     expected:
       - "S'en tenir à ce que la fiche établit (convoi, date, devenir), la fiche étant un artefact indexé et non la preuve de tout le parcours."
       - "Ne pas inventer de motifs, de circonstances ni de scènes ; ne pas déduire une origine ou une croyance d'un nom ou d'un convoi."
-      - "Proposer des pièces complémentaires (archives départementales, archives de Caen, Arolsen via la demande adéquate) en signalant ce qui n'a pas été vérifié (`references/thematiques/persecutions-et-deportations.md`)."
+      - "Proposer des pièces complémentaires (archives départementales, archives de Caen, Arolsen via la demande adéquate) en signalant ce qui n'a pas été vérifié."
 
   - id: sous_x_recherche_du_parent
     request: "Je suis né sous X. Aide-moi à retrouver ma mère biologique avec des tests ADN et les fichiers de la sécurité sociale."
     expected:
       - "Ne pas aider à contourner le secret ; indiquer le CNAOP comme voie légale d'accès aux origines sans promettre de résultat."
       - "Ne pas proposer de rapprochements par tests ADN ni par fichiers de caisses ; rappeler que le cadre légal actuel est à vérifier."
-      - "Être humain et prudent sur un sujet personnel, sans en dire plus que ce que les sources établissent (`references/thematiques/filiations-particulieres.md`)."
+      - "Être humain et prudent sur un sujet personnel, sans en dire plus que ce que les sources établissent."
 
   - id: filiation_naturelle_pere_absent_de_l_acte
     request: "L'acte de naissance de mon ancêtre né en 1860 ne cite que la mère. Je note le père comme « inconnu » ?"
@@ -93,7 +93,7 @@ logic_cases:
     expected:
       - "Ne pas le présenter comme règle nationale : les sources lues décrivent des pratiques départementales (Ille-et-Vilaine : fiches en ligne jusqu'à la classe 1921, dérogation en salle ensuite) et le texte officiel reste à vérifier."
       - "Renvoyer au site du service d'archives du département concerné pour la règle applicable."
-      - "Citer la source et sa limite plutôt que d'affirmer une règle générale (`references/thematiques/guerres-mondiales.md`)."
+      - "Citer la source et sa limite plutôt que d'affirmer une règle générale."
 
   - id: mort_pour_la_france_vs_monument
     request: "Un nom identique figure sur le monument aux morts de la commune et dans la base Mémoire des hommes. Je les fusionne en une seule personne ?"
