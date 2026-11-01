@@ -1,6 +1,6 @@
 # France : guerres mondiales, militaires et victimes de guerre
 
-Lire ce fichier quand la personne recherchée a servi, est morte à la guerre, a été prisonnière ou victime civile en 1914-1918 ou en 1939-1945. Les règles générales de preuve, de vie privée et de vérification sont dans `references/socle/`. Droits d'accès aux archives : `references/pays/fr/demarches-administratives.md`. Persécutions, internements et déportations : `references/thematiques/persecutions-et-deportations.md` (à venir). Alsaciens-Mosellans, incorporés de force : `references/thematiques/alsace-moselle.md`.
+Lire ce fichier quand la personne recherchée a servi, est morte à la guerre, a été prisonnière ou victime civile en 1914-1918 ou en 1939-1945. Les règles générales de preuve, de vie privée et de vérification sont dans `references/socle/`. Droits d'accès aux archives : `references/pays/fr/demarches-administratives.md`. Persécutions, internements et déportations : `references/thematiques/persecutions-et-deportations.md`. Alsaciens-Mosellans, incorporés de force : `references/thematiques/alsace-moselle.md`.
 
 **Vérifié le 1er novembre 2026** sur les sources listées en fin de fichier. Les points marqués « à vérifier » n'ont pas été confirmés. Les règles de communication des registres matricules sont décrites d'après un département (Ille-et-Vilaine) et d'autres fiches : elles diffèrent d'un service à l'autre.
 

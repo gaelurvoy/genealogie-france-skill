@@ -211,7 +211,7 @@ Les adresses et formats de recherche marqués « non vérifié » sont à contr�
 
 - Alsace-Moselle : `references/thematiques/alsace-moselle.md`.
 - Algérie et outre-mer : `references/thematiques/algerie-et-outre-mer.md`.
-- Persécutions, internements, déportations : `references/thematiques/persecutions-et-deportations.md` (à venir).
+- Persécutions, internements, déportations : `references/thematiques/persecutions-et-deportations.md`.
 - Filiations particulières : `references/thematiques/filiations-particulieres.md` (à venir).
 
 ## Formats de liens de recherche
