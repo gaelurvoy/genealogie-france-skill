@@ -1,0 +1,58 @@
+# Remplissez à partir de la demande et des trouvailles ; un champ inconnu ne justifie pas une question à l'utilisateur.
+# Laissez l'inconnu vide et complétez au fil de la recherche.
+case_id: "dossier-martin"
+created_at: "2026-11-01T22:32:05+00:00"
+research_question: "Qui sont les parents de Joseph Martin, né vers 1885 près d'Auxerre (Yonne) ?"
+subject_label: "Joseph Martin"
+requested_output_language: "auto"  # auto = langue des messages de l'utilisateur (fr, en, de, es...)
+
+scope:
+  target_relationship: ""
+  time_range: ""
+  geographic_scope: []
+  allowed_sources: []  # vide = sources courantes disponibles pour la tâche ; ne restreindre que sur indication explicite
+  prohibited_sources: []
+  paid_sources_allowed: false
+  third_party_upload_allowed: false
+  contact_with_people_or_archives_allowed: false
+
+user_authorization:
+  relation_to_subjects: ""
+  living_person_consent_or_basis: ""
+  notes: ""
+
+subjects:
+  - person_id: "P-0001"
+    label: "Joseph Martin"
+    living_status: "unknown"
+    names_as_provided: []
+    estimated_birth: ""
+    estimated_death: ""
+    places_as_provided: []
+    known_relatives: []
+    occupation_or_status: []
+    confession_or_community_as_recorded: []
+    notes: ""
+
+prior_family_research:
+  asked: false  # question générale sur les matériaux existants, s'ils ne sont pas encore décrits (SKILL.md, étape 1, point 6)
+  researchers: []  # quels parents ont déjà cherché et ce qu'ils ont trouvé
+  family_pages: []  # pages et arbres familiaux déjà signalés par l'utilisateur ou trouvés en cherchant
+  holders_of_materials: []  # qui conserve documents, lettres, albums, notes de famille, décorations
+  notes: ""  # sans réponse pour l'instant, le noter et poursuivre la recherche
+
+input_materials:
+  - "pieces/01-acte-naissance-1885.txt : transcription de l'acte de naissance n° 7 (1885)"
+  - "pieces/02-arbre-en-ligne-A.txt ; 03-arbre-en-ligne-B.txt : deux arbres en ligne (B copié de A)"
+  - "pieces/04-fiche-matricule.txt : transcription d'un registre matricule, classe 1905"
+  - "pieces/05-acte-naissance-homonyme-1884.txt : transcription de l'acte n° 31 (1884), homonyme"
+  - "pieces/06-recensement-1891.txt : transcription du recensement de 1891"
+  - "pieces/07-gedcom-cousin.ged : GEDCOM d'un cousin, sans source"
+
+privacy:
+  redact_living_people_in_shared_report: true
+  exclude_current_contacts_and_addresses: true
+  sensitive_topics: []
+
+known_constraints: []
+working_hypotheses: []

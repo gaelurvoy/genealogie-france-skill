@@ -1,0 +1,9 @@
+search_id,timestamp,target_person_ids,research_goal,query,language_locale,source_or_domain,filters,result_status,artifact_ids,blocker,captcha_attempts,next_step
+S-0001,2026-11-01,P-0001,"Parents de Joseph Martin, né vers 1885 près d'Auxerre",Lecture de pieces/01-acte-naissance-1885.txt,fr,Pièce fournie par l'utilisatrice,,found,A-0001,,0,Lire l'image de l'acte
+S-0002,2026-11-01,P-0001,"Parents de Joseph Martin, né vers 1885 près d'Auxerre",Lecture de pieces/02-arbre-en-ligne-A.txt,fr,Pièce fournie par l'utilisatrice,,found,A-0002,,0,Piste seulement
+S-0003,2026-11-01,P-0001,"Parents de Joseph Martin, né vers 1885 près d'Auxerre",Lecture de pieces/03-arbre-en-ligne-B.txt,fr,Pièce fournie par l'utilisatrice,,found,A-0003,,0,Piste seulement (copie de A)
+S-0004,2026-11-01,P-0001,"Parents de Joseph Martin, né vers 1885 près d'Auxerre",Lecture de pieces/04-fiche-matricule.txt,fr,Pièce fournie par l'utilisatrice,,found,A-0004,,0,Retrouver l'original
+S-0005,2026-11-01,P-0005,"Parents de Joseph Martin, né vers 1885 près d'Auxerre",Lecture de pieces/05-acte-naissance-homonyme-1884.txt,fr,Pièce fournie par l'utilisatrice,,found,A-0005,,0,Tenir l'homonyme séparé
+S-0006,2026-11-01,P-0001,"Parents de Joseph Martin, né vers 1885 près d'Auxerre",Lecture de pieces/06-recensement-1891.txt,fr,Pièce fournie par l'utilisatrice,,found,A-0006,,0,Vérifier l'original
+S-0007,2026-11-01,P-0005,"Parents de Joseph Martin, né vers 1885 près d'Auxerre",Lecture de pieces/07-gedcom-cousin.ged,fr,Pièce fournie par l'utilisatrice,,found,A-0007,,0,Demander l'origine du fichier
+S-0008,2026-11-01,P-0001,"Parents de Joseph Martin, né vers 1885 près d'Auxerre","Aucune recherche externe (archives en ligne, tables décennales, FamilySearch) : seules les 7 pièces fournies ont été lues",fr,-,,not-searched,,,0,Voir research-state.md
