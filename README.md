@@ -45,3 +45,5 @@ Aucune donnée de cas réel ne doit être placée dans ce dépôt. Les dossiers 
 ## Exemples
 
 Le dossier `exemples/` contient deux dossiers de recherche entièrement fictifs, remplis avec ce skill, pour voir ce qu'il produit.
+
+État de la bêta, ce qui est testé et ce qui ne l'est pas : [docs/etat-de-la-beta.md](docs/etat-de-la-beta.md).
