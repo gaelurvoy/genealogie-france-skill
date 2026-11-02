@@ -34,6 +34,8 @@ Conséquences pratiques :
 
 D'après le Code du patrimoine (art. L213-2) et les tableaux publiés par des services d'archives départementales :
 
+**Recoupé le 2 novembre 2026** : le texte de la loi de 2008 sur les archives, reproduit par le ministère des Armées, place les registres de naissance et de mariage à l'article L. 213-2, I, 4°, e) (75 ans à compter de la clôture du registre) ; un tableau des Archives d'Alsace, qui renvoie aux articles L. 213-1 et L. 213-2, donne aussi 75 ans pour naissances et mariages et la libre communication des décès. **Limite** : c'est le texte d'origine de 2008 ; la version en vigueur n'a pas été lue sur Légifrance, et des modifications ultérieures ne sont pas exclues.
+
 | Document | Délai de libre communication |
 |---|---|
 | Registres d'état civil (naissances, mariages) | **75 ans à compter de la clôture du registre** (et non de la date de l'acte ; l'ancien délai était de 100 ans) |
@@ -62,7 +64,7 @@ Pour un document encore fermé, une **demande de dérogation** auprès du servic
 
 ## 5. Tests ADN
 
-En France, l'examen des caractéristiques génétiques n'est autorisé qu'à des fins médicales ou judiciaires, dans les cas prévus par la loi ; aucun cadre ne couvre l'usage généalogique, et un test récréatif est passible d'une amende de 3 750 €. Les références citées par un cabinet d'avocats (non officiel) sont l'article 16-10 du code civil, l'article 226-28-1 du code pénal (amende de 3 750 €) et la loi de bioéthique du 7 juillet 2011 : **à vérifier sur Légifrance**, qui n'a pas pu être lu.
+En France, l'examen des caractéristiques génétiques n'est autorisé qu'à des fins médicales ou judiciaires, dans les cas prévus par la loi ; aucun cadre ne couvre l'usage généalogique, et un test récréatif est passible d'une amende de 3 750 €. Les références citées par un cabinet d'avocats (non officiel) sont l'article 16-10 du code civil, l'article 226-28-1 du code pénal (amende de 3 750 €) et la loi de bioéthique du 7 juillet 2011 : **Recoupé le 2 novembre 2026** : le montant de 3 750 € et la nature de l'infraction (solliciter l'examen de ses caractéristiques génétiques hors des cas permis) figurent à l'article 226-28-1 du code pénal, d'après une reproduction du texte sur un site tiers qui ne donne pas de date de version ; l'article 16-10 du code civil et la loi de 2011 ne sont pas confirmés. **À vérifier sur Légifrance**, qui n'a pas pu être lu.
 
 Évolution récente, d'après des sources de presse et d'avocats lues (à recouper avec le texte officiel) : un projet de loi sur la justice criminelle prévoyait de laisser les juges consulter les bases de tests « récréatifs » privées dans des enquêtes criminelles. L'Assemblée nationale a voté cette disposition le 2 juillet 2026 et le Parlement a adopté le texte le 9 juillet 2026 ; d'après un site d'avocat, le Conseil constitutionnel (décision n° 2026-909 DC du 23 juillet 2026) a censuré cette disposition, qui ne figure donc pas dans la loi promulguée (loi n° 2026-651 du 23 juillet 2026), en relevant que ces tests restent interdits en France et que l'encadrement était insuffisant ; un texte mieux encadré pourrait revenir. **Cela ne concerne de toute façon pas les particuliers : l'interdiction du test récréatif n'est pas levée.**
 
@@ -80,6 +82,13 @@ Une personne née il y a moins d'un siècle peut être vivante. Le délai de 75 
 - **Conséquence pratique** : ne pas publier ni indexer de données sur des personnes nées depuis moins de 120 ans, ni de mentions sensibles, sans vérification du cadre en vigueur ; en cas de doute, appliquer `references/socle/vie-privee-et-securite.md` (personne vivante jusqu'à preuve du contraire).
 
 ## Sources consultées le 1er novembre 2026
+
+Ajouts du 2 novembre 2026 :
+- [Loi de 2008 sur les archives, texte reproduit par le ministère des Armées (PDF)](https://archives.defense.gouv.fr/content/download/483697/7745202/loi_2008_archives.pdf) : art. L. 213-2, I, 4°, e), 75 ans à compter de la clôture pour naissances et mariages.
+- [Archives d'Alsace, tableau des délais du code du patrimoine (PDF)](https://archives.alsace.eu/media/0pomlfwp/delais-code-du-patrimoine.pdf) : 75 ans naissances et mariages, décès immédiatement communicables ; ne traite ni les matricules ni les recensements.
+- [Reproduction de l'article 226-28-1 du code pénal (thetradehub.eu)](https://www.thetradehub.eu/fr/reglementation/france/legislation/cibs/code-penal-art-226-28-1) : amende de 3 750 € ; site non officiel.
+- Décret n° 2017-890, art. 29, relu : contenu de la demande, gratuité, conservation des demandes un an. Le texte lu ne dit pas qui peut obtenir une copie intégrale ; l'article correspondant (30 ?) reste à lire.
+
 
 - [Décret n° 2017-890 du 6 mai 2017 relatif à l'état civil, art. 29 (Légifrance)](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000034708096) : gratuité, modes de demande, informations requises.
 - [Banque des Territoires, « Quelles sont les règles de communication d'un acte de décès ? » (17 mai 2018)](https://www.banquedesterritoires.fr/quelles-sont-les-regles-de-communication-dun-acte-de-deces) : copie intégrale de l'acte de décès communicable à toute personne, restriction possible par le procureur, renvoi à l'art. 30 du décret de 2017.
