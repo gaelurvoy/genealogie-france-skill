@@ -87,6 +87,7 @@ Ajouts du 2 novembre 2026 :
 - [Loi de 2008 sur les archives, texte reproduit par le ministère des Armées (PDF)](https://archives.defense.gouv.fr/content/download/483697/7745202/loi_2008_archives.pdf) : art. L. 213-2, I, 4°, e), 75 ans à compter de la clôture pour naissances et mariages.
 - [Archives d'Alsace, tableau des délais du code du patrimoine (PDF)](https://archives.alsace.eu/media/0pomlfwp/delais-code-du-patrimoine.pdf) : 75 ans naissances et mariages, décès immédiatement communicables ; ne traite ni les matricules ni les recensements.
 - [Reproduction de l'article 226-28-1 du code pénal (thetradehub.eu)](https://www.thetradehub.eu/fr/reglementation/france/legislation/cibs/code-penal-art-226-28-1) : amende de 3 750 € ; site non officiel.
+- [Ville de Toulouse, « Demander une copie d'acte d'état civil »](https://metropole.toulouse.fr/demarches/demander-une-copie-dacte-detat-civil) : liste des personnes pouvant demander une copie intégrale (personne concernée majeure ou émancipée, ascendants, descendants, conjoint, représentant légal, avec les noms usuels des parents). Page municipale : elle ne cite ni le décret ni le code civil ; la formulation sur le délai de 75 ans y est ambiguë et n'est pas reprise ici. Le site du ministère de l'Europe et des Affaires étrangères n'a pas pu être lu (fermé aux robots, non contourné).
 - Décret n° 2017-890, art. 29, relu : contenu de la demande, gratuité, conservation des demandes un an. Le texte lu ne dit pas qui peut obtenir une copie intégrale ; l'article correspondant (30 ?) reste à lire.
 
 
