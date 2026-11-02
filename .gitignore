@@ -8,3 +8,16 @@ __pycache__/
 /cases/
 /dossiers/
 /scans/
+
+# Garde-fou : scans et images d'actes ne doivent jamais partir sur GitHub par erreur.
+# Pour versionner volontairement une image de documentation, utiliser `git add -f`.
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.heic
+*.webp
+*.pdf
+/dossier-*/
+/pieces/
