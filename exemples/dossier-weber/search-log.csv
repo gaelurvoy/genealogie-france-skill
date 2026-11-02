@@ -1,0 +1,6 @@
+search_id,timestamp,target_person_ids,research_goal,query,language_locale,source_or_domain,filters,result_status,artifact_ids,blocker,captcha_attempts,next_step
+S-0001,2026-11-02,P-0001,Lire la pièce 1 (acte de naissance 1893),dépouillement de pieces/01-geburtsurkunde-1893.txt,fr,pieces/ (fournies par l'utilisatrice),lecture locale,read-local,A-0001,,0,Obtenir l'image et la cote
+S-0002,2026-11-02,P-0001,Lire la pièce 2 (fiche 1919),dépouillement de pieces/02-fiche-militaire-fr.txt,fr,pieces/ (fournies par l'utilisatrice),lecture locale,read-local,A-0002,,0,Retrouver le registre d'origine
+S-0003,2026-11-02,P-0001,Lire la pièce 3 (mariage 1919),dépouillement de pieces/03-acte-mariage-1919.txt,fr,pieces/ (fournies par l'utilisatrice),lecture locale,read-local,A-0003,,0,Obtenir l'acte complet
+S-0004,2026-11-02,P-0001,Lire la pièce 4 (arbre),dépouillement de pieces/04-arbre-cousine.txt,fr,pieces/ (fournies par l'utilisatrice),lecture locale,read-local,A-0004,,0,Interroger la cousine sur ses sources
+S-0005,2026-11-02,P-0001,Lire la pièce 5 (note),dépouillement de pieces/05-note-de-la-cousine.txt,fr,pieces/ (fournies par l'utilisatrice),lecture locale,read-local,A-0005,,0,Interroger la cousine sur ses sources

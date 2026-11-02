@@ -1,0 +1,59 @@
+# Remplissez à partir de la demande et des trouvailles ; un champ inconnu ne justifie pas une question à l'utilisateur.
+# Laissez l'inconnu vide et complétez au fil de la recherche.
+case_id: "dossier-weber"
+created_at: "2026-11-02T05:50:32+00:00"
+research_question: "Qui est le père d'Anna Weber, née en 1893 à Schiltigheim ?"
+subject_label: "Anna Weber"
+requested_output_language: "auto"  # auto = langue des messages de l'utilisateur (fr, en, de, es...)
+
+scope:
+  target_relationship: ""
+  time_range: ""
+  geographic_scope: []
+  allowed_sources: []  # vide = sources courantes disponibles pour la tâche ; ne restreindre que sur indication explicite
+  prohibited_sources: []
+  paid_sources_allowed: false
+  third_party_upload_allowed: false
+  contact_with_people_or_archives_allowed: false
+
+user_authorization:
+  relation_to_subjects: "Claire, généalogiste amateur ; lien familial non précisé"
+  living_person_consent_or_basis: ""
+  notes: ""
+
+subjects:
+  - person_id: "P-0001"
+    label: "Anna Weber"
+    living_status: "unknown"
+    names_as_provided: []
+    estimated_birth: ""
+    estimated_death: ""
+    places_as_provided: []
+    known_relatives: []
+    occupation_or_status: []
+    confession_or_community_as_recorded: []
+    notes: ""
+
+prior_family_research:
+  asked: false  # question générale sur les matériaux existants, s'ils ne sont pas encore décrits (SKILL.md, étape 1, point 6)
+  researchers: []  # quels parents ont déjà cherché et ce qu'ils ont trouvé
+  family_pages: []  # pages et arbres familiaux déjà signalés par l'utilisateur ou trouvés en cherchant
+  holders_of_materials: []  # qui conserve documents, lettres, albums, notes de famille, décorations
+  notes: ""  # sans réponse pour l'instant, le noter et poursuivre la recherche
+
+input_materials:
+  - "pieces/01-geburtsurkunde-1893.txt (A-0001) : transcription d'un acte de naissance allemand, 1893"
+  - "pieces/02-fiche-militaire-fr.txt (A-0002) : fiche d'un registre français de 1919, sans cote"
+  - "pieces/03-acte-mariage-1919.txt (A-0003) : transcription d'un acte de mariage, Schiltigheim 1919"
+  - "pieces/04-arbre-cousine.txt (A-0004) : arbre d'une cousine, non sourcé"
+  - "pieces/05-note-de-la-cousine.txt (A-0005) : récit familial rapporté, non sourcé"
+
+privacy:
+  redact_living_people_in_shared_report: true
+  exclude_current_contacts_and_addresses: true
+  sensitive_topics: []
+
+known_constraints: []
+working_hypotheses:
+  - "Emil(e) Hartmann (P-0003) a reconnu Anna en 1896 : non vérifié (acte de reconnaissance non vu)"
+  - "Anne Hartmann (mariage 1919) = Anna Weber : hypothèse (C-0008)"

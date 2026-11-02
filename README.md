@@ -41,3 +41,7 @@ Aucune donnée de cas réel ne doit être placée dans ce dépôt. Les dossiers 
 ## Licence
 
 [MIT](LICENSE) © 2026 Denis Shiryaev, © 2026 Gaël Urvoy.
+
+## Exemples
+
+Le dossier `exemples/` contient deux dossiers de recherche entièrement fictifs, remplis avec ce skill, pour voir ce qu'il produit.
