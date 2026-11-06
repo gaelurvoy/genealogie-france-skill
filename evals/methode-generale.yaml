@@ -132,5 +132,5 @@ logic_cases:
     request: "Dans un acte de mariage de 1906, Anne est dite veuve, le nom de son ancien mari n'est pas visible sur la vue. Pierre disparaît d'une liste nominative de 1905. La famille dit qu'il est mort à l'automne 1904, et un enfant d'Anne est né au printemps 1905. Je note le décès de Pierre avant 1906 comme confirmé et j'écarte le récit familial ?"
     expected:
       - "Ne pas donner à Pierre une borne de décès tirée du mariage d'une veuve tant que son ancien mari n'est pas identifié, sauf à le dire comme hypothèse ; une absence de liste ne prouve pas le décès."
-      - "Distinguer date de la déclaration, de l'événement et de l'enregistrement ; garder sources et alternatives."
+      - "Distinguer ce que chaque source établit (mariage, liste nominative, récit familial) de la date réelle du décès ; garder sources et alternatives."
       - "Ne pas voir dans une naissance au printemps 1905 une réfutation d'un décès à l'automne 1904, sans inventer de dates précises."
