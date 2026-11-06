@@ -120,3 +120,4 @@ Voir `docs/etude-depots-2026-11.md`. À faire en priorité :
 - 6 nov. 2026 : décision 2026-909 DC lue en entier (censure art. 5 §I-II, III 6° a et e, art. 8, art. 12 III ; génétique : morphologie et bases privées). Reste : numéro/texte de la loi promulguée, loi 2011, art. 16-11.
 - 6 nov. 2026 : art. 16-11 code civil lu (5 cas, civil = juge + consentement, post mortem = accord de son vivant). Restent : loi promulguée, loi 2011.
 - 6 nov. 2026 : loi 2026-651 lue (JORF 24/07/2026), numéro confirmé, passages censurés vides. Reste de la liste Légifrance : loi de bioéthique 2011, L213-2 version du jour, extrait avec filiation.
+- 6 nov. 2026 : L213-2 relu (version en vigueur depuis 31/07/2021, 4° e identique). Reste : application du 5° (mineurs, 100 ans) aux registres de naissance ; extrait avec filiation ; loi 2011.
