@@ -1,0 +1,319 @@
+{
+  "version": 1,
+  "verified_on": "2026-11-07",
+  "levels": {
+    "officiel-lu": "page ou document de l'organisme producteur ou de sa tutelle, lu directement",
+    "article-presse-specialisee": "source secondaire spécialisée (association, wiki, presse généalogique), datée, non officielle",
+    "non-verifie": "non lu ou illisible lors de la vérification ; à contrôler avant usage"
+  },
+  "sources": [
+    {
+      "id": "archion",
+      "name": "Archion",
+      "url": "https://www.archion.de",
+      "publisher": "Archion (portail de registres paroissiaux)",
+      "category": "portail-eglise",
+      "coverage": "Plus de 200 000 registres numérisés, plus de 25 archives ; surtout protestants, quelques catholiques et mennonites, aussi Pologne, Lituanie et Russie ; années et Landeskirchen non précisées sur la page",
+      "access": "Compte requis ; un échantillon d'un archive en test ; accès complet par pass d'un mois ou d'un an, téléchargements inclus ; tarifs non listés sur la page : à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.archion.de",
+        "https://www.archion.de/de/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-baden"
+      ]
+    },
+    {
+      "id": "matricula",
+      "name": "Matricula Online",
+      "url": "https://data.matricula-online.eu/de/",
+      "publisher": "Matricula Online",
+      "category": "portail-eglise",
+      "coverage": "Pays cités : Autriche, Bosnie-Herzégovine, Allemagne, Italie, Luxembourg, Serbie, Slovénie ; diocèses cités en actualités : Paderborn, Passau ; pas de liste complète ni de nombre de registres sur la page lue",
+      "access": "Non précisé par la page (JavaScript requis) : à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://data.matricula-online.eu/de/"
+      ]
+    },
+    {
+      "id": "ehz-ofb",
+      "name": "Evangelisches Zentralarchiv / EHZ Stuttgart : Ortsfamilienbücher",
+      "url": "https://www.elk-wue.de/fileadmin/Downloads/Presse/Dokumente/2025/2025-10-07_PM_EHZ_Ortsfamilienbuecher.pdf",
+      "publisher": "Evangelische Landeskirche in Württemberg",
+      "category": "archives",
+      "coverage": "Plus de 550 Ortsfamilienbücher de paroisses badoises et wurtembergeoises (communiqué de presse d'octobre 2025)",
+      "access": "Consultation sur place ; catalogue de l'EHZ ; autres conditions non précisées : à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.elk-wue.de/fileadmin/Downloads/Presse/Dokumente/2025/2025-10-07_PM_EHZ_Ortsfamilienbuecher.pdf"
+      ]
+    },
+    {
+      "id": "compgen-doubles-bw",
+      "name": "Doubles de registres protestants du Wurtemberg et du Hohenzollern (relayé par CompGen)",
+      "url": "https://www.compgen.de/?p=38255",
+      "publisher": "CompGen (association), d'après le Landesarchiv Baden-Württemberg",
+      "category": "archives",
+      "coverage": "Environ 5 200 volumes, 1808-1875, baptêmes, mariages et décès protestants, conservés au Staatsarchiv Sigmaringen",
+      "access": "Numérisations en ligne, gratuites, sans restriction, au format PDF, d'après CompGen",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://www.compgen.de/?p=38255"
+      ]
+    },
+    {
+      "id": "archivportal-d",
+      "name": "Archivportal-D",
+      "url": "https://www.archivportal-d.de",
+      "publisher": "Deutsche Digitale Bibliothek",
+      "category": "portail",
+      "coverage": "Environ 270 archives, 170 000 fonds, 36 millions d'objets, 16 Länder",
+      "access": "Libre et gratuit d'après la page ; compte « Meine DDB » seulement pour les favoris",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.archivportal-d.de"
+      ]
+    },
+    {
+      "id": "ddb",
+      "name": "Deutsche Digitale Bibliothek",
+      "url": "https://www.deutsche-digitale-bibliothek.de",
+      "publisher": "Deutsche Digitale Bibliothek",
+      "category": "portail",
+      "coverage": "Portail central qui abrite Archivportal-D, le Zeitungsportal et DDBpro ; total non indiqué",
+      "access": "Non précisé ; droits variables selon l'objet",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.deutsche-digitale-bibliothek.de"
+      ]
+    },
+    {
+      "id": "hessen-personenstandsarchiv",
+      "name": "Hessisches Landesarchiv : Infoblatt Personenstandsarchiv",
+      "url": "https://landesarchiv.hessen.de/sites/landesarchiv.hessen.de/files/2026-02/infoblatt_personenstandsarchiv.pdf",
+      "publisher": "Hessisches Landesarchiv",
+      "category": "archives",
+      "coverage": "Registres d'état civil : Erstbücher tenus par les Standesämter, Zweitbücher conservés au Personenstandsarchiv (Neustadt) ; dates de début du Reich (1er octobre 1874 en Prusse, 1er janvier 1876) ; délais de protection 110 ans (naissance), 80 ans (mariage), 30 ans (décès) ; versement aux archives ensuite ; registres numérisés consultables sur Arcinsys d'après la fiche",
+      "access": "S'adresser au Standesamt tant que les délais courent, à l'archive après versement ; un « berechtigtes Interesse » suffit (généalogie) ; tarifs non indiqués ; page Arcinsys non lue : à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://landesarchiv.hessen.de/sites/landesarchiv.hessen.de/files/2026-02/infoblatt_personenstandsarchiv.pdf"
+      ]
+    },
+    {
+      "id": "nrw-personenstandsarchive",
+      "name": "Personenstandsarchive du Landesarchiv NRW (Duisburg, Detmold)",
+      "url": "https://www.archive.nrw.de/sites/default/files/media/files/Personenstandsarchive_LAV_NRW_0.pdf",
+      "publisher": "Landesarchiv Nordrhein-Westfalen",
+      "category": "archives",
+      "coverage": "Registres d'état civil avant 1876 consultables par tous sur demande ; registres plus récents après les délais 30, 80 et 110 ans ; numérisations consultables à l'écran avec impression",
+      "access": "Consultation gratuite pour Westfalen-Lippe d'après la fiche ; rien de précisé pour le Rheinland : à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.archive.nrw.de/sites/default/files/media/files/Personenstandsarchive_LAV_NRW_0.pdf"
+      ]
+    },
+    {
+      "id": "staatsarchiv-bremen-auswanderung",
+      "name": "Staatsarchiv Bremen : guide des sources sur l'émigration",
+      "url": "https://www.staatsarchiv.bremen.de/sixcms/media.php/13/Leitfaden%2BAuswanderungsquellen%2B2026-02-27.pdf",
+      "publisher": "Staatsarchiv Bremen",
+      "category": "archives",
+      "coverage": "Listes de passagers de Brême avant 1907 détruites pour l'essentiel ; 1898-1919 perdues (bombardement) ; séries complètes 1907-1908, 1913-1914 et 1920-1939 ; registres de passeports 1862-1905 ; renvoi vers l'index passagierlisten.de ; listes de Hambourg 1850-1934 consultables sur Ancestry (payant) et FamilySearch, d'après ce guide seulement",
+      "access": "Copies payantes pour certains registres ; autres conditions non précisées : à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.staatsarchiv.bremen.de/sixcms/media.php/13/Leitfaden%2BAuswanderungsquellen%2B2026-02-27.pdf"
+      ]
+    },
+    {
+      "id": "ellis-island",
+      "name": "Statue of Liberty - Ellis Island : recherche de passagers",
+      "url": "https://statueofliberty.org/discover/passenger-ship-search/",
+      "publisher": "Statue of Liberty - Ellis Island Foundation",
+      "category": "base",
+      "coverage": "Arrivées de passagers aux États-Unis, autres ports d'entrée inclus",
+      "access": "Recherche en ligne gratuite ; compte pour sauvegarder ou acheter",
+      "level": "officiel-lu",
+      "basis": [
+        "https://statueofliberty.org/discover/passenger-ship-search/"
+      ]
+    },
+    {
+      "id": "bundesarchiv-militaer",
+      "name": "Bundesarchiv : dossiers personnels militaires jusqu'en 1945",
+      "url": "https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/personen-und-familienforschung/personenbezogene-unterlagen-militaerischer-herkunft/",
+      "publisher": "Bundesarchiv, département Deutsches Reich (Berlin-Tegel)",
+      "category": "militaire",
+      "coverage": "Successeur de la WASt et de la Deutsche Dienststelle depuis le 1er septembre 2025 : armée prussienne, Marine impériale, Wehrmacht, prisonniers en main occidentale, morts et disparus, Erkennungsmarken, avis de pertes ; SS, SA, police et OT à Berlin-Lichterfelde ; captivité soviétique renvoyée au DRK-Suchdienst de Munich",
+      "access": "Demande écrite : Benutzungsantrag signé et formulaire de recherche sur militaires, par e-mail ou par la poste ; qualité du demandeur, coûts et délais non indiqués ; déménagement de Fribourg à Berlin-Tegel dès mars 2026, restrictions possibles : à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/personen-und-familienforschung/personenbezogene-unterlagen-militaerischer-herkunft/",
+        "https://www.bundesarchiv.de/en/"
+      ]
+    },
+    {
+      "id": "volksbund-graebersuche",
+      "name": "Volksbund : Gräbersuche online",
+      "url": "https://www.volksbund.de/erinnern-gedenken/graebersuche-online",
+      "publisher": "Volksbund Deutsche Kriegsgräberfürsorge",
+      "category": "militaire",
+      "coverage": "Morts des deux guerres et victimes de la tyrannie, environ 5,43 millions de noms ; base incomplète (environ 450 000 noms à venir)",
+      "access": "En ligne, aucun frais mentionné ; saisie minimale d'un prénom, d'un nom ou d'un lieu de naissance, jokers admis ; formulaire de demande de recherche si le nom est absent",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.volksbund.de/erinnern-gedenken/graebersuche-online",
+        "https://www.volksbund.de/en"
+      ]
+    },
+    {
+      "id": "arolsen",
+      "name": "Arolsen Archives",
+      "url": "https://www.arolsen-archives.org/en/",
+      "publisher": "Arolsen Archives",
+      "category": "persecutions",
+      "coverage": "Plus de 40 millions de documents sur les victimes de la persécution nazie (environ 17,5 millions de personnes persécutées selon la page de recherche) ; travail forcé, personnes déplacées et migration après 1945",
+      "access": "Recherche en ligne dans le monde entier, mise en ligne en cours ; certains documents masqués (protection des données) ; formulaire de demande pour le reste ; gratuité non dite ; conditions d'utilisation non lues : à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.arolsen-archives.org/en/",
+        "https://arolsen-archives.org/en/search-explore/"
+      ]
+    },
+    {
+      "id": "bundesarchiv-gedenkbuch",
+      "name": "Bundesarchiv : Online-Gedenkbuch",
+      "url": "https://www.bundesarchiv.de/gedenkbuch/",
+      "publisher": "Bundesarchiv",
+      "category": "persecutions",
+      "coverage": "Victimes juives de la persécution nazie 1933-1945",
+      "access": "En ligne, recherche par nom, lieu et date, export CSV ; entrées corrigées en continu : dater les copies ; adresse du Gedenkbuch tirée de la page d'actualité, non ouverte directement",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.bundesarchiv.de/nachricht/ns-verfolgung-von-juedinnen-und-juden-erweiterte-funktionen-im-online-gedenkbuch/"
+      ]
+    },
+    {
+      "id": "bundesarchiv-wiedergutmachung",
+      "name": "Bundesarchiv : portail thématique Wiedergutmachung",
+      "url": "https://www.bundesarchiv.de/das-bundesarchiv/aus-unserer-archivarbeit/themenportal-wiedergutmachung-nationalsozialistischen-unrechts/",
+      "publisher": "Bundesarchiv",
+      "category": "persecutions",
+      "coverage": "Environ 550 fonds (Bund, Länder, communes) sur la réparation des injustices nazies ; recherche des dossiers surtout via Archivportal-D",
+      "access": "Recherche par personne annoncée mais non disponible ; salle de lecture numérique pour dossiers protégés non disponible",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.bundesarchiv.de/das-bundesarchiv/aus-unserer-archivarbeit/themenportal-wiedergutmachung-nationalsozialistischen-unrechts/"
+      ]
+    },
+    {
+      "id": "la-bw-entschaedigung",
+      "name": "Landesarchiv Baden-Württemberg : dossiers d'indemnisation (Entschädigungsakten)",
+      "url": "https://www.la-bw.de/sixcms/media.php/120/Aktenbeschreibung_und_Nutzungshinweise_zu_Entschaedigungsakten.pdf",
+      "publisher": "Landesarchiv Baden-Württemberg",
+      "category": "persecutions",
+      "coverage": "Environ 120 000 dossiers individuels du Bade-Wurtemberg (Ludwigsburg, Karlsruhe, Fribourg, Sigmaringen) ; affidavits, certificats, pièces de l'ITS et de la Croix-Rouge ; erreurs de dates et d'orthographes fréquentes",
+      "access": "Délais de protection et ayants droit non précisés : à vérifier auprès de chaque archive",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.la-bw.de/sixcms/media.php/120/Aktenbeschreibung_und_Nutzungshinweise_zu_Entschaedigungsakten.pdf"
+      ]
+    },
+    {
+      "id": "bundesarchiv-lastenausgleich",
+      "name": "Bundesarchiv : Lastenausgleichsarchiv (Bayreuth)",
+      "url": "https://www.bundesarchiv.de/DE/Navigation/Meta/Ueber-uns/Dienstorte/Bayreuth/bayreuth.html",
+      "publisher": "Bundesarchiv, Abt. B",
+      "category": "archives",
+      "coverage": "Environ 3 millions de dossiers de Lastenausgleich (dont environ 55 000 de persécutés), Ost-Dokumentation, Heimatortskarteien (environ 40 millions de fiches) ; instruments de recherche Excel téléchargeables pour les Heimatortskarteien d'Augsbourg, Bamberg, Hanovre, Lübeck, Passau, Ratisbonne et Stuttgart",
+      "access": "Demande écrite motivée, projet approuvé, rendez-vous obligatoire, 10 unités par jour au plus ; arriéré : demandes non urgentes postérieures au 16 janvier 2026 à renvoyer à partir du 1er janvier 2028",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.bundesarchiv.de/DE/Navigation/Meta/Ueber-uns/Dienstorte/Bayreuth/bayreuth.html"
+      ]
+    },
+    {
+      "id": "bundesarchiv-stasi",
+      "name": "Bundesarchiv : Stasi-Unterlagen (accès des particuliers)",
+      "url": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/akteneinsicht-fuer-privatpersonen/",
+      "publisher": "Bundesarchiv (reprise du BStU)",
+      "category": "persecutions",
+      "coverage": "Dossiers de la Stasi (RDA)",
+      "access": "Personne concernée : gratuit, demande en ligne (eID) ou formulaire papier avec attestation d'identité ; premier retour en 6 mois environ, jusqu'à 1,5 an ; proches de disparus ou décédés sur intérêt légitime ; copies à 0,03 EUR la page A4 ; pas pour questions patrimoniales, conflits familiaux ni recherche de parents biologiques",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/akteneinsicht-fuer-privatpersonen/"
+      ]
+    },
+    {
+      "id": "stolpersteine-berlin",
+      "name": "Stolpersteine Berlin",
+      "url": "https://www.stolpersteine-berlin.de/en",
+      "publisher": "Stolpersteine Berlin",
+      "category": "persecutions",
+      "coverage": "Projet de Gunter Demnig, Berlin depuis 1996, victimes de 1933-1945 ; Berlin seulement, pas une base nationale",
+      "access": "Non précisé par la page : à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.stolpersteine-berlin.de/en"
+      ]
+    },
+    {
+      "id": "zeitungsportal",
+      "name": "Deutsches Zeitungsportal",
+      "url": "https://www.deutsche-digitale-bibliothek.de/newspaper",
+      "publisher": "Deutsche Digitale Bibliothek",
+      "category": "presse",
+      "coverage": "3 238 journaux, plus de 37 millions de pages, 1609-1994, 29 partenaires",
+      "access": "Gratuit et sans restriction d'accès d'après la page",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.deutsche-digitale-bibliothek.de/newspaper"
+      ]
+    },
+    {
+      "id": "digipress",
+      "name": "DigiPress",
+      "url": "https://digipress.digitale-sammlungen.de",
+      "publisher": "Bayerische Staatsbibliothek",
+      "category": "presse",
+      "coverage": "1 307 titres, 1 389 937 numéros, 8 901 490 pages ; plage de dates globale non indiquée",
+      "access": "Tarifs et restrictions non précisés : à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://digipress.digitale-sammlungen.de"
+      ]
+    },
+    {
+      "id": "compgen-gov",
+      "name": "GOV (Geschichtliches Orts-Verzeichnis) et Meyers Gazetteer, d'après CompGen",
+      "url": "https://www.compgen.de/?p=27139",
+      "publisher": "CompGen (association)",
+      "category": "lieux",
+      "coverage": "GOV : plus de 1,2 million de lieux, historique des rattachements, projet collaboratif, 6 langues ; Meyers Gazetteer : plus de 200 000 lieux, état de 1912",
+      "access": "Non précisé par la page : à vérifier",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://www.compgen.de/?p=27139"
+      ]
+    },
+    {
+      "id": "familysearch-wiki-allemagne",
+      "name": "FamilySearch Wiki : pages sur l'Allemagne",
+      "url": "https://www.familysearch.org/en/wiki/Germany_Church_Records",
+      "publisher": "FamilySearch (wiki)",
+      "category": "wiki",
+      "coverage": "Registres paroissiaux (luthériens vers 1540, catholiques imposés en 1563, réformés vers 1650 ; originaux à la paroisse, doubles aux archives), registres juifs, état civil (période napoléonienne du Rhin gauche, Prusse 1874, Reich 1876), recensements locaux sans recensement national, émigration (Hambourg 1850-1934)",
+      "access": "Selon les pages : FamilySearch, Matricula, Archion (payant), Ancestry et MyHeritage (payants) ; JewishGen demande une inscription gratuite",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://www.familysearch.org/en/wiki/Germany_Church_Records",
+        "https://www.familysearch.org/en/wiki/Germany_Jewish_Records",
+        "https://www.familysearch.org/en/wiki/Germany_Civil_Registration",
+        "https://www.familysearch.org/en/wiki/Germany_Census",
+        "https://www.familysearch.org/en/wiki/Germany_Online_Genealogy_Records",
+        "https://www.familysearch.org/en/wiki/Germany_Emigration_and_Immigration"
+      ]
+    }
+  ]
+}
