@@ -5,7 +5,7 @@ Légifrance n'est pas lisible par les outils automatiques utilisés pour écrire
 | # | Référence | À vérifier | Fichier concerné |
 |---|---|---|---|
 | 1 | Code du patrimoine, art. L213-2 (**lu le 2 nov. 2026**, version « en vigueur au 31/07/2021 » : reste à confirmer que c'est la version du jour, et l'application du 5° aux registres de naissance) | Délais pour registres de naissance et de mariage (75 ans à compter de la clôture ?), décès, personne mineure | demarches-administratives.md |
-| 2 | Décret n° 2017-890 du 6 mai 2017, art. 30 (**partiel** : article en vigueur depuis le 27/12/2025, extraits seulement ; coller le texte complet de l'article) | Qui peut obtenir la copie intégrale ou l'extrait avec filiation | demarches-administratives.md |
+| 2 | Décret n° 2017-890 du 6 mai 2017, art. 30 (**lu en entier le 06/11/2026** ; reste : extrait avec filiation) | Qui peut obtenir la copie intégrale ou l'extrait avec filiation | demarches-administratives.md |
 | 3 | Code civil, art. 16-10 | Examen des caractéristiques génétiques : cas permis | demarches-administratives.md |
 | 4 | Code pénal, art. 226-28-1 | Infraction et amende (3 750 € ?) | demarches-administratives.md |
 | 5 | Code des pensions militaires d'invalidité, art. L511-1 | Définition de « Mort pour la France » | guerres-mondiales.md |
