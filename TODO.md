@@ -128,3 +128,4 @@ Voir `docs/etude-depots-2026-11.md`. À faire en priorité :
 - 6 nov. 2026 : lus L147-7 CASF, art. 326 civ., loi 72-964, loi 93-22 (sommaire), L213-6, décret 2026-841 (en-tête). Restent : loi du 13/01/1989 (mentions marginales), décret 2025-931, texte de l'art. 11 de la loi 93-22.
 - 6 nov. 2026 : décret 2025-931 lu (Insee, domaine, ASE, casier judiciaire). Restent : loi du 13/01/1989 (mentions marginales), texte de l'art. 11 de la loi 93-22.
 - 6 nov. 2026 : loi 89-18 art. 75 lu (mentions marginales, exemplaire du greffe, hors outre-mer). Reste : texte de l'art. 11 de la loi 93-22.
+- 6 nov. 2026 : accès aux origines mis à jour d'après service-public F3142 (CNAOP, parent décédé, CAPADD, loi 2021-1017). Textes de loi non lus ; fiche vérifiée 6/11/2023 par le site.
