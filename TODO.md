@@ -123,3 +123,4 @@ Voir `docs/etude-depots-2026-11.md`. À faire en priorité :
 - 6 nov. 2026 : L213-2 relu (version en vigueur depuis 31/07/2021, 4° e identique). Reste : application du 5° (mineurs, 100 ans) aux registres de naissance ; extrait avec filiation ; loi 2011.
 - 6 nov. 2026 : extrait avec filiation = art. 32 décret 2017-890 (même cercle que l'art. 30), lu par résumé WebFetch ; à relire littéralement (coller la page). WebFetch peut ouvrir certaines pages Légifrance /loda/id/ : à retester avant de demander des copies.
 - 6 nov. 2026 : art. 32 décret 2017-890 lu en texte intégral (collé par l'utilisateur) ; résumé automatisé confirmé. Reste de la liste : loi de bioéthique 2011.
+- 6 nov. 2026 : loi 2011-814 lue (sommaire : art. 6 crée 226-28-1). Liste Légifrance du dépôt entièrement lue ; restent les réserves notées (5° L213-2, décrets administrations habilitées).
