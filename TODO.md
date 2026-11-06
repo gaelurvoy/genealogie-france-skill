@@ -125,3 +125,4 @@ Voir `docs/etude-depots-2026-11.md`. À faire en priorité :
 - 6 nov. 2026 : art. 32 décret 2017-890 lu en texte intégral (collé par l'utilisateur) ; résumé automatisé confirmé. Reste de la liste : loi de bioéthique 2011.
 - 6 nov. 2026 : loi 2011-814 lue (sommaire : art. 6 crée 226-28-1). Liste Légifrance du dépôt entièrement lue ; restent les réserves notées (5° L213-2, décrets administrations habilitées).
 - 6 nov. 2026 : inventaire des références juridiques non relues ajouté à docs/verification-legifrance.md (haute : L147-7 CASF, loi 93-22, 72-964, loi 13/01/1989, décrets 2025-931 et 2026-841, L213-6).
+- 6 nov. 2026 : lus L147-7 CASF, art. 326 civ., loi 72-964, loi 93-22 (sommaire), L213-6, décret 2026-841 (en-tête). Restent : loi du 13/01/1989 (mentions marginales), décret 2025-931, texte de l'art. 11 de la loi 93-22.

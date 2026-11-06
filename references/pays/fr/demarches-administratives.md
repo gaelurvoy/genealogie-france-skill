@@ -112,3 +112,5 @@ Ajouts du 2 novembre 2026 :
 ## Rappel : consulter n'est pas copier
 
 Le droit de consulter une archive publique, y compris après dérogation accordée par le service, n'emporte pas droit à copie : la reproduction (photographie, copie) dépend des règles de la salle de lecture du service. À dire à l'utilisateur dès qu'on parle de communicabilité ou de dérogation. Texte exact : à vérifier.
+
+- Légifrance, décret n° 2026-841 du 4 septembre 2026 (JORF du 5 septembre 2026, en vigueur le 6 septembre 2026) : il modifie l'article 1 du décret n° 2025-931 du 8 septembre 2025 relatif aux administrations habilitées à requérir des copies intégrales ou des extraits avec filiation d'actes de l'état civil ; la modification précise et le décret 2025-931 lui-même ne sont pas lus, la liste des administrations habilitées reste donc inconnue.
