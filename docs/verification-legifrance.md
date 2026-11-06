@@ -25,7 +25,7 @@ Déjà recoupé sur des sources non officielles le 2 novembre 2026 : points 1 et
 | Code de l'action sociale et des familles, art. L. 147-7 (**lu le 06/11/2026**) | `filiations-particulieres.md` | L'accès aux origines n'a aucun effet sur l'état civil ni la filiation |
 | Loi n° 93-22 du 8 janvier 1993 (sommaire lu) et code civil, art. 326 (**lu le 06/11/2026**) | `filiations-particulieres.md`, `noms-et-variantes.md` | Accouchement sous X ; francisation |
 | Loi n° 72-964 du 25 octobre 1972 (**lue le 06/11/2026**) | `noms-et-variantes.md` | Francisation du nom des étrangers devenus Français |
-| Loi du 13 janvier 1989 | `filiations-particulieres.md` | Mentions marginales plus apposées sur l'exemplaire du greffe |
+| Loi du 13 janvier 1989 (**art. 75 lu le 06/11/2026**) | `filiations-particulieres.md` | Mentions marginales plus apposées sur l'exemplaire du greffe |
 | Décrets n° 2025-931 (**lu le 06/11/2026**) et n° 2026-841 (en-tête lu : modifie l'art. 1 du 2025-931) | `demarches-administratives.md` | Administrations habilitées à requérir des copies intégrales |
 | Code du patrimoine, art. L. 213-6 (**lu le 06/11/2026** : archives privées, pas un délai) | `demarches-administratives.md` | Dérogations de consultation |
 
