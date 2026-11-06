@@ -13,3 +13,30 @@ Légifrance n'est pas lisible par les outils automatiques utilisés pour écrire
 | 7 | Loi du 23 juillet 2026 et décision n° 2026-909 DC (**décision lue le 06/11/2026** ; loi 2026-651 lue aussi ; loi 2011-814 : sommaire lu le 06/11/2026 (art. 6 crée le 226-28-1) ; art. 16-11 code civil lu le 06/11/2026) | Dispositions sur les tests génétiques et la base ADN ; censure | demarches-administratives.md |
 
 Déjà recoupé sur des sources non officielles le 2 novembre 2026 : points 1 et 4 (voir la section « Sources consultées » du fichier).
+
+## Inventaire du 6 novembre 2026 : autres références juridiques citées et non relues
+
+Établi par recherche dans `references/`. Les lignes 1 à 7 ci-dessus et les articles 16-11, 32 du décret et la loi de 2011 sont lus ; ce qui suit ne l'est pas. Ordre de priorité : ce qui peut conduire un utilisateur à une démarche fausse d'abord.
+
+**Priorité haute (règles de démarche ou de droit actuel)**
+
+| Référence | Où | Ce qu'elle porte |
+|---|---|---|
+| Code de l'action sociale et des familles, art. L. 147-7 (« d'après le dossier ») | `filiations-particulieres.md` | L'accès aux origines n'a aucun effet sur l'état civil ni la filiation |
+| Loi n° 93-22 du 8 janvier 1993 et code civil, art. 326 | `filiations-particulieres.md`, `noms-et-variantes.md` | Accouchement sous X ; francisation |
+| Loi n° 72-964 du 25 octobre 1972 | `noms-et-variantes.md` | Francisation du nom des étrangers devenus Français |
+| Loi du 13 janvier 1989 | `filiations-particulieres.md` | Mentions marginales plus apposées sur l'exemplaire du greffe |
+| Décrets n° 2025-931 et n° 2026-841 | `demarches-administratives.md` | Administrations habilitées à requérir des copies intégrales |
+| Code du patrimoine, art. L. 213-6 (« sans durées précisées ») | `demarches-administratives.md` | Dérogations de consultation |
+
+**Priorité moyenne (cités en passant)**
+
+| Référence | Où |
+|---|---|
+| Code de la défense, art. L. 2381-1 ; code de la santé publique, art. L. 1133-4-1 | `demarches-administratives.md` |
+| Code pénal, art. 226-25 (cité par la décision 2026-909 DC) | `demarches-administratives.md` |
+| Ordonnance du 2 novembre 1945 / art. L. 488 (ancienne numérotation, remplacée par L. 511-1) | `guerres-mondiales.md` |
+
+**Priorité basse (histoire, sources secondaires indiquées)** : lois du 14 décembre 1789, du 15 février 1790, des 20-25 septembre 1792, du 23 mars 1882 (non retrouvée dans la recherche), du 18 avril 1886 (divorce), du 2 juillet 1915 et du 28 février 1922 (Mort pour la France), du 10 juillet 1964 (Seine et Seine-et-Oise), du 16 mars 2015 (communes nouvelles).
+
+Le périmètre de cette liste dépend de la recherche textuelle ; une référence écrite autrement (« L213-6 » sans espace, par exemple) a pu m'échapper.
