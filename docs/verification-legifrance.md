@@ -9,7 +9,7 @@ Légifrance n'est pas lisible par les outils automatiques utilisés pour écrire
 | 3 | Code civil, art. 16-10 (**lu le 06/11/2026**, en vigueur depuis le 21/05/2023) | Examen des caractéristiques génétiques : cas permis | demarches-administratives.md |
 | 4 | Code pénal, art. 226-28-1 (**lu le 06/11/2026**, 3 750 € confirmés) | Infraction et amende (3 750 € ?) | demarches-administratives.md |
 | 5 | Code des pensions militaires d'invalidité, art. L511-1 (**lu le 06/11/2026**) | Définition de « Mort pour la France » | guerres-mondiales.md |
-| 6 | Arrêté du 20 décembre 2012 (registres matricules) | Consultation avant 100 ans, en salle de lecture | guerres-mondiales.md |
+| 6 | Arrêté du 20 décembre 2012 (registres matricules) (**lu le 06/11/2026** : classes 1912-1921, dérogation au 2° de L213-2) | Consultation avant 100 ans, en salle de lecture | guerres-mondiales.md |
 | 7 | Loi du 23 juillet 2026 et décision n° 2026-909 DC | Dispositions sur les tests génétiques et la base ADN ; censure | demarches-administratives.md |
 
 Déjà recoupé sur des sources non officielles le 2 novembre 2026 : points 1 et 4 (voir la section « Sources consultées » du fichier).

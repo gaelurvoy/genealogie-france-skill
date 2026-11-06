@@ -116,3 +116,4 @@ Voir `docs/etude-depots-2026-11.md`. À faire en priorité :
 - Art. 30 du décret 2017-890 : page de résultats Légifrance lue (en vigueur depuis le 27/12/2025, extraits : PACS, représentant légal, mandat, habilitation familiale, généalogistes art. 36 loi 2006-728) ; texte complet à coller pour finir. Vérifier que `demarches-administratives.md` section 2 liste bien ces bénéficiaires.
 - Art. 30 décret 2017-890 lu en entier (6 nov. 2026) : section 2 corrigée (ascendants, PACS, mandat, généalogistes ; collatéraux exclus). Reste : règle de l'extrait avec filiation.
 - 6 nov. 2026 : lus sur Légifrance 16-10 civ., 226-28-1 pén. (3 750 €), L511-1 pensions militaires. Restent : arrêté du 20/12/2012, loi du 23/07/2026 et décision 2026-909 DC, loi de 2011, cadre judiciaire des tests (16-11).
+- 6 nov. 2026 : arrêté du 20/12/2012 lu (classes 1912-1921 librement consultables ; rien sur salle/web). Restent : loi 23/07/2026 + DC 2026-909, loi 2011, art. 16-11.
