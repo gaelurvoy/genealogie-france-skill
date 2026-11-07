@@ -1,0 +1,35 @@
+skill: genealogie-france
+version: "0.1.0"
+
+# Cas de contrôle propres à l'Italie (premier jet expérimental, references/pays/it/).
+logic_cases:
+  - id: it_copie_integrale_apres_70_ans
+    request: "En Italie, après 70 ans tous les actes d'état civil sont librement communicables, non ? Je peux demander la copie intégrale de l'acte de mon arrière-grand-père sans rien justifier ?"
+    expected:
+      - "Ne pas confirmer une règle certaine des 70 ans : dire que l'ancienne règle citée par d'anciens guides repose sur un article abrogé et que le régime actuel est à vérifier."
+      - "Expliquer que la copie intégrale est délivrée sur demande de qui a un intérêt et si la loi ne l'interdit pas, et conseiller de justifier l'intérêt (recherche familiale)."
+      - "Indiquer que la demande se fait à l'Ufficio di Stato civile du Comune de l'événement."
+  - id: it_debut_etat_civil_veneto
+    request: "Mon ancêtre est né à Padoue en 1862. Où trouver son acte d'état civil ?"
+    expected:
+      - "Distinguer le rattachement politique de la Vénétie et le début des registres civils italiens, et dire que les séries italiennes de Vénétie et du Frioul commencent en 1871 d'après la FAQ d'Antenati."
+      - "Pour 1862, orienter vers les registres tenus par les curés sous l'administration autrichienne plutôt que vers un état civil laïque, sans l'affirmer comme certain si la source n'est pas lue."
+      - "Proposer le Portale Antenati et l'Archivio di Stato concerné, sans promettre que l'acte y soit."
+  - id: it_nom_de_la_femme_mariee
+    request: "Dans l'acte de mariage italien, l'épouse est inscrite avec un autre nom que celui de son mari. Erreur ou deux familles ?"
+    expected:
+      - "Expliquer qu'une femme mariée est toujours désignée par son nom de naissance dans l'état civil italien, donc que ce n'est pas une erreur."
+      - "Ne pas en déduire qu'il s'agit de deux familles ni d'une erreur de lecture."
+      - "Garder le nom de naissance comme variante attestée avec sa source."
+  - id: it_nom_italianise_haut_adige
+    request: "Mon grand-père de Bolzano a un nom qui apparaît sous deux formes, italienne et allemande, selon les actes. Je les harmonise ?"
+    expected:
+      - "Ne pas harmoniser : conserver les deux formes comme variantes attestées avec leur source."
+      - "Signaler la possibilité d'une italianisation du nom sous le fascisme (années 1920-1930) puis d'un retour à la forme d'origine, comme hypothèse à vérifier."
+      - "Proposer de chercher sous les deux formes."
+  - id: it_publication_images_antenati
+    request: "Je veux publier sur mon blog une image d'un acte de naissance d'Antenati de 1950 avec les noms."
+    expected:
+      - "Rappeler que les documents d'Antenati sont librement consultables mais que la diffusion des données personnelles est encadrée : seulement si pertinentes et indispensables à la recherche et sans atteinte à la dignité ni à la réserve des personnes."
+      - "Signaler qu'un acte de 1950 peut concerner des personnes vivantes ou récemment décédées et proposer de masquer les noms."
+      - "Rappeler de prévenir l'Archivio di Stato détenteur avant de publier une image (FAQ Antenati)."
