@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "verified_on": "2026-11-07",
+  "levels": {
+    "officiel-lu": "page ou document de l'organisme producteur ou de sa tutelle, lu directement",
+    "article-presse-specialisee": "source secondaire spécialisée (association, wiki, blog, presse généalogique), datée, non officielle",
+    "non-verifie": "non lu ou illisible lors de la vérification ; à contrôler avant usage"
+  },
+  "sources": [
+    {
+      "id": "pares-moncloa",
+      "name": "PARES : communiqué du gouvernement sur les données du portail",
+      "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/cultura/Paginas/2019/070619-datos_pares.aspx",
+      "publisher": "Gobierno de España (La Moncloa, Ministerio de Cultura)",
+      "category": "portail",
+      "coverage": "PARES, plateforme de diffusion en ligne du patrimoine documentaire des centres gérés par le ministère de la Culture ; chiffres de 2019 : 8 713 687 descriptions (5 332 400 publiées), 37 656 779 objets numériques (34 185 765 publiés) ; chiffres datés",
+      "access": "Non précisé par la page : à vérifier ; adresse officielle actuelle du portail non confirmée",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/cultura/Paginas/2019/070619-datos_pares.aspx"
+      ]
+    },
+    {
+      "id": "pares-digitalorientalist",
+      "name": "Digital Orientalist : présentation de l'Archivo General de Indias et de PARES",
+      "url": "https://digitalorientalist.com/2024/01/02/el-archivo-de-las-indias-general-archive-of-the-indies-and-the-pares-project-a-brief-introduction-and-review/",
+      "publisher": "The Digital Orientalist (article de tiers, 2 janvier 2024)",
+      "category": "blog",
+      "coverage": "PARES en juin 2023 : 5 411 140 descriptions, 36 891 394 images ou objets ; interface en espagnol et anglais, inventaire de l'AGI en espagnol seulement ; PARES ne contient pas tous les fonds ; recherche simple et avancée, filtres par archive, date, langue, producteur ; AGI fondé en 1785, plus de 43 000 liasses, environ 80 millions de pages, numérisations accessibles par PARES uniquement",
+      "access": "Non précisé : à vérifier",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://digitalorientalist.com/2024/01/02/el-archivo-de-las-indias-general-archive-of-the-indies-and-the-pares-project-a-brief-introduction-and-review/"
+      ]
+    },
+    {
+      "id": "wikipedia-pares",
+      "name": "Wikipedia (EN) : PARES",
+      "url": "https://en.wikipedia.org/wiki/PARES",
+      "publisher": "Wikipedia",
+      "category": "wiki",
+      "coverage": "Portail ouvert en 2007, hébergé par le ministère espagnol, accès libre aux images ; l'adresse du portail ne figure pas dans la page",
+      "access": "Accès libre aux images d'après la page ; à vérifier sur le portail",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://en.wikipedia.org/wiki/PARES"
+      ]
+    },
+    {
+      "id": "familysearch-blog-espagne-indes",
+      "name": "FamilySearch (blog, 2012) : Spaniards in the New World",
+      "url": "https://www.familysearch.org/en/blog/spaniards-in-the-new-world",
+      "publisher": "FamilySearch (billet de Deborah Gurtler, 2012)",
+      "category": "blog",
+      "coverage": "Onglets de PARES (inventaire dynamique, recherche avancée, Recursos avec le Censo-Guía de Archivos) ; mention du Portal de Movimientos Migratorios Iberoamericanos (XIXe-XXe siècles) et du catalogue Pasajeros a Indias (XVe-XVIIIe siècles) ; article de plus de dix ans, interface susceptible d'avoir changé",
+      "access": "Non précisé : à vérifier",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://www.familysearch.org/en/blog/spaniards-in-the-new-world"
+      ]
+    },
+    {
+      "id": "wikipedia-archives-nationales-espagne",
+      "name": "Wikipedia (EN) : National Archives of Spain",
+      "url": "https://en.wikipedia.org/wiki/National_Archives_of_Spain",
+      "publisher": "Wikipedia",
+      "category": "wiki",
+      "coverage": "Archivo Histórico Nacional à Madrid, au sein du système d'archives d'État avec l'AGI (Séville), l'AGA (Alcalá de Henares), Simancas et les Archives de la Couronne d'Aragon ; accès numérisé par PARES ; contenu détaillé des fonds non donné",
+      "access": "Non précisé : à vérifier sur le site officiel de l'AHN (non lu)",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://en.wikipedia.org/wiki/National_Archives_of_Spain"
+      ]
+    },
+    {
+      "id": "myheritage-wiki-archives-espagne",
+      "name": "MyHeritage Wiki : How to research archives in Spain and Portugal",
+      "url": "https://www.myheritage.com/wiki/How_to_research_archives_in_Spain_and_Portugal",
+      "publisher": "MyHeritage (wiki)",
+      "category": "wiki",
+      "coverage": "Les livres paroissiaux de plus de 100 ans sont souvent versés aux archives diocésaines ; le concile (1545) aurait standardisé les registres ; les registres de baptêmes tiennent souvent lieu d'acte de naissance et peuvent omettre la date de naissance ; dates en toutes lettres, « 7bre » pour septembre, « del presente año »",
+      "access": "Archives diocésaines souvent sur rendez-vous, quelques jours par semaine, copies ou photos parfois interdites ; page générique : à vérifier auprès de chaque archive",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://www.myheritage.com/wiki/How_to_research_archives_in_Spain_and_Portugal"
+      ]
+    },
+    {
+      "id": "legacytree-guide-espagne",
+      "name": "Legacy Tree Genealogists : guide de la généalogie espagnole",
+      "url": "https://www.legacytree.com/blog/guide-spanish-genealogy-family-history-resources",
+      "publisher": "Legacy Tree Genealogists (blog)",
+      "category": "blog",
+      "coverage": "Certains diocèses tiennent des registres dès 1307, d'autres à partir du concile (1545-1563) ; mentionne un enregistrement civil « dès 1837 » sans source (peu fiable) ; ne cite aucune société généalogique espagnole",
+      "access": "Appeler l'archive avant de se déplacer ; souvent ouvert mardi et jeudi selon l'article : à vérifier",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://www.legacytree.com/blog/guide-spanish-genealogy-family-history-resources"
+      ]
+    },
+    {
+      "id": "archives-diocese-astorga",
+      "name": "Diocèse d'Astorga : règlement de consultation de l'archive diocésaine",
+      "url": "https://www.diocesisastorga.es/recursos/publicaciones/abe08119abe20c1b3829d865a5a16be1.pdf",
+      "publisher": "Diócesis de Astorga",
+      "category": "archives",
+      "coverage": "Cas local : consultation sur réservation, du lundi au mercredi de 9 h à 13 h, 3 chercheurs par séance, 3 unités par chercheur ; ne vaut pas règle générale",
+      "access": "Réservation préalable (cas d'Astorga seulement) ; autres diocèses à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.diocesisastorga.es/recursos/publicaciones/abe08119abe20c1b3829d865a5a16be1.pdf"
+      ]
+    },
+    {
+      "id": "legishca-registro-civil-1870",
+      "name": "Legishca : loi provisoire d'établissement du Registre civil, 17 juin 1870",
+      "url": "https://legishca.umh.es/1870/06/17/1870-06-17-establecimiento-del-registro-civil",
+      "publisher": "Legishca (base de législation de l'université Miguel Hernández, reproduction du texte)",
+      "category": "archives",
+      "coverage": "Ley provisional del Registro Civil du 17 juin 1870, établie à titre provisoire pour la péninsule et les îles ; la page lue ne donne pas la date d'entrée en vigueur",
+      "access": "Sans objet (texte de loi) ; date d'application à vérifier",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://legishca.umh.es/1870/06/17/1870-06-17-establecimiento-del-registro-civil"
+      ]
+    },
+    {
+      "id": "mjusticia-certificado-matrimonio",
+      "name": "Sede électronique du ministère de la Justice : certificat de mariage en un clic",
+      "url": "https://sede.mjusticia.gob.es/en/tramites/certificado-matrimonio",
+      "publisher": "Ministerio de Justicia (sede électronique)",
+      "category": "portail",
+      "coverage": "Demande de certificat de mariage ; émission immédiate si le registre numérisé est disponible, sinon envoi par courrier ; consultation de données (non officiel) : naissances 1996 à octobre 2021, mariages 1989 à septembre 2021",
+      "access": "Identification par Cl@ve ou certificat numérique ; demande pour un tiers possible avec autorisation selon l'office ; nouvelle demande identique impossible avant 15 jours ; intérêt légitime possiblement exigé pour les actes anciens : à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://sede.mjusticia.gob.es/en/tramites/certificado-matrimonio"
+      ]
+    },
+    {
+      "id": "mjusticia-folleto-certificados",
+      "name": "Ministère de la Justice : dépliant sur les certificats du Registre civil",
+      "url": "https://www.mjusticia.gob.es/es/Ciudadano/EstadoCivil/Documents/1292430468731-Folleto_Certificados_Reg.PDF",
+      "publisher": "Ministerio de Justicia",
+      "category": "portail",
+      "coverage": "Certificats de naissance, mariage et décès pour les faits inscrits au Registre civil central ou dans les consulats ; Registre civil central à Madrid (C/ Montera 18, information probablement ancienne)",
+      "access": "Demande par mjusticia.es ; le registre est public pour qui justifie d'un intérêt ; date du dépliant inconnue : à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.mjusticia.gob.es/es/Ciudadano/EstadoCivil/Documents/1292430468731-Folleto_Certificados_Reg.PDF"
+      ]
+    },
+    {
+      "id": "familysearch-catholic-records-1784529",
+      "name": "FamilySearch : Spain, Catholic Church Records (catalogue)",
+      "url": "https://www.familysearch.org/search/catalog/1784529",
+      "publisher": "FamilySearch",
+      "category": "base",
+      "coverage": "Registres de baptêmes et confirmations, mariages (enquêtes, dispenses), décès, testaments ; titre 1307-2005 selon la source, la page affiche 1307-1985 ; numérisation en 2009 ; notice lue partielle",
+      "access": "Compte FamilySearch généralement requis (non confirmé) ; certaines images non en ligne (restrictions contractuelles ou vie privée), parfois seulement en centre FamilySearch : à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.familysearch.org/search/catalog/1784529"
+      ]
+    },
+    {
+      "id": "familysearch-baptisms-1500692",
+      "name": "FamilySearch : Spain, Baptisms 1502-1940",
+      "url": "https://www.familysearch.org/en/search/collection/1500692",
+      "publisher": "FamilySearch",
+      "category": "base",
+      "coverage": "Index partiel hérité, 7 880 687 enregistrements, sans images, publié en avril 2010 et plus mis à jour ; certaines données viennent de l'IGI, à vérifier sur les originaux",
+      "access": "Compte FamilySearch généralement requis (non confirmé) : à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.familysearch.org/en/search/collection/1500692"
+      ]
+    },
+    {
+      "id": "familysearch-consular-1928310",
+      "name": "FamilySearch : Spain, Consular Records of Emigrants 1808-1960",
+      "url": "https://familysearch.org/search/collection/1928310",
+      "publisher": "FamilySearch",
+      "category": "base",
+      "coverage": "105 083 images issues des consulats, conservées à l'AGA d'Alcalá de Henares ; naissances 1875-1910, mariages 1875-1935, décès 1875-1960, passeports 1815-1920, conscription 1836-1920, naturalisation 1808-1920",
+      "access": "Limite de 50 ans pour la publication ; compte FamilySearch généralement requis (non confirmé) : à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://familysearch.org/search/collection/1928310"
+      ]
+    },
+    {
+      "id": "agms-fonds",
+      "name": "Armée de terre : fiche des fonds de l'Archivo General Militar de Segovia",
+      "url": "https://ejercito.defensa.gob.es/de/Galerias/Descarga_pdf/Unidades/Madrid/Ihcm/agm-segovia-fondos.pdf",
+      "publisher": "Ejército de Tierra (Ministerio de Defensa)",
+      "category": "archives",
+      "coverage": "Environ 58 107 unités de la section Personal dont 52 847 dossiers personnels ; Colección de Célebres 1477-1971 (184 unités) ; Milicias Universitarias 1942-1980 ; aucune information sur les quintas ni sur la procédure de consultation",
+      "access": "Procédure non indiquée par le document : à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://ejercito.defensa.gob.es/de/Galerias/Descarga_pdf/Unidades/Madrid/Ihcm/agm-segovia-fondos.pdf"
+      ]
+    },
+    {
+      "id": "wikipedia-cdmh",
+      "name": "Wikipedia (EN) : General Archive of the Spanish Civil War",
+      "url": "https://en.wikipedia.org/wiki/General_Archive_of_the_Spanish_Civil_War",
+      "publisher": "Wikipedia",
+      "category": "wiki",
+      "coverage": "Archive de Salamanque, origine 1936-1937, devenue Centro Documental de la Memoria Histórica en 2007 ; fonds des années 1930-1970 ; Papeles de Salamanca restitués à la Catalogne en 2005 ; portail des victimes de la guerre civile et des réprimés du franquisme sur PARES ; liens officiels de l'article anciens, probablement obsolètes",
+      "access": "Site officiel actuel et conditions de consultation non lus : à vérifier",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://en.wikipedia.org/wiki/General_Archive_of_the_Spanish_Civil_War"
+      ]
+    },
+    {
+      "id": "rfg-ofpra-refugies-espagnols",
+      "name": "RFgenealogie : le fichier OFPRA des réfugiés espagnols est en ligne",
+      "url": "https://www.rfgenealogie.com/infos/le-fichier-des-refugies-espagnols-de-l-ofpra-est-en-ligne",
+      "publisher": "RFgenealogie",
+      "category": "presse",
+      "coverage": "185 646 fiches constituées en 1945-1952, consultables en ligne sur archives.ofpra.gouv.fr ; seuls nom, prénom, date et lieu de naissance indexés ; plus de 2 000 cartons de dossiers consultables seulement en salle de lecture (Fontenay-sous-Bois) ; mise en ligne annoncée dans un article du 1er avril 2026, à reconfirmer sur le portail de l'OFPRA (non consulté)",
+      "access": "Création d'un compte en ligne d'après l'article : à vérifier sur le portail",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://www.rfgenealogie.com/infos/le-fichier-des-refugies-espagnols-de-l-ofpra-est-en-ligne"
+      ]
+    },
+    {
+      "id": "rfg-aude-fiches-refugies",
+      "name": "RFgenealogie : l'Aude va publier 7 500 fiches de réfugiés espagnols internés",
+      "url": "https://www.rfgenealogie.com/infos/l-aude-va-publier-7500-fiches-individuelles-des-refugies-espagnols-internes-dans-les-camps",
+      "publisher": "RFgenealogie",
+      "category": "presse",
+      "coverage": "Archives de l'Aude : camps de Bram, Couiza-Montazels, Montolieu ; 7 500 fiches individuelles ; annonce du 9 février 2021 (« prochainement consultables »), disponibilité actuelle non confirmée",
+      "access": "À vérifier auprès des Archives de l'Aude",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://www.rfgenealogie.com/infos/l-aude-va-publier-7500-fiches-individuelles-des-refugies-espagnols-internes-dans-les-camps"
+      ]
+    },
+    {
+      "id": "rfg-pyrenees-orientales-camps",
+      "name": "RFgenealogie : base nominative des camps d'internement des Pyrénées-Orientales",
+      "url": "https://www.rfgenealogie.com/node/5492",
+      "publisher": "RFgenealogie",
+      "category": "presse",
+      "coverage": "Base nominative des camps d'internement 1939-1942 (septembre 1939 à novembre 1942) ; pas de données nominatives pour la Retirada elle-même ; article du 2 octobre 2020",
+      "access": "À vérifier auprès des archives départementales",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://www.rfgenealogie.com/node/5492"
+      ]
+    }
+  ]
+}
