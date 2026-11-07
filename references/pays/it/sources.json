@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "verified_on": "2026-11-07",
+  "levels": {
+    "officiel-lu": "page ou document de l'organisme producteur ou de sa tutelle, lu directement",
+    "article-presse-specialisee": "source secondaire spécialisée (association, wiki, presse généalogique), datée, non officielle",
+    "non-verifie": "non lu ou illisible lors de la vérification ; à contrôler avant usage"
+  },
+  "sources": [
+    {
+      "id": "antenati",
+      "name": "Portale Antenati",
+      "url": "https://antenati.cultura.gov.it/",
+      "publisher": "Ministero della Cultura (Istituto centrale per gli archivi, Archives d'État)",
+      "category": "portail",
+      "coverage": "Registres d'état civil des Archives d'État en quatre catégories (Nati, Matrimoni, Morti, Diversi), recherche par nom avec filtres, case pour les registres indexés ; copies envoyées par les communes aux tribunaux, donc pas toujours identiques aux archives communales ; séries incomplètes ; aucun chiffre global de couverture obtenu (compteurs à 0 à la lecture)",
+      "access": "Consultation en ligne ; image extraite à publier : autorisation préalable de l'Archivio di Stato concerné ; copie conforme à demander à l'Archivio di Stato, avec timbre fiscal sauf exemptions ; coût à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://antenati.cultura.gov.it/",
+        "https://antenati.cultura.gov.it/wp-content/uploads/2022/09/Faq-pdf-Fra.pdf"
+      ]
+    },
+    {
+      "id": "surnamesinitaly",
+      "name": "Surnames in Italy : articles sur Antenati et sur les demandes aux archives",
+      "url": "https://surnamesinitaly.com/are-all-the-italian-civil-registry-books-consulted-on-the-antenati-portal/",
+      "publisher": "Surnames in Italy (blog)",
+      "category": "blog",
+      "coverage": "Antenati ne couvre pas tout (accord limité aux registres des Archives d'État) ; seconde copie annuelle au tribunal puis aux Archives d'État après 70 ans, certaines jamais versées ; exemple de Salerne ; les Archives d'État conservent aussi listes de leva, ruoli et recensements selon les archives ; registres d'une province parfois dans l'archive d'une autre",
+      "access": "Pour un document non numérisé, écrire à l'archive avec une demande très précise ; délais et restrictions non indiqués : à vérifier",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://surnamesinitaly.com/are-all-the-italian-civil-registry-books-consulted-on-the-antenati-portal/",
+        "https://surnamesinitaly.com/requesting-records-archives/"
+      ]
+    },
+    {
+      "id": "familysearch-aide-italie",
+      "name": "FamilySearch : centre d'aide et blog sur l'Italie",
+      "url": "https://www.familysearch.org/en/help/helpcenter/italy",
+      "publisher": "FamilySearch",
+      "category": "portail",
+      "coverage": "Démarche conseillée : commune d'origine, état civil via Antenati, puis registres paroissiaux ; état civil napoléonien 1806-1815, Restauration 1815-1865 (dit aussi borbonico dans le Sud, Sicile dès 1820), état civil italien dès 1866 ; registres paroissiaux parfois dès le début du XVIIe siècle, moins souvent numérisés ; CISEI et Ancestry cités",
+      "access": "Selon les collections ; certains registres seulement en centres d'histoire familiale : à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.familysearch.org/en/help/helpcenter/italy",
+        "https://www.familysearch.org/en/blog/italian-records-genealogy-research"
+      ]
+    },
+    {
+      "id": "familysearch-trente",
+      "name": "FamilySearch : diocèse de Trente, registres catholiques 1548-1937",
+      "url": "https://www.familysearch.org/search/collection/1430983",
+      "publisher": "FamilySearch",
+      "category": "base",
+      "coverage": "Baptêmes, mariages, décès, parfois stati delle anime ; index partiel des baptêmes 1567-1911 ; environ 1,98 million d'enregistrements, 86 924 images ; seule une petite partie des images est en ligne à cause des restrictions italiennes de protection des données",
+      "access": "Non précisé par la page lue : à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.familysearch.org/search/collection/1430983"
+      ]
+    },
+    {
+      "id": "familysearch-wiki-italie-militaire",
+      "name": "FamilySearch Wiki : Italy Military Records",
+      "url": "https://www.familysearch.org/en/wiki/Italy_Military_Records",
+      "publisher": "FamilySearch (wiki)",
+      "category": "wiki",
+      "coverage": "Liste di leva (jeunes hommes de 18 ans, par commune) supprimées en 1923, listes d'estrazione ensuite ; conscription à 18 ans depuis 1865 ; ruoli matricolari (fogli matricolari, fogli di congedo illimitato) ; conservation au district militaire, exemplaire au tribunal puis archives provinciales après 75 ans ; aucune base en ligne mentionnée",
+      "access": "Pas de base en ligne citée par la page ; accès aux archives à vérifier",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://www.familysearch.org/en/wiki/Italy_Military_Records"
+      ]
+    },
+    {
+      "id": "italyheritage-catasti",
+      "name": "Italy Heritage : catasti (catasto onciario)",
+      "url": "https://italyheritage.com/genealogy/catasti/",
+      "publisher": "Italy Heritage (site tiers)",
+      "category": "presse",
+      "coverage": "Seulement le catasto onciario : ordonné le 4 octobre 1740 par Charles III, réalisé vers 1742-1750 dans le Royaume de Naples ; Sicile : Riveli di beni e anime ; composition du fuoco, âges, professions ; exemplaires centraux à l'Archivio di Stato di Napoli, copies locales souvent perdues, microfilms FamilySearch ; ne traite pas le catasto napoléonien",
+      "access": "Non précisé : à vérifier",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://italyheritage.com/genealogy/catasti/"
+      ]
+    },
+    {
+      "id": "acs",
+      "name": "Archivio Centrale dello Stato",
+      "url": "https://acs.cultura.gov.it/",
+      "publisher": "Ministero della Cultura",
+      "category": "archives",
+      "coverage": "Mémoire documentaire de l'État unitaire ; la page ne détaille pas de fonds généalogiques ; salle d'héraldique, salle d'étude, bibliothèque",
+      "access": "Recherches par correspondance uniquement par la procédure du site ; réponses parfois au-delà de 30 jours ; reproductions possibles ; coûts à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://acs.cultura.gov.it/"
+      ]
+    },
+    {
+      "id": "ellis-island",
+      "name": "Ellis Island (Statue of Liberty-Ellis Island Foundation)",
+      "url": "https://statueofliberty.org/discover/passenger-ship-search/",
+      "publisher": "Statue of Liberty-Ellis Island Foundation",
+      "category": "base",
+      "coverage": "Registres d'arrivée de plusieurs ports américains (pas seulement New York), XVIIIe-XXe siècles ; sert à identifier la commune d'origine avant Antenati",
+      "access": "Consultation en ligne gratuite d'après la page ; commande de documents payante ; adresse de la recherche annoncée non vérifiée",
+      "level": "officiel-lu",
+      "basis": [
+        "https://statueofliberty.org/discover/passenger-ship-search/"
+      ]
+    },
+    {
+      "id": "igg",
+      "name": "Italian Genealogical Group",
+      "url": "https://www.italiangen.org/databases/",
+      "publisher": "Italian Genealogical Group (association de la diaspora, Bethpage, New York)",
+      "category": "base",
+      "coverage": "Plus de 16 millions d'entrées (état civil, naturalisations, autres) ; association américaine fondée en 1993, pas une société italienne",
+      "access": "Bases principales gratuites d'après la page ; refonte en cours ; contenu réservé aux membres ; détails à vérifier",
+      "level": "officiel-lu",
+      "basis": [
+        "https://www.italiangen.org/databases/"
+      ]
+    },
+    {
+      "id": "naturalisations-france-hugoen",
+      "name": "Geneanum : recherche des naturalisations en France",
+      "url": "https://hugoen.geneanum.com/france/naturalization-search.html",
+      "publisher": "Geneanum (site tiers)",
+      "category": "presse",
+      "coverage": "Archives nationales : Pierrefitte-sur-Seine (an XI à 1930), Fontainebleau (1931-1988) ; décret, cote, extraits via la salle des inventaires virtuelle ; non spécifique aux Italiens",
+      "access": "Communicabilité de 50 ans à Fontainebleau ; copies payantes (18 euros par dossier par décret, 7 euros par déclaration) d'après le site tiers : à revalider sur le site des Archives nationales",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://hugoen.geneanum.com/france/naturalization-search.html"
+      ]
+    },
+    {
+      "id": "rfgenealogie-immigration",
+      "name": "RFgenealogie : immigration",
+      "url": "https://www.rfgenealogie.com/infos/immigration",
+      "publisher": "RFgenealogie",
+      "category": "presse",
+      "coverage": "Page générale sur l'immigration en France ; rien de spécifique aux Italiens ni aux consulats ; mentionne une circulaire (article du 3 avril 2026) sur la conservation des dossiers de naturalisation",
+      "access": "Non précisé : à vérifier",
+      "level": "article-presse-specialisee",
+      "basis": [
+        "https://www.rfgenealogie.com/infos/immigration"
+      ]
+    }
+  ]
+}
