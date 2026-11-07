@@ -15,7 +15,7 @@ Chaque dossier `references/pays/<code>/` contient au minimum ces cinq fichiers M
 | `noms-et-variantes.md` | Histoire des noms, sources de variantes, langue des actes, matrice de requêtes, pièges |
 | `strategie-de-sources.md` | Hiérarchie des sources, méthode, tableau des sources par type de recherche, règles d'import d'arbres, listes de couverture |
 | `sources-de-depart.md` | Catalogue lisible des sources vérifiées, avec niveau de vérification |
-| `sources.json` | Même catalogue, lisible par machine (voir `tests/test_sources_fr.py` pour le contrôle de cohérence à reproduire) |
+| `sources.json` | Même catalogue, lisible par machine (contrôle de cohérence automatique de tous les pays par `tests/test_sources_fr.py`) |
 
 Fichiers facultatifs : un fichier par portail ou service majeur (comme `familysearch.md`), des dossiers thématiques propres au pays dans `references/thematiques/` (nommés avec le code pays si ce ne sont pas des thèmes transnationaux).
 
