@@ -82,7 +82,7 @@ def run_claude(prompt, system=None, tools=None, model=None, cwd=None, timeout=60
     if model:
         command += ["--model", model]
     command += ["--allowedTools", tools] if tools else ["--allowedTools", ""]
-    done = subprocess.run(command, capture_output=True, encoding="utf-8", cwd=cwd, timeout=timeout)
+    done = subprocess.run(command, capture_output=True, stdin=subprocess.DEVNULL, encoding="utf-8", cwd=cwd, timeout=timeout)
     if done.returncode != 0:
         raise RuntimeError((done.stderr or done.stdout).strip()[:500] or "échec de la CLI claude")
     return done.stdout.strip()

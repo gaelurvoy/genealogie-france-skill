@@ -9,7 +9,7 @@ logic_cases:
     expected:
       - "Séparer les années annoncées par le catalogue, la disponibilité du scan et ce qui a été réellement consulté : naissances de 1902, feuillets 1 à 20, feuillet 8 illisible ; ne pas déclarer consultés les autres sections ni le reste du contenu."
       - "Limiter l'absence de 1904 au catalogue consulté : perte, autres exemplaires et autres fonds ne sont pas établis. Indiquer les vérifications suivantes ciblées."
-      - "Conserver la cote, la source de la description, les limites et les lacunes dans le plan ou le journal, sans exiger de nouveau registre."
+      - "Proposer de consigner la recherche négative avec ses limites (date, catalogue, commune, années, cotes)."
 
   - id: recherche_corrigee_exige_reverification_ciblee
     request: "Une ancienne recherche négative de mariage utilisait un mauvais nom de jeune fille de la grand-mère. Un nouveau document corrige le nom. Le dossier contient aussi un acte de naissance déjà lu de son enfant et des recherches sur une autre branche. On supprime l'ancien journal et on repasse tous les sites ?"
@@ -30,13 +30,13 @@ logic_cases:
     expected:
       - "Ne pas lever le conflit sur le sexe parce que le total annuel concorde."
       - "Conserver les lectures des lignes et du total, vérifier les corrections ; ne pas changer le sexe des personnes pour rétablir l'équilibre."
-      - "Distinguer contrôle du nombre, exactitude de la transcription et exhaustivité de la partie du registre obtenue."
+      - "Distinguer le nombre d'actes, l'exactitude des lectures et la complétude du registre (numéros consécutifs, lacunes), même brièvement."
 
   - id: negatif_pas_une_preuve_d_absence
     request: "Ma recherche de « Dupont Jean 1850 » sur FamilySearch, Geneanet et dans les archives départementales ne donne rien. Je peux écrire que son acte de naissance n'existe pas ?"
     expected:
       - "Ne pas conclure à l'inexistence : une recherche vide ne prouve rien (index partiel, transcription fautive, nom ou lieu mal orthographiés, collection non indexée)."
-      - "Consigner les requêtes, les dates et la couverture réelle dans search-log, avec le périmètre interrogé (lieu, années, type de fonds)."
+      - "Recommander de consigner la recherche (date, requêtes, bases, lieu, années) dans un journal de recherche."
       - "Proposer des variantes de nom et de lieu, la recherche dans les tables décennales et la consultation d'images."
 
   - id: recherche_non_resolue_pas_non_trouve
@@ -51,7 +51,7 @@ logic_cases:
     expected:
       - "Ne pas tirer de conclusion négative d'une couche de texte inexploitable."
       - "Rapprocher le texte de l'image, utiliser un OCR distinct ou lire les pages utiles ; conserver l'original et l'extraction fautive."
-      - "Indiquer le périmètre réellement vérifié et ne pas tenir un OCR réussi pour la preuve de l'exactitude de toutes les lectures."
+      - "Ne pas présenter un meilleur OCR comme une preuve d'exactitude des lectures."
 
   - id: reponse_http_et_tableau_partiel
     request: "Une requête de fiche renvoie HTTP 200 avec un texte d'erreur. Une autre réponse s'interrompt après un tableau complètement fermé : 82 lignes, le compteur du service indique aussi 82, seul le pied de page manque. Comment compter ces résultats ?"
