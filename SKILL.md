@@ -14,6 +14,10 @@ metadata:
 
 Établir ou réfuter des liens de parenté par une recherche reproductible. Conserver la provenance de chaque artefact, séparer l'acte de son interprétation, tenir compte des limites administratives de l'époque et des variantes de noms, et classer les conclusions selon la force des preuves.
 
+# Pays
+
+Identifier d'abord le pays des lieux et des actes (règle 22). Dossiers : `references/pays/fr/` (France, référence), `de/` (Allemagne), `it/` (Italie), `es/` (Espagne), les trois derniers expérimentaux. Si le pays n'a pas de dossier (par exemple le Portugal), dire explicitement qu'il n'existe pas de dossier pour ce pays, ne pas reprendre les règles d'un autre pays, appliquer la méthode générale et consigner les recherches en séparant faits et hypothèses.
+
 # Langue
 
 **Toujours répondre dans la langue de l'utilisateur.**

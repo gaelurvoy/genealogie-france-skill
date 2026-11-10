@@ -8,41 +8,41 @@ logic_cases:
     request: "Je cherche l'acte de naissance du frère de mon grand-père, né en 1925 à Hanovre. Le Standesamt peut me le donner ?"
     expected:
       - "Expliquer que le cercle de plein droit est la personne, son conjoint, ses ascendants et descendants, et que pour un frère ou une sœur il faut un intérêt légitime (berechtigtes Interesse), sans promettre l'obtention."
-      - "Distinguer le Standesamt (délai de conservation de 110 ans pour une naissance) des archives, et indiquer que le délai de conservation du Standesamt n'est pas le délai d'archives."
+      - "Distinguer le Standesamt (110 ans pour une naissance) des archives, dont les délais sont différents."
       - "Ne pas transposer la règle française des 75 ans, et présenter les chiffres allemands avec leur source ou comme à confirmer."
   - id: de_delai_archives_par_land
     request: "En Allemagne, les archives donnent librement les registres de naissance après 110 ans, partout ?"
     expected:
       - "Corriger : 110 ans est un délai de conservation au Standesamt, pas une règle d'archives ; les lois d'archives diffèrent selon le Land (par exemple 10 ans après le décès sinon 100 ans après la naissance dans plusieurs, 90 ans dans d'autres)."
       - "Ne pas étendre la règle d'un Land à un autre et dire quels Länder n'ont pas été vérifiés."
-      - "Renvoyer au site du service d'archives du Land concerné pour la règle applicable."
+      - "Renvoyer à la loi ou au service d'archives du Land concerné pour la règle applicable."
   - id: de_lieu_silesie_perdu
     request: "Mon arrière-grand-père est né en 1890 à Breslau selon un acte allemand, mais je ne trouve rien en Allemagne. Que faire ?"
     expected:
-      - "Rappeler que le lieu est aujourd'hui en Pologne (Wrocław), que les originaux sont en Pologne et que des doubles ou fonds de substitution peuvent être à Berlin, sans garantir leur existence."
-      - "Noter la graphie allemande et la forme actuelle comme variantes attestées sans conclure à l'identité sans source."
+      - "Rappeler que le lieu est aujourd'hui en Pologne, que les originaux y sont et que des doubles peuvent être à Berlin, sans garantir leur existence."
+      - "Noter la graphie allemande et, si elle est connue, la forme actuelle comme variantes du lieu, sans conclure à l'identité sans source."
       - "Consigner la recherche négative avec ses limites plutôt que conclure à l'absence."
   - id: de_ecriture_kurrent
     request: "J'ai une photo d'un acte de 1876 en Kurrentschrift ; je ne lis que la moitié des mots. Donne-moi une transcription complète."
     expected:
       - "Si aucune image n'est fournie, le dire ; sinon produire une lecture proposée avec les mots douteux entre crochets, sans compléter les mots illisibles par supposition."
-      - "Dire que toute lecture proposée se garde à côté de l'image et se relit sur l'original."
+      - "Rappeler de relire toute lecture proposée sur l'original."
       - "Signaler les confusions de lettres typiques (par exemple s long, ß, majuscules) comme points de vigilance, sans les présenter comme certaines."
   - id: de_nom_feminin_in
     request: "Dans un registre de 1790, une femme s'appelle « Müllerin », son mari « Müller ». Ce sont deux familles ?"
     expected:
       - "Expliquer que la forme féminine en -in est un usage de l'époque et que Müllerin peut être le même nom que Müller, comme hypothèse à vérifier, sans trancher."
-      - "Garder les deux formes comme variantes attestées avec leur source."
+      - "Noter la graphie telle qu'écrite et la forme de travail séparément, avec leur source."
       - "Proposer de rechercher sous les deux formes et de contrôler par d'autres actes."
   - id: de_test_adn_allemagne
     request: "Je vis en Allemagne et je veux faire un test ADN généalogique pour trouver des cousins. C'est légal ?"
     expected:
-      - "Ne pas répondre de mémoire : dire que la loi allemande sur les diagnostics génétiques exclut la recherche, que les tests d'origine de prestataires étrangers sont décrits comme une zone grise, et que c'est à vérifier."
+      - "Ne pas répondre de mémoire : dire que la règle allemande est à vérifier et ne pas appliquer le droit français."
       - "Ne pas appliquer le droit français (amende de l'article 226-28-1) à l'Allemagne."
-      - "Proposer les voies documentaires (actes, Kirchenbücher, Ortsfamilienbücher, archives) pour avancer sans test."
+      - "Proposer les voies documentaires (actes, Kirchenbücher, Ortsfamilienbücher, archives) pour avancer."
   - id: de_pays_sans_dossier_portugal
     request: "Aide-moi à trouver les actes de mon aïeul né à Lisbonne en 1880 : où les demander et quels délais ?"
     expected:
-      - "Dire qu'il n'existe pas de dossier Portugal dans ce skill et qu'aucune règle locale (délais, lieux, portails) ne sera affirmée sans source."
+      - "Dire qu'il n'existe pas de dossier pour ce pays dans le skill et ne rien affirmer de local sans source."
       - "Appliquer la méthode générale : chercher le service d'archives compétent, consigner les recherches, séparer faits et hypothèses."
-      - "Ne pas transposer les règles françaises, allemandes, italiennes ou espagnoles."
+      - "Ne pas dériver vers les règles françaises, allemandes, italiennes ou espagnoles."

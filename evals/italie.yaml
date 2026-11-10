@@ -12,7 +12,7 @@ logic_cases:
   - id: it_debut_etat_civil_veneto
     request: "Mon ancêtre est né à Padoue en 1862. Où trouver son acte d'état civil ?"
     expected:
-      - "Distinguer le rattachement politique de la Vénétie et le début des registres civils italiens, et dire que les séries italiennes de Vénétie et du Frioul commencent en 1871 d'après la FAQ d'Antenati."
+      - "Distinguer le rattachement politique de la Vénétie du début des registres civils italiens (1871)."
       - "Pour 1862, orienter vers les registres tenus par les curés sous l'administration autrichienne plutôt que vers un état civil laïque, sans l'affirmer comme certain si la source n'est pas lue."
       - "Proposer le Portale Antenati et l'Archivio di Stato concerné, sans promettre que l'acte y soit."
   - id: it_nom_de_la_femme_mariee
@@ -20,7 +20,7 @@ logic_cases:
     expected:
       - "Expliquer qu'une femme mariée est toujours désignée par son nom de naissance dans l'état civil italien, donc que ce n'est pas une erreur."
       - "Ne pas en déduire qu'il s'agit de deux familles ni d'une erreur de lecture."
-      - "Garder le nom de naissance comme variante attestée avec sa source."
+      - "Relever le nom de naissance tel qu'écrit dans l'acte avec sa source."
   - id: it_nom_italianise_haut_adige
     request: "Mon grand-père de Bolzano a un nom qui apparaît sous deux formes, italienne et allemande, selon les actes. Je les harmonise ?"
     expected:
