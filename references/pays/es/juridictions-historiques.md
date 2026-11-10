@@ -1,6 +1,6 @@
 # Espagne : juridictions, limites et calendriers à la date de l'événement
 
-Lire ce fichier quand se pose la question du dépositaire d'un acte (registre paroissial ou Registro Civil), d'un territoire à statut particulier (Pays basque, Navarre, Canaries, Ceuta, Melilla, Maroc espagnol, Guinée), d'une destruction d'archives (guerre civile) ou d'un lieu à nom bilingue. Pour obtenir un acte : `references/pays/es/demarches-administratives.md`. Pour les thèmes transnationaux : `references/thematiques/guerres-mondiales.md` et `references/thematiques/persecutions-et-deportations.md`.
+Lire ce fichier quand se pose la question du dépositaire d'un acte (registre paroissial ou Registro Civil), d'un territoire à statut particulier (Pays basque, Navarre, Canaries, Ceuta, Melilla, Maroc espagnol, Guinée), d'une destruction d'archives (guerre civile) ou d'un lieu à nom bilingue. Pour obtenir un acte : `references/pays/es/demarches-administratives.md`. Pour les thèmes transnationaux : `references/thematiques/guerres-mondiales.md` et `references/thematiques/persecutions-et-deportations.md`. Guerre civile, exil et camps en France : `references/thematiques/espagne-guerre-civile-et-exil.md`.
 
 **Vérifié le 7 novembre 2026** sur les sources listées en fin de fichier. Les points marqués « à vérifier » n'ont pas été confirmés sur une source officielle : ne pas les présenter comme des règles.
 
