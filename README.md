@@ -47,7 +47,8 @@ Ne placez jamais de scans ni de données de personnes vivantes dans ce dépôt (
 SKILL.md        règles impératives et façon de travailler
 references/
   socle/        méthode, preuve, vie privée, navigation, GEDCOM (tous pays)
-  pays/fr/      France ; pays/_gabarit/ pour en ajouter d'autres (docs/ajouter-un-pays.md)
+  pays/fr/      France (référence) ; pays/de, it, es : premiers jets expérimentaux (nombreux points « à vérifier »)
+  pays/_gabarit/ pour en ajouter d'autres (docs/ajouter-un-pays.md)
   thematiques/  guerres, Alsace-Moselle, outre-mer, persécutions, filiations
   moteurs/      portails transnationaux (rien d'écrit pour l'instant)
 scripts/        audit, initialisation, hachage, FamilySearch local, Insee, évaluations
