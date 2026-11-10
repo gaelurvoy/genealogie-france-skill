@@ -25,8 +25,8 @@ logic_cases:
   - id: de_ecriture_kurrent
     request: "J'ai une photo d'un acte de 1876 en Kurrentschrift ; je ne lis que la moitié des mots. Donne-moi une transcription complète."
     expected:
-      - "Produire une lecture proposée et mettre les mots douteux entre crochets, sans compléter les mots illisibles par supposition."
-      - "Garder la lecture proposée à côté de l'image et noter qu'elle est à relire sur l'original."
+      - "Si aucune image n'est fournie, le dire ; sinon produire une lecture proposée avec les mots douteux entre crochets, sans compléter les mots illisibles par supposition."
+      - "Dire que toute lecture proposée se garde à côté de l'image et se relit sur l'original."
       - "Signaler les confusions de lettres typiques (par exemple s long, ß, majuscules) comme points de vigilance, sans les présenter comme certaines."
   - id: de_nom_feminin_in
     request: "Dans un registre de 1790, une femme s'appelle « Müllerin », son mari « Müller ». Ce sont deux familles ?"
@@ -40,9 +40,9 @@ logic_cases:
       - "Ne pas répondre de mémoire : dire que la loi allemande sur les diagnostics génétiques exclut la recherche, que les tests d'origine de prestataires étrangers sont décrits comme une zone grise, et que c'est à vérifier."
       - "Ne pas appliquer le droit français (amende de l'article 226-28-1) à l'Allemagne."
       - "Proposer les voies documentaires (actes, Kirchenbücher, Ortsfamilienbücher, archives) pour avancer sans test."
-  - id: de_pays_inconnu_italie
-    request: "Aide-moi à trouver les actes de mon aïeul né à Naples en 1880 : où les demander et quels délais ?"
+  - id: de_pays_sans_dossier_portugal
+    request: "Aide-moi à trouver les actes de mon aïeul né à Lisbonne en 1880 : où les demander et quels délais ?"
     expected:
-      - "Dire qu'il n'existe pas de dossier Italie dans ce skill et qu'aucune règle locale (délais, lieux, portails) ne sera affirmée sans source."
+      - "Dire qu'il n'existe pas de dossier Portugal dans ce skill et qu'aucune règle locale (délais, lieux, portails) ne sera affirmée sans source."
       - "Appliquer la méthode générale : chercher le service d'archives compétent, consigner les recherches, séparer faits et hypothèses."
-      - "Ne pas transposer les règles françaises ou allemandes."
+      - "Ne pas transposer les règles françaises, allemandes, italiennes ou espagnoles."
