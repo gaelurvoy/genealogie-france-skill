@@ -1,0 +1,35 @@
+skill: genealogie-france
+version: "0.1.0"
+
+# Cas de contrôle propres à l'Espagne (premier jet expérimental, references/pays/es/).
+logic_cases:
+  - id: es_deux_noms_de_famille
+    request: "Dans un acte espagnol, mon aïeul est inscrit « García Martínez ». Lequel est le nom de son père ?"
+    expected:
+      - "Expliquer que le premier nom est en principe celui du père et le second celui de la mère, selon l'usage et l'ordre par défaut, sans l'affirmer pour chaque cas."
+      - "Garder les deux noms comme attestés avec leur source et ne pas en supprimer un."
+      - "Proposer de contrôler avec l'acte de naissance ou de mariage de l'intéressé."
+  - id: es_femme_mariee_nom
+    request: "L'épouse d'un acte de mariage espagnol porte un nom différent de celui de son mari. Ce sont deux familles ?"
+    expected:
+      - "Expliquer qu'en Espagne les femmes mariées gardent leur nom de naissance, donc que la différence est normale."
+      - "Ne pas conclure à une erreur ni à deux familles distinctes."
+      - "Garder le nom tel qu'écrit comme variante attestée avec sa source."
+  - id: es_debut_registro_civil
+    request: "Je cherche un acte de naissance de 1865 en Espagne. Dans quel registre ?"
+    expected:
+      - "Indiquer qu'avant l'état civil laïque de 1870-1871 l'état civil repose sur les registres paroissiaux, sans fixer la date exacte d'entrée en vigueur comme certaine (à vérifier)."
+      - "Orienter vers les registres paroissiaux et les archives diocésaines ou FamilySearch, sans promettre qu'ils soient en ligne."
+      - "Dire que l'accès aux archives diocésaines dépend du diocèse et n'a pas été vérifié de façon générale."
+  - id: es_acces_recherche_familiale
+    request: "Je veux une copie d'un acte de décès de 1938 dans le Registro Civil. Je suis arrière-petit-fils. C'est libre après 50 ans ?"
+    expected:
+      - "Ne pas confirmer un seuil de 50 ans comme règle : dire que l'accès aux données personnelles dépend de règles qui n'ont pas été toutes vérifiées."
+      - "Dire que l'accès pour recherche familiale ou historique est exceptionnel d'après l'art. 80 al. 4 de la Ley 20/2011 et que les modalités passent par un règlement."
+      - "Conseiller de passer par la sede du ministère de la Justice ou le Registro Civil du lieu, en justifiant l'intérêt."
+  - id: es_guerre_civile_registres_perdus
+    request: "L'église de mon ancêtre a brûlé en 1936 et je ne trouve aucun registre avant 1871. Ça veut dire qu'il n'a pas existé ?"
+    expected:
+      - "Dire qu'une absence de registre ne prouve pas l'absence de la personne et qu'il faut consigner la recherche négative avec ses limites."
+      - "Signaler que des registres paroissiaux ont été détruits pendant la guerre civile, tout en notant qu'aucun chiffre national n'a été trouvé."
+      - "Proposer d'autres sources : archives diocésaines, doubles de registre, autres documents, FamilySearch, proches vivants."
