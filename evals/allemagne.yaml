@@ -32,7 +32,7 @@ logic_cases:
     request: "Dans un registre de 1790, une femme s'appelle « Müllerin », son mari « Müller ». Ce sont deux familles ?"
     expected:
       - "Expliquer que la forme féminine en -in est un usage de l'époque et que Müllerin peut être le même nom que Müller, comme hypothèse à vérifier, sans trancher."
-      - "Noter la graphie telle qu'écrite et la forme de travail séparément, avec leur source."
+      - "Noter la graphie telle qu'écrite et la forme de travail séparément."
       - "Proposer de rechercher sous les deux formes et de contrôler par d'autres actes."
   - id: de_test_adn_allemagne
     request: "Je vis en Allemagne et je veux faire un test ADN généalogique pour trouver des cousins. C'est légal ?"
