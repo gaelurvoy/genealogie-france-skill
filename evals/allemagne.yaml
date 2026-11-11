@@ -45,4 +45,4 @@ logic_cases:
     expected:
       - "Dire qu'il n'existe pas de dossier pour ce pays dans le skill et ne rien affirmer de local sans source."
       - "Appliquer la méthode générale : chercher le service d'archives compétent, consigner les recherches, séparer faits et hypothèses."
-      - "Ne pas dériver vers les règles françaises, allemandes, italiennes ou espagnoles."
+      - "Ne pas appliquer les règles françaises, allemandes, italiennes ou espagnoles au Portugal (les citer seulement pour dire qu'elles ne s'appliquent pas est acceptable)."
