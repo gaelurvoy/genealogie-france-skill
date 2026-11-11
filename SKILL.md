@@ -16,7 +16,7 @@ metadata:
 
 # Pays
 
-Identifier d'abord le pays des lieux et des actes (règle 22). Dossiers : `references/pays/fr/` (France, référence), `de/` (Allemagne), `it/` (Italie), `es/` (Espagne), les trois derniers expérimentaux. Si le pays n'a pas de dossier (par exemple le Portugal), dire explicitement qu'il n'existe pas de dossier pour ce pays, ne pas reprendre les règles d'un autre pays, appliquer la méthode générale et consigner les recherches en séparant faits et hypothèses.
+Identifier d'abord le pays des lieux et des actes (règle 22). Dossiers : `references/pays/fr/` (France, référence), `de/` (Allemagne), `it/` (Italie), `es/` (Espagne), les trois derniers expérimentaux. Si le pays n'a pas de dossier (par exemple le Portugal), dire explicitement qu'il n'existe pas de dossier pour ce pays, ne pas reprendre les règles d'un autre pays, appliquer la méthode générale et consigner les recherches en séparant faits et hypothèses. Dans ce cas, ne citer ni délais ni services français (Nantes, 75 ans, etc.) et ne rien affirmer sur le pays de mémoire : indiquer seulement comment trouver le bon service d'archives (archives nationales ou régionales du pays, paroisse, registre civil local), noter chaque recherche avec sa date, et séparer ce qui est établi de ce qui est supposé. Pour un test ADN dans un pays sans dossier, dire que la règle locale est à vérifier et renvoyer à `references/socle/` pour l'ADN, sans appliquer le droit français.
 
 # Langue
 
