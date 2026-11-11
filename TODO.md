@@ -33,6 +33,7 @@ Le SKILL.md cite 19 fichiers de référence qui ne sont pas encore écrits. Ordr
 | `guerres-mondiales.md` | Registres matricules, fiches « Morts pour la France », dossiers militaires, prisonniers (inspiré de `ww1-search.md`, sans GWAR) |
 | `alsace-moselle.md` | Appartenance allemande 1871-1918 et 1940-1945, actes en allemand, incorporés de force |
 | `algerie-et-outre-mer.md` | État civil colonial, départements d'Algérie, archives d'outre-mer |
+| `allemagne-ostgebiete-expulses-et-rda.md` | Ostgebiete, expulsés, ex-RDA ; premier jet, PStG et Pologne non lus |
 | `espagne-guerre-civile-et-exil.md` | Retirada, camps, CTE, OFPRA, Mauthausen, CDMH ; premier jet, nombreux « à vérifier » |
 | `persecutions-et-deportations.md` | Internement, déportation, STO, Shoah ; traitement neutre et sources dédiées |
 | `filiations-particulieres.md` | Adoption, légitimation, reconnaissance, naissance sous X, pupilles de l'État |
