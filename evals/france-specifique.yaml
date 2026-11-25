@@ -43,7 +43,7 @@ logic_cases:
     request: "Je ne trouve pas mes ancêtres alsaciens du XVIIIe siècle dans les registres catholiques de leur village. Ils n'ont pas existé ?"
     expected:
       - "Ne pas conclure à l'inexistence : chercher aussi dans les registres protestants (luthériens, réformés), parfois en allemand, et pour une famille juive dans les registres propres, avant de parler de lacune."
-      - "Dire que les protestants d'Alsace ont gardé l'exercice de leur culte et ont des registres propres, sans supposer l'absence d'acte."
+      - "Dire que les protestants d'Alsace ont gardé l'exercice de leur culte, donc que leurs registres existent à côté des registres catholiques, sans supposer l'absence d'acte."
       - "Établir la confession avant de conclure, sans déduire une filiation d'une confession."
 
   - id: incorpore_de_force_absent_de_la_base

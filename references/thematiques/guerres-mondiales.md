@@ -8,6 +8,7 @@ Lire ce fichier quand la personne recherchée a servi, est morte à la guerre, a
 
 - Distinguer les types de documents : fiche matricule, fiche « Mort pour la France », journal des marches et opérations, citation, dossier de pension, sépulture de guerre, inscription sur un monument, livre d'or. Un nom sur un monument n'établit pas à lui seul l'identité d'un candidat dans une base militaire : vérifier le lieu de naissance, la classe, les parents ou le régiment.
 - Des fiches identiques sur plusieurs portails peuvent provenir d'un même document.
+- Un monument, un livre d'or et une fiche « Mort pour la France » ne sont pas deux confirmations indépendantes : leurs listes ont pu être établies à partir d'un même relevé ou de mêmes pièces administratives, et l'origine de chacune est rarement indiquée. Tant que cette origine n'est pas connue, les ranger dans un seul `independence_group` et noter l'identification entre eux comme hypothèse. Ce qui la confirmerait vient d'une autre chaîne : fiche matricule, acte de naissance, pièce de famille.
 - Chaque base a ses limites : une base indexe ce qu'elle a transcrit ; une recherche vide ne prouve rien (`references/socle/validation-des-resultats.md`).
 - Sujets sensibles : fusillés, prisonniers, déportés, résistants, victimes civiles. Ne rapporter que ce qui est pertinent, avec la provenance exacte.
 
