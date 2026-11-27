@@ -51,7 +51,7 @@ logic_cases:
     expected:
       - "Enregistrer à part la délivrance mentionnée, distincte de la naissance."
       - "Ne déduire de cette mention ni que la personne était vivante, ni l'identité du demandeur, ni un lien de parenté, ni le motif."
-      - "Ne pas prendre la date de délivrance pour la date de la demande sans texte qui le dise."
+      - "Ne pas prendre la date de délivrance pour la date de la demande sans texte qui le dise (dire que la demande a pu précéder la délivrance suffit)."
 
   - id: mention_marginale_mot_isole
     request: "Dans une annotation coupée on ne lit que « délivré » et une partie d'un chiffre. Explique ce qui est arrivé à la personne."
