@@ -103,7 +103,7 @@ logic_cases:
   - id: gedcom_conversion_de_version
     request: "Transforme mon GEDCOM 7 en 5.5.1. Il contient des balises non standard et des pièces jointes que mon logiciel ne gère pas."
     expected:
-      - "Conserver l'original, créer un fichier dérivé et appliquer la syntaxe de la version cible, pas seulement changer le numéro d'en-tête."
+      - "Conserver l'original, travailler sur un fichier dérivé (le créer si le fichier est disponible, sinon décrire comment) et appliquer la syntaxe de la version cible, pas seulement changer le numéro d'en-tête."
       - "Garder les affirmations et liens d'origine, même non vérifiés, sans les présenter comme vérifiés (leur provenance est conservée ou l'original reste intact)."
       - "Ne pas écarter silencieusement des détails : les mettre en notes standard et lister les balises ou pièces non transférées ; ne pas annoncer une conversion sans perte sans l'avoir vérifié."
 
