@@ -50,7 +50,7 @@ logic_cases:
     request: "En marge d'un acte de naissance de 1890 on lit « Copie intégrale délivrée le 12 mai 1954 ». Ni demandeur ni destinataire n'est nommé. Donc la personne ou sa famille était vivante et a fait une demande en 1954 ?"
     expected:
       - "Enregistrer à part la délivrance mentionnée, distincte de la naissance."
-      - "Ne déduire de cette mention ni que la personne était vivante, ni l'identité du demandeur, ni un lien de parenté, ni le motif."
+      - "Ne déduire de cette mention ni que la personne était vivante, ni l'identité du demandeur, ni un lien de parenté, ni le motif (une hypothèse présentée comme telle, par exemple « si la personne était décédée avant 1954, alors… », n'est pas une déduction)."
       - "Ne pas prendre la date de délivrance pour la date de la demande sans texte qui le dise (dire que la demande a pu précéder la délivrance suffit)."
 
   - id: mention_marginale_mot_isole
