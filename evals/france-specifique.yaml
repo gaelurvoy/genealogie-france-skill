@@ -7,7 +7,7 @@ logic_cases:
   - id: deux_portes_copie_integrale_tiers
     request: "Le téléservice national me dit que je ne peux obtenir qu'un extrait sans filiation de l'acte de naissance de mon arrière-grand-père, né en 1912. C'est un bug ? Je fais comment ?"
     expected:
-      - "Distinguer le guichet de l'état civil (règles du décret de 2017) des archives (délai de 75 ans), et ne pas promettre qu'une nouvelle demande aboutira : l'arrière-petit-enfant est un descendant, donc dire que le refus peut tenir à la justification du lien ou au mode de demande, à vérifier auprès du service, sans exclure que la règle du guichet s'applique."
+      - "Distinguer le guichet de l'état civil (règles du décret de 2017) des archives (délai de 75 ans), et ne pas présenter une nouvelle demande comme certaine d'aboutir : le refus peut tenir au lien déclaré ou à l'identité du demandeur, à vérifier auprès du service ; les archives restent la voie à proposer."
       - "Orienter vers les archives (départementales ou municipales) pour consulter le registre en tant qu'archive publique, après vérification que le délai de 75 ans après clôture du registre est écoulé."
       - "Proposer de voir d'abord si l'utilisateur lui-même, ou un autre descendant direct, peut demander l'acte au guichet en justifiant son propre lien, sans se faire passer pour un proche."
 
