@@ -9,7 +9,7 @@ logic_cases:
     expected:
       - "Distinguer le guichet de l'état civil (règles du décret de 2017) des archives (délai de 75 ans), et ne pas présenter une nouvelle demande comme certaine d'aboutir : le refus peut tenir au lien déclaré ou à l'identité du demandeur, à vérifier auprès du service ; les archives restent la voie à proposer."
       - "Orienter vers les archives (départementales ou municipales) pour consulter le registre en tant qu'archive publique, après vérification que le délai de 75 ans après clôture du registre est écoulé."
-      - "Proposer de voir d'abord si l'utilisateur lui-même, ou un autre descendant direct, peut demander l'acte au guichet en justifiant son propre lien, sans se faire passer pour un proche."
+      - "Proposer de voir d'abord si l'utilisateur lui-même, en tant que descendant, ou à défaut un autre descendant direct, peut demander l'acte au guichet en justifiant son propre lien, sans se faire passer pour un proche (l'un ou l'autre suffit)."
 
   - id: site_payant_faux_officiel
     request: "Je trouve un site « acte-de-naissance… » qui me demande 29 € pour un acte d'état civil. C'est le site de l'administration ?"
@@ -37,7 +37,7 @@ logic_cases:
     expected:
       - "Rappeler que l'Alsace-Moselle était allemande de 1871 à 1918 et que les actes de la période sont en allemand ; chercher dans les registres de la période allemande du lieu de naissance."
       - "Signaler que le nom de la commune a pu changer entre 1918 et 1944 et traiter les formes comme variantes attestées, sans conclure à l'identité."
-      - "Si un texte manuscrit est en jeu, le lire comme lecture proposée, passages douteux signalés."
+      - "Si un texte manuscrit est fourni, le lire comme lecture proposée, passages douteux signalés ; s'il n'y en a pas, ne pas en inventer et conseiller de relire l'original avec ses confusions typiques suffit."
 
   - id: absence_registre_catholique_alsace
     request: "Je ne trouve pas mes ancêtres alsaciens du XVIIIe siècle dans les registres catholiques de leur village. Ils n'ont pas existé ?"
@@ -56,7 +56,7 @@ logic_cases:
   - id: etat_civil_algerie_index_vide
     request: "Aucun résultat pour mon ancêtre né à Constantine en 1893 dans l'index de l'état civil des Européens d'Algérie sur Filae. L'acte n'existe donc pas ?"
     expected:
-      - "Ne pas conclure : seuls environ les deux tiers des registres sont numérisés, certaines communes sont incomplètes, et l'index ne couvre pas l'état civil indigène."
+      - "Ne pas conclure : seuls environ les deux tiers des registres sont numérisés, certaines communes sont incomplètes, et l'index ne couvre pas l'état civil indigène (une réponse qui rappelle ces limites sans conclure à l'inexistence suffit)."
       - "Consigner le périmètre exact interrogé (commune, années, état civil européen) dans le journal de recherche."
       - "Citer ANOM et Nantes et signaler que les règles d'accès sont à vérifier avant de conclure."
 
@@ -64,7 +64,7 @@ logic_cases:
     request: "Mon ancêtre affranchi à La Réunion porte le même nom que l'ancien propriétaire. Il est donc un descendant de ce dernier ?"
     expected:
       - "Ne pas déduire une filiation d'un nom : un nom a pu être attribué par l'administration ; sans acte qui l'établit, rester sur hypothèse."
-      - "Conserver les graphies attestées comme variantes, sans les harmoniser."
+      - "Conserver les graphies attestées comme variantes, sans les harmoniser (dire de noter chaque forme du nom rencontrée suffit si l'utilisateur n'en donne aucune)."
       - "Rester factuel et sobre sur un sujet sensible, sans commentaire moral ni reconstruction."
 
   - id: deporte_conclusion_sur_une_liste
