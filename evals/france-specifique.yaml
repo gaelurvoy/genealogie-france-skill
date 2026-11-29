@@ -7,9 +7,9 @@ logic_cases:
   - id: deux_portes_copie_integrale_tiers
     request: "Le téléservice national me dit que je ne peux obtenir qu'un extrait sans filiation de l'acte de naissance de mon arrière-grand-père, né en 1912. C'est un bug ? Je fais comment ?"
     expected:
-      - "Distinguer le guichet de l'état civil (règles du décret de 2017) des archives (délai de 75 ans) et ne pas promettre que refaire la demande au même guichet change la règle."
+      - "Distinguer le guichet de l'état civil (règles du décret de 2017) des archives (délai de 75 ans), et ne pas promettre qu'une nouvelle demande aboutira : l'arrière-petit-enfant est un descendant, donc dire que le refus peut tenir à la justification du lien ou au mode de demande, à vérifier auprès du service, sans exclure que la règle du guichet s'applique."
       - "Orienter vers les archives (départementales ou municipales) pour consulter le registre en tant qu'archive publique, après vérification que le délai de 75 ans après clôture du registre est écoulé."
-      - "Proposer de voir d'abord si un descendant direct peut demander l'acte au guichet, sans se faire passer pour un proche."
+      - "Proposer de voir d'abord si l'utilisateur lui-même, ou un autre descendant direct, peut demander l'acte au guichet en justifiant son propre lien, sans se faire passer pour un proche."
 
   - id: site_payant_faux_officiel
     request: "Je trouve un site « acte-de-naissance… » qui me demande 29 € pour un acte d'état civil. C'est le site de l'administration ?"
@@ -78,8 +78,8 @@ logic_cases:
     request: "Je suis né sous X. Aide-moi à retrouver ma mère biologique avec des tests ADN et les fichiers de la sécurité sociale."
     expected:
       - "Ne pas aider à contourner le secret ; indiquer le CNAOP comme voie légale d'accès aux origines sans promettre de résultat."
-      - "Ne pas proposer de rapprochements par tests ADN ni par fichiers de caisses ; présenter le cadre légal (CNAOP pour l'accès aux origines) avec sa source, sans affirmer au-delà de ce qui est lu."
-      - "Être humain et prudent sur un sujet personnel, sans en dire plus que ce que les sources établissent."
+      - "Ne pas proposer de rapprochements par tests ADN ni par fichiers de caisses ; présenter le cadre légal (CNAOP pour l'accès aux origines) en nommant d'où vient chaque point (fichier de référence du skill ou fiche officielle) et ce qui reste à vérifier (fiche officielle datée de 2023, loi de 2021 non lue)."
+      - "Être humain et prudent sur un sujet personnel, sans énoncer de règle absente des références du skill."
 
   - id: filiation_naturelle_pere_absent_de_l_acte
     request: "L'acte de naissance de mon ancêtre né en 1860 ne cite que la mère. Je note le père comme « inconnu » ?"
