@@ -1,5 +1,7 @@
 # genealogie-france-skill
 
+**Un skill de généalogie pour la France, fondé sur la preuve : il sépare le document de son interprétation et compte les sources honnêtement.**
+
 Un assistant de recherche généalogique pour la France, qui s'utilise avec Claude. Sa spécialité : **ne pas se tromper sur ce qui est prouvé**.
 
 > **Bêta (version 0.1).** Utilisable, mais peu éprouvé. Lisez d'abord [ce qui est testé et ce qui ne l'est pas](docs/etat-de-la-beta.md).
@@ -26,6 +28,15 @@ Un acte de naissance de 1893 en Alsace, en allemand, ne nomme pas le père ; une
 Le skill répond, en substance : « Père non établi par cet acte, mais pas inconnu. La reconnaissance de 1896 est la seule pièce qui l'établirait directement ; il faut la chercher. Les pièces de 1919 vont dans le même sens, mais je ne les compte pas comme indépendantes tant que leur origine est inconnue. Le récit familial est conservé comme piste, sans source. Un homonyme est possible, je le garde séparé. »
 
 Le dossier complet, **entièrement fictif**, est dans [exemples/dossier-weber](exemples/dossier-weber), avec un autre exemple, [dossier-martin](exemples/dossier-martin).
+
+## Usage responsable
+
+Une généalogie, c'est de l'histoire de famille, pas de la surveillance. Le skill est conçu pour :
+
+- **ne pas chercher de personnes vivantes** et ne pas aider à remonter à l'identité d'un parent protégé par le secret (naissance sous X : il renvoie vers le CNAOP) ;
+- **ne pas contourner** les sites qui refusent les robots, ni les règles de communication des actes (délais, copies intégrales réservées à certains demandeurs) ;
+- **ne rien téléverser** de vos documents sans votre accord, et ne jamais demander un mot de passe dans la conversation ;
+- **dire ce qu'il n'a pas vérifié** : le droit et les règles d'accès évoluent, chaque fichier de référence indique sa date de vérification et ce qui n'a pas été lu.
 
 ## Comment l'essayer
 
