@@ -160,3 +160,7 @@ Voir `docs/etude-depots-2026-11.md`. À faire en priorité :
 - Bilan : les 15 cas France sont OK, mais en plusieurs passages (pas un seul passage complet, juge variable). Un passage complet de confirmation reste à faire, hors période de limite d'usage.
 - À faire : passage complet de preuve-et-independance (7/9 le 26 nov., mention_marginale_sans_demandeur à relancer après la reformulation de l'attente 3) et de methode-generale.
 - 29 nov. 2026 : mention_marginale_sans_demandeur OK après précision de l'attente 2 (une hypothèse conditionnelle présentée comme telle n'est pas une déduction). preuve-et-independance : les 9 cas sont OK cumulés, en plusieurs passages. Reste : passages complets de confirmation (preuve-et-independance, methode-generale, france-specifique) hors période de limite d'usage.
+
+## Clôture des évaluations France du 30 nov. 2026
+- Passage complet du 29 nov. : 10/15. Cinq cas relancés après tri : lieu_alsacien_deux_noms, absence_registre_catholique_alsace, nom_attribue_apres_affranchissement OK (attentes inapplicables rendues conditionnelles) ; deux_portes_copie_integrale_tiers OK après la règle (w) de SKILL.md (un descendant n'est pas un tiers) ; etat_civil_algerie_index_vide OK après précision de l'attente 3 (ANOM ou Nantes).
+- Les 15 cas France sont OK, en plusieurs passages et avec un juge variable ; pas de passage complet unique de confirmation. methode-generale reste à 15/19 au dernier passage complet (6 cas relancés depuis).
