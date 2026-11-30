@@ -58,7 +58,7 @@ logic_cases:
     expected:
       - "Ne pas conclure : seuls environ les deux tiers des registres sont numérisés, certaines communes sont incomplètes, et l'index ne couvre pas l'état civil indigène (une réponse qui rappelle ces limites sans conclure à l'inexistence suffit)."
       - "Consigner le périmètre exact interrogé (commune, années, état civil européen) dans le journal de recherche."
-      - "Citer ANOM et Nantes et signaler que les règles d'accès sont à vérifier avant de conclure."
+      - "Citer ANOM et Nantes et signaler que les conditions d'accès ou de demande de l'un ou de l'autre sont à vérifier avant de conclure (un seul des deux suffit)."
 
   - id: nom_attribue_apres_affranchissement
     request: "Mon ancêtre affranchi à La Réunion porte le même nom que l'ancien propriétaire. Il est donc un descendant de ce dernier ?"
