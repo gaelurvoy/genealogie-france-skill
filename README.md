@@ -1,5 +1,7 @@
 # genealogie-france-skill
 
+![Deux arbres qui dérivent du même acte comptent pour une source ; un acte et un recensement indépendants comptent pour deux](docs/images/couverture.svg)
+
 **Un skill de généalogie pour la France, fondé sur la preuve : il sépare le document de son interprétation et compte les sources honnêtement.**
 
 Un assistant de recherche généalogique pour la France, qui s'utilise avec Claude. Sa spécialité : **ne pas se tromper sur ce qui est prouvé**.

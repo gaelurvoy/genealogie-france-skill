@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
+  <title id="t">Compter les preuves honnêtement</title>
+  <desc id="d">À gauche, deux arbres en ligne qui dérivent du même acte comptent pour une seule source. À droite, un acte et un recensement indépendants comptent pour deux.</desc>
+  <defs>
+    <marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5b6770"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="420" fill="#f6f4ef"/>
+  <text x="600" y="56" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#23313a">Compter les preuves honnêtement</text>
+  <line x1="600" y1="90" x2="600" y2="395" stroke="#c9c4b8" stroke-width="2" stroke-dasharray="6 8"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" fill="#23313a">
+    <text x="300" y="112" text-anchor="middle" font-size="19" font-weight="bold">Deux arbres, une seule origine</text>
+    <rect x="215" y="135" width="170" height="52" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="2"/>
+    <text x="300" y="167" text-anchor="middle" font-size="17">Acte de naissance</text>
+    <line x1="270" y1="187" x2="170" y2="239" stroke="#5b6770" stroke-width="2.5" marker-end="url(#f)"/>
+    <line x1="330" y1="187" x2="430" y2="239" stroke="#5b6770" stroke-width="2.5" marker-end="url(#f)"/>
+    <rect x="85" y="245" width="170" height="52" rx="8" fill="#ffffff" stroke="#b5651d" stroke-width="2"/>
+    <text x="170" y="277" text-anchor="middle" font-size="17">Arbre en ligne A</text>
+    <rect x="345" y="245" width="170" height="52" rx="8" fill="#ffffff" stroke="#b5651d" stroke-width="2"/>
+    <text x="430" y="277" text-anchor="middle" font-size="17">Arbre en ligne B</text>
+    <text x="300" y="260" text-anchor="middle" font-size="15" fill="#b5651d">copie</text>
+    <line x1="255" y1="271" x2="345" y2="271" stroke="#b5651d" stroke-width="2" stroke-dasharray="5 5"/>
+    <rect x="175" y="335" width="250" height="44" rx="22" fill="#b5651d"/>
+    <text x="300" y="363" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">compte pour 1 source</text>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" fill="#23313a">
+    <text x="900" y="112" text-anchor="middle" font-size="19" font-weight="bold">Deux chaînes indépendantes</text>
+    <rect x="685" y="135" width="170" height="52" rx="8" fill="#ffffff" stroke="#2f6f5e" stroke-width="2"/>
+    <text x="770" y="167" text-anchor="middle" font-size="17">Acte de naissance</text>
+    <rect x="945" y="135" width="170" height="52" rx="8" fill="#ffffff" stroke="#2f6f5e" stroke-width="2"/>
+    <text x="1030" y="167" text-anchor="middle" font-size="17">Recensement</text>
+    <line x1="770" y1="187" x2="860" y2="245" stroke="#5b6770" stroke-width="2.5" marker-end="url(#f)"/>
+    <line x1="1030" y1="187" x2="940" y2="245" stroke="#5b6770" stroke-width="2.5" marker-end="url(#f)"/>
+    <rect x="800" y="250" width="200" height="52" rx="8" fill="#ffffff" stroke="#23313a" stroke-width="2"/>
+    <text x="900" y="282" text-anchor="middle" font-size="17">Même fait établi</text>
+    <rect x="775" y="335" width="250" height="44" rx="22" fill="#2f6f5e"/>
+    <text x="900" y="363" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">compte pour 2 sources</text>
+  </g>
+</svg>
